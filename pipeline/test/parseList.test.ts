@@ -38,6 +38,16 @@ describe('parseList', () => {
   });
 });
 
+describe('parseList on later pages', () => {
+  it('accepts detail links with page prefix', () => {
+    const html = `<ul class="TL_ul"><li><div class="textContainer"><div class="title">"X" vom 1. bis 2. Dezember 2026 im Y</div>
+      <a class="moreLink" href="../../../../../22X22/7/1277/97405/mod291-seite2-details1/1159.aspx">mehr</a></div></li></ul>`;
+    const items = parseList(html, `${KF_BASE}/Kunst/7/1277/0/mod291-seite2/1159.aspx`);
+    expect(items.map((i) => i.sourceId)).toEqual(['97405']);
+    expect(items[0].imageId).toBeUndefined();
+  });
+});
+
 describe('listPageUrl', () => {
   it('builds page urls', () => {
     expect(listPageUrl(1)).toBe(`${KF_BASE}/Kunst/7/1277/0/0/1159.aspx`);

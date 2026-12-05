@@ -15,7 +15,7 @@ export function parseList(html: string, pageUrl: string): ListItem[] {
     const href = el.find('a.moreLink').attr('href');
     if (!href) return;
     const detailUrl = new URL(href, pageUrl).href;
-    const id = detailUrl.match(/\/(\d+)\/mod291-details/)?.[1];
+    const id = detailUrl.match(/\/(\d+)\/mod291-(?:seite\d+-)?details/)?.[1];
     if (!id) return;
     const imgSrc = el.find('.imgContainer img').attr('src');
     const imageId = imgSrc ? new URL(imgSrc, pageUrl).searchParams.get('ImageID') ?? undefined : undefined;
