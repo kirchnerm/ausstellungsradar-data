@@ -1,15 +1,30 @@
-# Ausstellungsradar – Daten
+# Finissage – Daten
 
 Öffentliche Ausstellungsdaten für Frankfurt, täglich aus kultur-frankfurt.de erzeugt.
-Feed: `https://kirchnerm.github.io/ausstellungsradar-data/exhibitions.json`
+Feed: `https://kirchnerm.github.io/finissage-data/exhibitions.json`
 
-- `pipeline/` – Scraper (kultur-frankfurt.de → `site/exhibitions.json`), täglich per GitHub Action
+- `pipeline/` – Scraper (kultur-frankfurt.de → `site/exhibitions.json`)
 - `data/overrides.json` – manuelle Korrekturen für Orte (Typ, Adresse, Koordinaten, Aliasse)
 - `data/venues-cache.json` – Geocoding-Cache (wird von der Pipeline gepflegt)
-- `site/` – veröffentlicht auf GitHub Pages
+- `site/` – wird als einzelner Commit in den Branch `gh-pages` gepusht und von GitHub Pages ausgeliefert (Bilder nur dort, nicht in `main`)
+- `scripts/daily.sh` – täglicher Lauf: scrapen → Daten nach `main` → `site/` nach `gh-pages`
+
+## Täglicher Lauf
+kultur-frankfurt.de liegt hinter Cloudflare und blockt Rechenzentrums-IPs (GitHub Actions bekommt 403).
+Deshalb läuft der Scraper lokal per launchd:
+
+```sh
+scripts/install-launchd.sh            # täglich 07:30 (oder: scripts/install-launchd.sh 6 0)
+launchctl kickstart gui/$(id -u)/de.kirchner.finissage-data   # sofort ausführen
+tail -f ~/Library/Logs/finissage-data.log
+scripts/install-launchd.sh --uninstall
+```
+
+Ist der Mac zur geplanten Zeit im Ruhezustand, holt macOS den Lauf nach dem Aufwachen nach. Bei Fehlern erscheint eine Mitteilung.
+Die GitHub Action (`ci.yml`) führt nur Tests und Typprüfung aus.
 
 ## Overrides
-Die Action gibt Warnungen wie `Typ unbekannt für Ort "X" (x-id)` aus. Dann in `data/overrides.json` unter `venues.<id>` ergänzen:
+Der Lauf gibt Warnungen wie `Typ unbekannt für Ort "X" (x-id)` aus. Dann in `data/overrides.json` unter `venues.<id>` ergänzen:
 `{ "type": "G" | "M" | "A", "street": "...", "zip": "...", "city": "...", "lat": 50.1, "lng": 8.6, "name": "..." }`.
 Wenn zwei IDs denselben Ort meinen: `"aliases": { "<id-falsch>": "<id-richtig>" }`.
 

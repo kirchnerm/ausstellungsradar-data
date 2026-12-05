@@ -1,0 +1,26 @@
+name: ci
+
+# Gescrapt wird lokal (scripts/daily.sh), weil kultur-frankfurt.de GitHub-Runner blockt.
+# Hier laufen nur Tests und Typprüfung.
+on:
+  push:
+    branches: [main]
+    paths: ['pipeline/**', '.github/workflows/**']
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: pipeline/package-lock.json
+      - run: npm ci
+        working-directory: pipeline
+      - run: npm test
+        working-directory: pipeline
+      - run: npm run typecheck
+        working-directory: pipeline
