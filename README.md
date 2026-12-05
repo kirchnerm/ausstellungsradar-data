@@ -7,7 +7,8 @@ Feed: `https://kirchnerm.github.io/ausstellungsradar-data/exhibitions.json`
 - `data/overrides.json` – manuelle Korrekturen für Orte (Typ, Adresse, Koordinaten, Aliasse)
 - `data/venues-cache.json` – Geocoding-Cache (wird von der Pipeline gepflegt)
 - `site/` – wird als einzelner Commit in den Branch `gh-pages` gepusht und von GitHub Pages ausgeliefert (Bilder nur dort, nicht in `main`)
-- `scripts/daily.sh` – täglicher Lauf: scrapen → Daten nach `main` → `site/` nach `gh-pages`
+- `scripts/daily.sh` – täglicher Lauf: scrapen → Daten nach `main` → `site/` per rsync auf den Webserver (ausstellungsradar.de) und nach `gh-pages` (Ausweichadresse)
+- `deploy/` – Caddy-Konfiguration für ausstellungsradar.de auf dem camaleon-Server (`deploy/install-caddy.sh`)
 
 ## Täglicher Lauf
 kultur-frankfurt.de liegt hinter Cloudflare und blockt Rechenzentrums-IPs (GitHub Actions bekommt 403).

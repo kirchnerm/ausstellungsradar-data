@@ -6,6 +6,8 @@ set -Eeuo pipefail
 
 REPO="$(cd "$(dirname "$0")/.." && pwd)"
 PAGES_BRANCH=gh-pages
+# Webserver (Caddy auf dem camaleon-Server, siehe deploy/ausstellungsradar.caddy)
+DEPLOY_TARGET="${RADAR_DEPLOY_TARGET:-kirchner@89.167.99.230:/var/www/ausstellungsradar/}"
 STAMP="$REPO/.git/published-tree"
 
 notify() { osascript -e "display notification \"$1\" with title \"Ausstellungsradar-Daten\"" >/dev/null 2>&1 || true; }
@@ -36,7 +38,11 @@ main() {
     echo "Daten committet und gepusht."
   fi
 
-  # 5. site/ als einzelnen Commit nach gh-pages (ohne Historie, damit Bilder das Repo nicht aufblähen)
+  # 5. site/ auf den Webserver (ausstellungsradar.de); --delete entfernt abgelaufene Bilder
+  rsync -az --delete --exclude .nojekyll -e "ssh -o BatchMode=yes -o ConnectTimeout=20" site/ "$DEPLOY_TARGET"
+  echo "Webserver aktualisiert."
+
+  # 6. site/ zusätzlich als einzelnen Commit nach gh-pages (Ausweichadresse) (ohne Historie, damit Bilder das Repo nicht aufblähen)
   TMP="$(mktemp -d)"
   cleanup() { rm -rf "$TMP"; }
   trap cleanup EXIT
