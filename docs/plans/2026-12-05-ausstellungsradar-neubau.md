@@ -6,7 +6,7 @@
 
 **Architecture:** Zwei Repos.
 
-**`finissage-data` (öffentlich)** mit Scraper, Workflow und Daten:
+**`ausstellungsradar-data` (öffentlich)** mit Scraper, Workflow und Daten:
 1. `pipeline/`: ein TypeScript-Scraper. Er liest Listen- und Detailseiten von kultur-frankfurt.de, ordnet den Orten einen Typ zu (Museum / Galerie / Ausstellungsraum) über die Rubrik-Seiten, ermittelt Koordinaten über OSM/Nominatim (mit Cache), verkleinert die Bilder und schreibt `site/exhibitions.json` + `site/images/`.
 2. `.github/workflows/scrape.yml`: läuft täglich, committet die JSON (für die Historie) und veröffentlicht `site/` auf GitHub Pages.
 
@@ -17,7 +17,7 @@ Es gibt keinen eigenen Server, keine Datenbank und kein Login.
 **Tech Stack:** Node 22, TypeScript, cheerio, sharp, vitest, tsx · GitHub Actions + GitHub Pages · Swift 6 / SwiftUI, MapKit, EventKitUI, swift-testing · XcodeGen
 
 **Ort der neuen Repos** (neben dem alten `exhibitionApp`, das unverändert bleibt):
-- `/Volumes/VielSpeicher/macbook-user/Documents/DEV/finissage-data`: öffentlich, auf GitHub Pages veröffentlicht. Pages ist bei öffentlichen Repos kostenlos, und die Historie der Daten ist für alle sichtbar.
+- `/Volumes/VielSpeicher/macbook-user/Documents/DEV/ausstellungsradar-data`: öffentlich, auf GitHub Pages veröffentlicht. Pages ist bei öffentlichen Repos kostenlos, und die Historie der Daten ist für alle sichtbar.
 - `/Volumes/VielSpeicher/macbook-user/Documents/DEV/exhibitionApp`: das bisherige private Repo, Branch `neubau-ios`. Die alte Cordova-App liegt in `archiv/`, die neue App in `ios/`. Es kennt nur die öffentliche Feed-URL.
 
 Der Plan liegt in beiden Repos unter `docs/plans/`.
@@ -76,15 +76,15 @@ Der Plan liegt in beiden Repos unter `docs/plans/`.
 ### Task 1: Daten-Repo anlegen (öffentlich)
 
 **Files:**
-- Create: `finissage-data/.gitignore`
-- Create: `finissage-data/README.md`
-- Create: `finissage-data/data/overrides.json`
-- Create: `finissage-data/data/venues-cache.json`
+- Create: `ausstellungsradar-data/.gitignore`
+- Create: `ausstellungsradar-data/README.md`
+- Create: `ausstellungsradar-data/data/overrides.json`
+- Create: `ausstellungsradar-data/data/venues-cache.json`
 
 **Step 1: Verzeichnis + git**
 ```bash
-mkdir -p /Volumes/VielSpeicher/macbook-user/Documents/DEV/finissage-data/{pipeline,data,site,docs/plans,.github/workflows}
-cd /Volumes/VielSpeicher/macbook-user/Documents/DEV/finissage-data
+mkdir -p /Volumes/VielSpeicher/macbook-user/Documents/DEV/ausstellungsradar-data/{pipeline,data,site,docs/plans,.github/workflows}
+cd /Volumes/VielSpeicher/macbook-user/Documents/DEV/ausstellungsradar-data
 git init -b main
 cp ../exhibitionApp/docs/plans/2026-12-05-ausstellungsradar-neubau.md docs/plans/
 ```
@@ -118,7 +118,7 @@ site/images/
 # Ausstellungsradar – Daten
 
 Öffentliche Ausstellungsdaten für Frankfurt, täglich aus kultur-frankfurt.de erzeugt.
-Feed: `https://<GITHUB_USER>.github.io/finissage-data/exhibitions.json`
+Feed: `https://<GITHUB_USER>.github.io/ausstellungsradar-data/exhibitions.json`
 
 - `pipeline/` – Scraper (kultur-frankfurt.de → `site/exhibitions.json`), täglich per GitHub Action
 - `data/overrides.json` – manuelle Korrekturen für Orte (Typ, Adresse, Koordinaten, Aliasse)
@@ -140,7 +140,7 @@ git add -A && git commit -m "chore: init repo"
 
 ## Phase 1 – Pipeline
 
-Alle Befehle in dieser Phase laufen in `finissage-data/pipeline`.
+Alle Befehle in dieser Phase laufen in `ausstellungsradar-data/pipeline`.
 
 ### Task 2: Pipeline-Gerüst
 
@@ -1522,13 +1522,13 @@ git add -A && git commit -m "ci: daily scrape and pages deploy"
 
 **Step 3: Repo auf GitHub anlegen und pushen. Diesen Schritt führt der Nutzer aus, denn er veröffentlicht Code.**
 ```bash
-gh repo create finissage-data --public --source . --push
+gh repo create ausstellungsradar-data --public --source . --push
 ```
 Danach: Repo → Settings → Pages → Source: **GitHub Actions**. Dann Actions → scrape → **Run workflow**.
 
 **Step 4: Prüfen**
 ```bash
-curl -sI https://<GITHUB_USER>.github.io/finissage-data/exhibitions.json | grep -iE 'HTTP|etag'
+curl -sI https://<GITHUB_USER>.github.io/ausstellungsradar-data/exhibitions.json | grep -iE 'HTTP|etag'
 ```
 Expected: `HTTP/2 200` und ein `etag`-Header. Mit diesem ETag `curl -sI -H 'If-None-Match: "<etag>"' …` aufrufen. Erwartet: `HTTP/2 304`.
 
@@ -2146,7 +2146,7 @@ targets:
 import Foundation
 
 enum Config {
-    static let feedURL = URL(string: "https://<GITHUB_USER>.github.io/finissage-data/exhibitions.json")!
+    static let feedURL = URL(string: "https://<GITHUB_USER>.github.io/ausstellungsradar-data/exhibitions.json")!
     static let contactMail = "hallo@ausstellungsradar.de"
 }
 ```
@@ -2284,7 +2284,7 @@ struct RootView: View {
 **Step 8: Seed + Skript**
 ```bash
 mkdir -p App/Resources scripts
-cp ../../finissage-data/site/exhibitions.json App/Resources/seed.json
+cp ../../ausstellungsradar-data/site/exhibitions.json App/Resources/seed.json
 cat > scripts/update-seed.sh <<'EOF'
 #!/bin/sh
 # Vor jedem App-Store-Release: aktuellen Feed als Startbestand ins Bundle legen.
@@ -2821,7 +2821,7 @@ git add -A && git commit -m "feat(ios): info screen"
 
 **Step 1: Alle Tests**
 ```bash
-(cd ../../finissage-data/pipeline && npm test && npm run typecheck)
+(cd ../../ausstellungsradar-data/pipeline && npm test && npm run typecheck)
 (cd RadarKit && swift test)
 ```
 Expected: alles grün

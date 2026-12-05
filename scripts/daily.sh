@@ -6,10 +6,10 @@ set -Eeuo pipefail
 
 REPO="$(cd "$(dirname "$0")/.." && pwd)"
 PAGES_BRANCH=gh-pages
-STAMP="$REPO/.git/finissage-published-tree"
+STAMP="$REPO/.git/published-tree"
 
-notify() { osascript -e "display notification \"$1\" with title \"Finissage-Daten\"" >/dev/null 2>&1 || true; }
-trap 'notify "Täglicher Lauf fehlgeschlagen – siehe ~/Library/Logs/finissage-data.log"' ERR
+notify() { osascript -e "display notification \"$1\" with title \"Ausstellungsradar-Daten\"" >/dev/null 2>&1 || true; }
+trap 'notify "Täglicher Lauf fehlgeschlagen – siehe ~/Library/Logs/ausstellungsradar-data.log"' ERR
 
 main() {
   echo "=== $(date '+%F %T') ==="

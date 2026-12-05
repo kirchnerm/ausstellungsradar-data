@@ -1,7 +1,7 @@
-# Finissage – Daten
+# Ausstellungsradar – Daten
 
 Öffentliche Ausstellungsdaten für Frankfurt, täglich aus kultur-frankfurt.de erzeugt.
-Feed: `https://kirchnerm.github.io/finissage-data/exhibitions.json`
+Feed: `https://kirchnerm.github.io/ausstellungsradar-data/exhibitions.json`
 
 - `pipeline/` – Scraper (kultur-frankfurt.de → `site/exhibitions.json`)
 - `data/overrides.json` – manuelle Korrekturen für Orte (Typ, Adresse, Koordinaten, Aliasse)
@@ -11,13 +11,13 @@ Feed: `https://kirchnerm.github.io/finissage-data/exhibitions.json`
 
 ## Täglicher Lauf
 kultur-frankfurt.de liegt hinter Cloudflare und blockt Rechenzentrums-IPs (GitHub Actions bekommt 403).
-Deshalb läuft der Scraper lokal per launchd, in einem eigenen Clone unter `~/.local/share/finissage-data`.
+Deshalb läuft der Scraper lokal per launchd, in einem eigenen Clone unter `~/.local/share/ausstellungsradar-data`.
 Der Grund: Hintergrundjobs dürfen ohne Freigabe nicht auf externe Volumes zugreifen. Der Clone holt sich vor jedem Lauf per `git pull` den aktuellen Stand.
 
 ```sh
 scripts/install-launchd.sh            # täglich 07:30 (oder: scripts/install-launchd.sh 6 0)
-launchctl kickstart gui/$(id -u)/de.kirchner.finissage-data   # sofort ausführen
-tail -f ~/Library/Logs/finissage-data.log
+launchctl kickstart gui/$(id -u)/de.kirchner.ausstellungsradar-data   # sofort ausführen
+tail -f ~/Library/Logs/ausstellungsradar-data.log
 scripts/install-launchd.sh --uninstall
 ```
 
