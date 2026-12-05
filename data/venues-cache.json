@@ -1,1 +1,154 @@
-{}
+{
+  "arte-giani": {
+    "lat": 50.1150154,
+    "lng": 8.6683448
+  },
+  "atelier-goldstein-der-lebenshilfe-frankfurt-am-main": {
+    "lat": 50.0969821,
+    "lng": 8.685545
+  },
+  "ausstellungsraum-becker": {
+    "lat": 50.0998232,
+    "lng": 8.7145974
+  },
+  "basis-e-v": {
+    "lat": 50.1078505,
+    "lng": 8.6715332
+  },
+  "bernhard-knaus-fine-art-gmbh": {
+    "lat": 50.1083912,
+    "lng": 8.6594193
+  },
+  "caricatura-museum": {
+    "lat": 50.1101269,
+    "lng": 8.6852614
+  },
+  "christel-wagner-galerie": {
+    "lat": 50.1119717,
+    "lng": 8.6863004
+  },
+  "deutscher-werkbund-hessen-e-v": {
+    "lat": 50.1103536,
+    "lng": 8.6865651
+  },
+  "die-galerie": {
+    "lat": 50.1229823,
+    "lng": 8.6616445
+  },
+  "e30-gallery": {
+    "lat": 50.1265235,
+    "lng": 8.6934674
+  },
+  "filiale": {
+    "lat": 50.1155627,
+    "lng": 8.682726
+  },
+  "fotografie-forum-frankfurt": {
+    "lat": 50.1113365,
+    "lng": 8.6835086
+  },
+  "frankfurter-kunstlerclub-e-v": {
+    "lat": 50.1180811,
+    "lng": 8.6774121
+  },
+  "frankfurter-kunstverein": {
+    "lat": 50.1107909,
+    "lng": 8.6827718
+  },
+  "frankfurter-westend-galerie": {
+    "lat": 50.1147963,
+    "lng": 8.6591251
+  },
+  "galerie-barbara-von-stechow": {
+    "lat": 50.1222355,
+    "lng": 8.661815
+  },
+  "galerie-drei-konig": {
+    "lat": 50.1064191,
+    "lng": 8.6850457
+  },
+  "galerie-hanna-bekker-vom-rath": {
+    "lat": 50.1116508,
+    "lng": 8.6840447
+  },
+  "galerie-heike-strelow": {
+    "lat": 50.1123928,
+    "lng": 8.6924509
+  },
+  "galerie-jurgen-georg-wolfstadter": {
+    "lat": 50.1296322,
+    "lng": 8.6959338
+  },
+  "galerie-leuenroth": {
+    "lat": 50.1107231,
+    "lng": 8.6867631
+  },
+  "galerie-perpetuel": {
+    "lat": 50.1059073,
+    "lng": 8.6847499
+  },
+  "heussenstamm-stiftung": {
+    "lat": 50.1111891,
+    "lng": 8.682342
+  },
+  "jacky-strenz-galerie": {
+    "lat": 50.1098662,
+    "lng": 8.6881719
+  },
+  "japan-art-galerie": {
+    "lat": 50.1116161,
+    "lng": 8.6849545
+  },
+  "kai-middendorff-galerie": {
+    "lat": 50.1083912,
+    "lng": 8.6594193
+  },
+  "kunstkulturkirche-allerheiligen-forum-fur-moderne-kunst-und-neue-musik": {
+    "lat": 50.116769,
+    "lng": 8.7029118
+  },
+  "liebieghaus-skulpturensammlung": {
+    "lat": 50.1020077,
+    "lng": 8.6717853
+  },
+  "museum-giersch-der-goethe-universitat": {
+    "lat": 50.1013756,
+    "lng": 8.6702302
+  },
+  "portikus": {
+    "lat": 50.1080113,
+    "lng": 8.6873149
+  },
+  "schirn-kunsthalle-frankfurt": {
+    "lat": 50.1102096,
+    "lng": 8.6821665
+  },
+  "schlieder-contemporary": {
+    "lat": 50.112077,
+    "lng": 8.6826414
+  },
+  "stadel-museum": {
+    "lat": 50.1032187,
+    "lng": 8.6738203
+  },
+  "studiengalerie-1-357-goethe-universitat-frankfurt-am-main": {
+    "lat": 50.1255948,
+    "lng": 8.6683238
+  },
+  "tower-mmk": {
+    "lat": 50.1105687,
+    "lng": 8.6729771
+  },
+  "villa-102-der-kfw-stiftung": {
+    "lat": 50.1196999,
+    "lng": 8.6582463
+  },
+  "zentralbibliothek": {
+    "lat": 50.1131502,
+    "lng": 8.6843298
+  },
+  "zollamt-mmk": {
+    "lat": 50.1112718,
+    "lng": 8.684417
+  }
+}

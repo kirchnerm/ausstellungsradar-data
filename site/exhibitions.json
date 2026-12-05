@@ -1,0 +1,1273 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-05T17:54:33.298Z",
+  "venues": {
+    "arte-giani": {
+      "name": "Arte Giani",
+      "street": "Taunusanlage 18",
+      "zip": "60325",
+      "city": "Frankfurt am Main",
+      "phone": "+49 (0) 69 97583788",
+      "website": "http://www.artegiani.com",
+      "type": "G",
+      "id": "arte-giani",
+      "lat": 50.1150154,
+      "lng": 8.6683448
+    },
+    "atelier-goldstein-der-lebenshilfe-frankfurt-am-main": {
+      "name": "Atelier Goldstein der Lebenshilfe Frankfurt am Main",
+      "street": "Mittlerer Hasenpfad 5",
+      "zip": "60598",
+      "city": "Frankfurt am Main",
+      "phone": "+49 (0) 69 20172023",
+      "website": "http://www.atelier-goldstein.de",
+      "id": "atelier-goldstein-der-lebenshilfe-frankfurt-am-main",
+      "type": "A",
+      "lat": 50.0969821,
+      "lng": 8.685545
+    },
+    "ausstellungsraum-becker": {
+      "name": "Ausstellungsraum Becker",
+      "type": "A",
+      "street": "Balduinstraße 35",
+      "zip": "60599",
+      "city": "Frankfurt am Main",
+      "website": "https://www.ausstellungsraum-becker.de",
+      "id": "ausstellungsraum-becker",
+      "lat": 50.0998232,
+      "lng": 8.7145974
+    },
+    "basis-e-v": {
+      "name": "basis e.V.",
+      "street": "Gutleutstraße 8-12",
+      "zip": "60329",
+      "city": "Frankfurt am Main",
+      "phone": "+49 (0) 69 40037617",
+      "website": "http://www.basis-frankfurt.de",
+      "id": "basis-e-v",
+      "type": "A",
+      "lat": 50.1078505,
+      "lng": 8.6715332
+    },
+    "bernhard-knaus-fine-art-gmbh": {
+      "name": "Bernhard Knaus Fine Art GmbH",
+      "street": "Niddastraße 84",
+      "zip": "60329",
+      "city": "Frankfurt am Main",
+      "phone": "+49 (0) 69 24450768",
+      "website": "http://bernhardknaus.com",
+      "id": "bernhard-knaus-fine-art-gmbh",
+      "type": "G",
+      "lat": 50.1083912,
+      "lng": 8.6594193
+    },
+    "caricatura-museum": {
+      "name": "Caricatura Museum",
+      "street": "Weckmarkt 17",
+      "zip": "60311",
+      "city": "Frankfurt am Main",
+      "phone": "+49 (0) 69 212 30161",
+      "website": "https://caricatura-museum.de/",
+      "id": "caricatura-museum",
+      "type": "M",
+      "lat": 50.1101269,
+      "lng": 8.6852614
+    },
+    "christel-wagner-galerie": {
+      "name": "CHRISTEL WAGNER GALERIE",
+      "street": "Fahrgasse 22",
+      "zip": "60311",
+      "city": "Frankfurt am Main",
+      "phone": "+49 (0) 69 21996932",
+      "website": "http://www.christel-wagner-galerie.de",
+      "id": "christel-wagner-galerie",
+      "type": "G",
+      "lat": 50.1119717,
+      "lng": 8.6863004
+    },
+    "deutscher-werkbund-hessen-e-v": {
+      "name": "Deutscher Werkbund Hessen e.V.",
+      "street": "Weckmarkt 5",
+      "zip": "60311",
+      "city": "Frankfurt am Main",
+      "phone": "+49 (0) 69 28 55 80",
+      "website": "http://www.deutscher-werkbund.de",
+      "type": "A",
+      "id": "deutscher-werkbund-hessen-e-v",
+      "lat": 50.1103536,
+      "lng": 8.6865651
+    },
+    "die-galerie": {
+      "name": "DIE GALERIE",
+      "street": "Grüneburgweg 123",
+      "zip": "60323",
+      "city": "Frankfurt am Main",
+      "phone": "+49 (0) 69 9714710",
+      "website": "http://www.die-galerie.com",
+      "id": "die-galerie",
+      "type": "G",
+      "lat": 50.1229823,
+      "lng": 8.6616445
+    },
+    "e30-gallery": {
+      "name": "E30 Gallery",
+      "street": "Egenolffstraße 30",
+      "zip": "60316",
+      "city": "Frankfurt am Main",
+      "website": "https://www.e30gallery.com",
+      "id": "e30-gallery",
+      "type": "G",
+      "lat": 50.1265235,
+      "lng": 8.6934674
+    },
+    "filiale": {
+      "name": "FILIALE",
+      "type": "G",
+      "street": "Stiftstraße 14",
+      "zip": "60313",
+      "city": "Frankfurt am Main",
+      "website": "https://www.galerie-filiale.de",
+      "id": "filiale",
+      "lat": 50.1155627,
+      "lng": 8.682726
+    },
+    "fotografie-forum-frankfurt": {
+      "name": "Fotografie Forum Frankfurt",
+      "street": "Braubachstraße 30-32",
+      "zip": "60311",
+      "city": "Frankfurt am Main",
+      "phone": "+49 (0) 69 291726",
+      "website": "http://www.fffrankfurt.org/",
+      "id": "fotografie-forum-frankfurt",
+      "type": "M",
+      "lat": 50.1113365,
+      "lng": 8.6835086
+    },
+    "frankfurter-kunstlerclub-e-v": {
+      "name": "Frankfurter Künstlerclub e.V.",
+      "street": "Bockenheimer Anlage 5",
+      "zip": "60322",
+      "city": "Frankfurt am Main",
+      "phone": "+49 (0) 69 281794",
+      "website": "https://www.frankfurter-kuenstlerclub.de/",
+      "type": "A",
+      "id": "frankfurter-kunstlerclub-e-v",
+      "lat": 50.1180811,
+      "lng": 8.6774121
+    },
+    "frankfurter-kunstverein": {
+      "name": "Frankfurter Kunstverein",
+      "street": "Markt 44",
+      "zip": "60311",
+      "city": "Frankfurt am Main",
+      "phone": "+49 (0) 69 2193140",
+      "website": "http://www.fkv.de",
+      "id": "frankfurter-kunstverein",
+      "type": "M",
+      "lat": 50.1107909,
+      "lng": 8.6827718
+    },
+    "frankfurter-westend-galerie": {
+      "name": "Frankfurter Westend Galerie",
+      "street": "Arndtstraße 12",
+      "zip": "60325",
+      "city": "Frankfurt am Main",
+      "phone": "+49 (0) 69 746752",
+      "website": "http://www.div-web.de",
+      "id": "frankfurter-westend-galerie",
+      "type": "G",
+      "lat": 50.1147963,
+      "lng": 8.6591251
+    },
+    "galerie-barbara-von-stechow": {
+      "name": "Galerie Barbara von Stechow",
+      "street": "Feldbergstraße 28",
+      "zip": "60323",
+      "city": "Frankfurt am Main",
+      "phone": "+49 (0) 69 722244",
+      "website": "http://www.galerie-von-stechow.com",
+      "id": "galerie-barbara-von-stechow",
+      "type": "G",
+      "lat": 50.1222355,
+      "lng": 8.661815
+    },
+    "galerie-drei-konig": {
+      "name": "Galerie Drei König",
+      "street": "Oppenheimer Straße 20-24",
+      "zip": "60594",
+      "city": "Frankfurt am Main",
+      "id": "galerie-drei-konig",
+      "type": "G",
+      "lat": 50.1064191,
+      "lng": 8.6850457
+    },
+    "galerie-hanna-bekker-vom-rath": {
+      "name": "GALERIE HANNA BEKKER VOM RATH",
+      "street": "Braubachstraße 12",
+      "zip": "60311",
+      "city": "Frankfurt am Main",
+      "phone": "+49 (0) 69 281085",
+      "website": "http://www.galeriehannabekkervomrath.de",
+      "id": "galerie-hanna-bekker-vom-rath",
+      "type": "G",
+      "lat": 50.1116508,
+      "lng": 8.6840447
+    },
+    "galerie-heike-strelow": {
+      "name": "Galerie Heike Strelow",
+      "street": "Lange Straße 31",
+      "zip": "60311",
+      "city": "Frankfurt am Main",
+      "phone": "+49 (0) 69 48005440",
+      "website": "http://www.galerieheikestrelow.de",
+      "id": "galerie-heike-strelow",
+      "type": "G",
+      "lat": 50.1123928,
+      "lng": 8.6924509
+    },
+    "galerie-jurgen-georg-wolfstadter": {
+      "name": "Galerie Jürgen Georg Wolfstädter",
+      "street": "Rotlintstraße 98",
+      "zip": "60389",
+      "city": "Frankfurt am Main",
+      "website": "http://www.wolfstaedter.de",
+      "id": "galerie-jurgen-georg-wolfstadter",
+      "type": "G",
+      "lat": 50.1296322,
+      "lng": 8.6959338
+    },
+    "galerie-leuenroth": {
+      "name": "Galerie Leuenroth",
+      "street": "Fahrgasse 15",
+      "zip": "60311",
+      "city": "Frankfurt am Main",
+      "phone": "+49 (0) 69 92039971",
+      "website": "http://www.galerieleuenroth.de",
+      "id": "galerie-leuenroth",
+      "type": "G",
+      "lat": 50.1107231,
+      "lng": 8.6867631
+    },
+    "galerie-perpetuel": {
+      "name": "Galerie Perpétuel",
+      "street": "Oppenheimer Straße 39",
+      "zip": "60594",
+      "city": "Frankfurt am Main",
+      "id": "galerie-perpetuel",
+      "type": "G",
+      "lat": 50.1059073,
+      "lng": 8.6847499
+    },
+    "heussenstamm-stiftung": {
+      "name": "Heussenstamm-Stiftung",
+      "street": "Braubachstraße 34",
+      "zip": "60311",
+      "city": "Frankfurt am Main",
+      "phone": "+49 (0) 69 1310016",
+      "website": "http://www.heussenstamm.de",
+      "id": "heussenstamm-stiftung",
+      "type": "A",
+      "lat": 50.1111891,
+      "lng": 8.682342
+    },
+    "jacky-strenz-galerie": {
+      "name": "Jacky Strenz Galerie",
+      "street": "Kurt-Schumacher-Straße 2",
+      "zip": "60311",
+      "city": "Frankfurt am Main",
+      "phone": "+49 (0) 69 21999870",
+      "website": "http://jackystrenz.com/",
+      "id": "jacky-strenz-galerie",
+      "type": "G",
+      "lat": 50.1098662,
+      "lng": 8.6881719
+    },
+    "japan-art-galerie": {
+      "name": "Japan Art Galerie",
+      "street": "Braubachstraße 9",
+      "zip": "60311",
+      "city": "Frankfurt am Main",
+      "phone": "+49 (0) 69 282839",
+      "website": "http://www.japan-art.com",
+      "id": "japan-art-galerie",
+      "type": "G",
+      "lat": 50.1116161,
+      "lng": 8.6849545
+    },
+    "kai-middendorff-galerie": {
+      "name": "KAI MIDDENDORFF GALERIE",
+      "street": "Niddastraße 84",
+      "zip": "60329",
+      "city": "Frankfurt am Main",
+      "phone": "+49 (0) 69 74309035",
+      "website": "http://www.kaimiddendorff.de",
+      "id": "kai-middendorff-galerie",
+      "type": "G",
+      "lat": 50.1083912,
+      "lng": 8.6594193
+    },
+    "kunstkulturkirche-allerheiligen-forum-fur-moderne-kunst-und-neue-musik": {
+      "name": "KunstKulturKirche Allerheiligen Forum für Moderne Kunst und Neue Musik",
+      "street": "Thüringer Straße 35",
+      "zip": "60316",
+      "city": "Frankfurt am Main",
+      "phone": "+49 (0) 69 90430815",
+      "website": "http://www.kunstkulturkirche.de",
+      "id": "kunstkulturkirche-allerheiligen-forum-fur-moderne-kunst-und-neue-musik",
+      "type": "A",
+      "lat": 50.116769,
+      "lng": 8.7029118
+    },
+    "liebieghaus-skulpturensammlung": {
+      "name": "Liebieghaus Skulpturensammlung",
+      "street": "Schaumainkai (Museumsufer) 71",
+      "zip": "60596",
+      "city": "Frankfurt am Main",
+      "phone": "+49 (0) 69 605098 200",
+      "website": "https://www.liebieghaus.de/de",
+      "id": "liebieghaus-skulpturensammlung",
+      "type": "M",
+      "lat": 50.1020077,
+      "lng": 8.6717853
+    },
+    "museum-giersch-der-goethe-universitat": {
+      "name": "Museum Giersch der Goethe-Universität",
+      "street": "Schaumainkai (Museumsufer) 83",
+      "zip": "60596",
+      "city": "Frankfurt am Main",
+      "phone": "+49 (0) 69 13821010",
+      "website": "https://www.mggu.de/",
+      "id": "museum-giersch-der-goethe-universitat",
+      "type": "M",
+      "lat": 50.1013756,
+      "lng": 8.6702302
+    },
+    "portikus": {
+      "name": "Portikus",
+      "street": "Alte Brücke (Main) 2",
+      "zip": "60594",
+      "city": "Frankfurt am Main",
+      "phone": "+49 (0) 69 962 4454 11",
+      "website": "https://www.portikus.de/de",
+      "id": "portikus",
+      "type": "M",
+      "lat": 50.1080113,
+      "lng": 8.6873149
+    },
+    "schirn-kunsthalle-frankfurt": {
+      "name": "Schirn Kunsthalle Frankfurt",
+      "street": "Römerberg",
+      "zip": "60311",
+      "city": "Frankfurt am Main",
+      "phone": "+49 (0) 69 299882 0",
+      "website": "https://www.schirn.de",
+      "id": "schirn-kunsthalle-frankfurt",
+      "type": "M",
+      "lat": 50.1102096,
+      "lng": 8.6821665
+    },
+    "schlieder-contemporary": {
+      "name": "Schlieder Contemporary",
+      "type": "G",
+      "street": "Berliner Straße 32",
+      "zip": "60311",
+      "city": "Frankfurt am Main",
+      "website": "https://www.schliedercontemporary.com",
+      "id": "schlieder-contemporary",
+      "lat": 50.112077,
+      "lng": 8.6826414
+    },
+    "stadel-museum": {
+      "name": "Städel Museum",
+      "street": "Schaumainkai (Museumsufer) 63",
+      "zip": "60596",
+      "city": "Frankfurt am Main",
+      "phone": "+49 (0) 69 60 50 98 200",
+      "website": "https://www.staedelmuseum.de/de",
+      "id": "stadel-museum",
+      "type": "M",
+      "lat": 50.1032187,
+      "lng": 8.6738203
+    },
+    "studiengalerie-1-357-goethe-universitat-frankfurt-am-main": {
+      "name": "Studiengalerie 1.357",
+      "type": "A",
+      "street": "Norbert-Wollheim-Platz 1",
+      "zip": "60323",
+      "city": "Frankfurt am Main",
+      "website": "https://studiengalerie-1357.de/",
+      "id": "studiengalerie-1-357-goethe-universitat-frankfurt-am-main",
+      "lat": 50.1255948,
+      "lng": 8.6683238
+    },
+    "tower-mmk": {
+      "name": "TOWER MMK",
+      "street": "Taunustor 1",
+      "zip": "60310",
+      "city": "Frankfurt am Main",
+      "phone": "+49 (0) 69 212 73165",
+      "website": "https://www.mmk.art/de",
+      "id": "tower-mmk",
+      "type": "M",
+      "lat": 50.1105687,
+      "lng": 8.6729771
+    },
+    "villa-102-der-kfw-stiftung": {
+      "name": "Villa 102 der KfW Stiftung",
+      "street": "Bockenheimer Landstraße 102",
+      "zip": "60325",
+      "city": "Frankfurt am Main",
+      "website": "https://kfw-stiftung.de/villa-102",
+      "id": "villa-102-der-kfw-stiftung",
+      "type": "A",
+      "lat": 50.1196999,
+      "lng": 8.6582463
+    },
+    "zentralbibliothek": {
+      "name": "Zentralbibliothek",
+      "street": "Hasengasse 4",
+      "zip": "60311",
+      "city": "Frankfurt am Main",
+      "phone": "+49 (0) 69 212 38080",
+      "type": "A",
+      "id": "zentralbibliothek",
+      "lat": 50.1131502,
+      "lng": 8.6843298
+    },
+    "zollamt-mmk": {
+      "name": "ZOLLAMT MMK",
+      "street": "Domstraße 3",
+      "zip": "60311",
+      "city": "Frankfurt am Main",
+      "phone": "+49 (0) 69 212 30447",
+      "website": "https://www.mmk.art/de",
+      "id": "zollamt-mmk",
+      "type": "M",
+      "lat": 50.1112718,
+      "lng": 8.684417
+    }
+  },
+  "exhibitions": [
+    {
+      "id": "kf-86464",
+      "title": "Eva Weingärtner: the way in is the way out",
+      "start": "2026-11-26",
+      "end": "2026-12-05",
+      "venueId": "ausstellungsraum-becker",
+      "teaser": "Einzelausstellung",
+      "paragraphs": [
+        "Einzelausstellung",
+        "Künstlerinnengespräch mit Dr. Isa Bickmann 5. Dezember 2026, 16 Uhr Öffnungszeiten: 28. November, 2. und 5. Dezember jeweils 14 - 18 Uhr",
+        "Individuelle Termine nach telefonischer Vereinbarung unter 0163 6081179",
+        "Ausstellungsraum Becker Balduinstrasse 35 60599 Frankfurt / Oberrad",
+        "www.ausstellungsraum-becker.de"
+      ],
+      "image": {
+        "thumb": "images/kf-86464-55991-thumb.jpg",
+        "full": "images/kf-86464-55991-full.jpg",
+        "credit": "© Eva Weingärtner"
+      },
+      "sourceUrl": "https://www.kultur-frankfurt.de/portal/de/startseite/22EvaWeingaertner3athewayinisthewayout22vom26.Novemberbis5.Dezember2026imAusstellungsraumBecker/7/1277/86464/mod291-details1/1159.aspx",
+      "firstSeen": "2026-12-05"
+    },
+    {
+      "id": "kf-95135",
+      "title": "RACHEL VON MORGENSTERN: PENUMBRA",
+      "start": "2026-10-30",
+      "end": "2026-12-05",
+      "venueId": "filiale",
+      "teaser": "Neue Werke",
+      "paragraphs": [
+        "Neue Werke",
+        "FILIALE Stiftstraße 14 60313 Frankfurt/Main 069 7805 10 90 [email protected] www.galerie-filiale.de"
+      ],
+      "image": {
+        "thumb": "images/kf-95135-54241-thumb.jpg",
+        "full": "images/kf-95135-54241-full.jpg",
+        "credit": "Rachel von Morgenstern, Fledermäuse, 2022"
+      },
+      "sourceUrl": "https://www.kultur-frankfurt.de/portal/de/startseite/22RACHELVONMORGENSTERN3aPENUMBRA22vom30.Oktoberbis5.Dezember2026inderFILIALE/7/1277/95135/mod291-details1/1159.aspx",
+      "firstSeen": "2026-12-05"
+    },
+    {
+      "id": "kf-100371",
+      "title": "Grande Finale",
+      "start": "2026-11-18",
+      "end": "2026-12-06",
+      "venueId": "frankfurter-kunstlerclub-e-v",
+      "teaser": "Werke von Mitgliedern des Frankfurter Künstlerclubs",
+      "paragraphs": [
+        "Werke von Mitgliedern des Frankfurter Künstlerclubs",
+        "Öffnungszeiten: Mi-So von 12 - 17 Uhr",
+        "Die Ausstellungen findet statt im Nebbienschen Gartenhaus Bockenheimer Anlage, beim Hilton-Hotel zwischen Alter Oper und Eschenheimer Turm",
+        "U-Bahn: Eschenheimer Tor, Alte Oper",
+        "P-Haus: Alte Oper, Schillerpassage, Börse"
+      ],
+      "image": {
+        "thumb": "images/kf-100371-4309-thumb.jpg",
+        "full": "images/kf-100371-4309-full.jpg",
+        "credit": "E.-D. Haberland"
+      },
+      "sourceUrl": "https://www.kultur-frankfurt.de/portal/de/startseite/22GrandeFinale22vom18.Novemberbis6.Dezember2026vomFrankfurterKuenstlerclubimNebbienschenGartenhaus/7/1277/100371/mod291-details1/1159.aspx",
+      "firstSeen": "2026-12-05"
+    },
+    {
+      "id": "kf-89231",
+      "title": "Marianne Mispelaëre - From One Hand to Another",
+      "start": "2026-09-04",
+      "end": "2026-12-06",
+      "venueId": "basis-e-v",
+      "teaser": "Marianne Mispelaëre rückt in ihrer Arbeit kleine Gesten und leise Zeichen des Zusammenlebens in den Fokus.",
+      "paragraphs": [
+        "Marianne Mispelaëre rückt in ihrer Arbeit kleine Gesten und leise Zeichen des Zusammenlebens in den Fokus. In Zeichnungen, Videos, Fotografien, Texten und Installationen erforscht sie Details und Spuren des menschlichen Lebens und sozialen Miteinanders und schafft dabei teils flüchtige, teils bleibende Werke. Dabei agiert sie als eine aufmerksame Beobachterin und beleuchtet die verschiedenen Dimensionen dessen, was Gesellschaft ausmacht.",
+        "In ihren poetisch anmutenden Arbeiten ist das Thema der Sprache zentral: Wie wir uns ausdrücken, bestimmt unsere Vorstellungen und Wahrnehmungen, es formt und verfestigt Hierarchien und Machtstrukturen. So kann Sprache vereinen, aber auch spalten und befindet sich dabei selbst in ständiger Bewegung, Veränderung und Übersetzung. In der Praxis von Marianne Mispelaëre wird Sprache zu einem Instrument, um verankerte gesellschaftliche Prozesse und zwischenmenschliche Beziehungen sichtbar zu machen, aufzubrechen und neu zu denken.",
+        "Bei basis e. V. sind nun mit „From one hand to another“ neue und bestehende Werke von Marianne Mispelaëre erstmals umfassend in Deutschland zu sehen. Die Ausstellung lädt zum Teilnehmen und Verweilen ein."
+      ],
+      "image": {
+        "thumb": "images/kf-89231-55009-thumb.jpg",
+        "full": "images/kf-89231-55009-full.jpg",
+        "credit": "basis e.V. Gutleutstraße 8-12, Foto: Günther Dächert, 2014 © basis e.V."
+      },
+      "sourceUrl": "https://www.kultur-frankfurt.de/portal/de/startseite/22MarianneMispelac3abre-FromOneHandtoAnother22vom4.Septemberbis6.Dezember2026inderbasis/7/1277/89231/mod291-details1/1159.aspx",
+      "firstSeen": "2026-12-05"
+    },
+    {
+      "id": "kf-105210",
+      "title": "Rashiyah Elanga. Another dream under the Troposphere",
+      "start": "2026-11-04",
+      "end": "2026-12-09",
+      "venueId": "studiengalerie-1-357-goethe-universitat-frankfurt-am-main",
+      "teaser": "Die Ausstellung in der Studiengalerie 1.357 knüpft an das Seminar „Digital Cosmologies“ an und ist Teil einer Kooperation mit dem Museum Giersch der Goethe-Universität und dem ATELIERFRANKFURT",
+      "paragraphs": [
+        "In „Another dream under the Troposphere“ (2023, Video, 18 min) begibt sich Eli auf eine Reise in den Weltraum, um die Möglichkeiten einer zukünftigen menschlichen Besiedlung des Jupitermonds Europa zu erforschen. Doch im Verlauf dieser Mission werden sowohl Elis Selbstverständnis als auch Elis utopische Vorstellung eines Lebens auf Europa zunehmend erschüttert: Inwiefern lässt sich ein Leben auf dem Mond mit Elis Identität vereinbaren, und wird Eli von dessen Bewohner*innen akzeptier werden? Aus einer afrofuturistischen Perspektive verknüpft Elanga die Expansion ins Weltall mit kolonialen Kontinuitäten und Fragen Schwarzer Identität. Damit bringt they eine dekoloniale Perspektive in aktuelle Debatten über die Nutzung des Weltraums ein und hinterfragt die Machtverhältnisse, die die Vorstellungen von Expansion und Fortschritt prägen. Die Frage, wem die Zukunft gehört und wer sie gestalten darf, spiegelt sich auch in der Ästhetik der Arbeit wider: Die DIY-artige Bildsprache aus Film und digitaler Fotocollage widersetzt sich der Vorstellung, dass die Imagination des Weltraums einer hochtechnologisierten, institutionell legitimierten Bildproduktion vorbehalten ist. Stattdessen lässt sie den scheinbar unzugänglichen Kosmos als einen Raum erscheinen, dessen Bilder und Erzählungen sich aneignen, hinterfragen und neu gestalten lassen.",
+        "Die Ausstellung in der Studiengalerie 1.357 knüpft an das Seminar „Digital Cosmologies“ an und ist Teil einer Kooperation mit dem Museum Giersch der Goethe-Universität und dem ATELIERFRANKFURT. Das Museum Giersch zeigt vom 6. November 2026 bis zum 30. Mai 2027 die Ausstellung „Deep Field“. In diesem Kontext findet dort am 21. November 2026 die Performance-Nacht „Tomorrow’s realm“ mit Ege Aktepe, Jiyoung Wi, Thomias Radin, Weronika Wysocka, Oksana Pawelko und Charmaine Poh statt. Kuratiert wird die Veranstaltung von Studierenden der Curatorial Studies der Goethe-Universität Frankfurt und der Hochschule für Bildende Künste–Städelschule. Das ATELIERFRANKFURT e. V. zeigt vom 30. Oktober 2026 bis zum 11. Februar 2027 die Ausstellung „From Dust to Data“ von Nina Caviezel."
+      ],
+      "image": {
+        "thumb": "images/kf-105210-55968-thumb.jpg",
+        "full": "images/kf-105210-55968-full.jpg",
+        "credit": "Rashiyah Elanga, Another dream under the Troposphere, Filmstill, © the artist, Courtesy: the artist"
+      },
+      "sourceUrl": "https://www.kultur-frankfurt.de/portal/de/startseite/22RashiyahElanga.AnotherdreamundertheTroposphere22vom4.Novemberbis9.Dezember2026inderStudiengalerie1.3572cGoethe-UniversitaetFrankfurtamMain/7/1277/105210/mod291-details1/1159.aspx",
+      "firstSeen": "2026-12-05"
+    },
+    {
+      "id": "kf-60620",
+      "title": "Die tiefe Form",
+      "start": "2026-10-26",
+      "end": "2026-12-12",
+      "venueId": "galerie-jurgen-georg-wolfstadter",
+      "teaser": "Werke von malatsion und Anja Sieber",
+      "paragraphs": [
+        "Wie viel Natur liegt im Verborgenen, und was geschieht an der Schnittstelle zwischen wissenschaftlicher Erfassung und künstlerischer Transformation? Mit malatsion und Anja Sieber treffen zwei außergewöhnliche Positionen aufeinander, die der Natur mit analytischem Blick und philosophischer Schärfe auf den Grund gehen.",
+        "In ihrer fortlaufenden Serie Im Regenwald verbindet malatsion Monotypie-Zeichnungen in schwarzer Ölfarbe auf Glas mit lichtbildhaften Erzählungen. Inspiriert von Stop-Motion und Graphic Novels entfaltet sich ein ephemerer Lebenskampf: Insekten treffen auf die unerbittliche Mechanik von Kettensägen, Traktoren und Baggern.",
+        "Anja Siebers digitale Bildwelten bewegen sich zwischen dem Sichtbaren und dem, was sich erst im Moment der Betrachtung konstituiert. Ausgehend von dreidimensionalen und fotografischen Vermessungen von Räumen und Körpern löst Sieber die gegebene Ordnung auf. Durch Überlagerung von Fragmenten und das Setzen gezielter Leerstellen entstehen eigenständige Zwischenwelten."
+      ],
+      "image": {
+        "thumb": "images/kf-60620-55977-thumb.jpg",
+        "full": "images/kf-60620-55977-full.jpg",
+        "credit": "malatsion, Regenwald 2026"
+      },
+      "sourceUrl": "https://www.kultur-frankfurt.de/portal/de/startseite/22DietiefeForm22vom26.Oktoberbis12.Dezember2026inderGalerieWolfstaedter/7/1277/60620/mod291-seite2-details1/1159.aspx",
+      "firstSeen": "2026-12-05"
+    },
+    {
+      "id": "kf-97405",
+      "title": "Sweet Dreaming",
+      "start": "2026-10-30",
+      "end": "2026-12-18",
+      "venueId": "e30-gallery",
+      "teaser": "Werke von Winnie Seifert, Dorothee Liebscher, Klara Landwehr und Katrina",
+      "paragraphs": [
+        "„Sweet Dreaming“ vereint vier Positionen zeitgenössischer Malerei, die sich auf ganz unterschiedliche Weise mit den Übergängen von inneren Zuständen und äußerer Realität auseinandersetzen. Mit: Winnie Seifert, Dorothee Liebscher, Klara Landwehr und Katrina Pennington",
+        "E30 Gallery Egenolffstr. 30 60316 Frankfurt [email protected] www.e30gallery.com"
+      ],
+      "image": {
+        "thumb": "images/kf-97405-55261-thumb.jpg",
+        "full": "images/kf-97405-55261-full.jpg",
+        "credit": "Außenansicht E30 Gallery © E30 Gallery"
+      },
+      "sourceUrl": "https://www.kultur-frankfurt.de/portal/de/startseite/22SweetDreaming22vom30.Oktoberbis18.Dezember2026inderE30Gallery/7/1277/97405/mod291-seite2-details1/1159.aspx",
+      "firstSeen": "2026-12-05"
+    },
+    {
+      "id": "kf-102104",
+      "title": "Eberhard Ross: a t a r a x i a",
+      "start": "2026-10-23",
+      "end": "2026-12-19",
+      "venueId": "galerie-heike-strelow",
+      "teaser": "Einzelausstellung",
+      "paragraphs": [
+        "Einzelausstellung"
+      ],
+      "image": {
+        "thumb": "images/kf-102104-55980-thumb.jpg",
+        "full": "images/kf-102104-55980-full.jpg",
+        "credit": "a t a r a x i a, Katalogtitel © Eberhard Ross"
+      },
+      "sourceUrl": "https://www.kultur-frankfurt.de/portal/de/startseite/22EberhardRoss3aataraxia22vom23.Oktoberbis19.Dezember2026inderGalerieHeikeStrelow/7/1277/102104/mod291-seite2-details1/1159.aspx",
+      "firstSeen": "2026-12-05"
+    },
+    {
+      "id": "kf-67765",
+      "title": "Gruppenausstellung",
+      "start": "2026-11-27",
+      "end": "2026-12-19",
+      "venueId": "atelier-goldstein-der-lebenshilfe-frankfurt-am-main",
+      "teaser": "Ausstellung des Atelier Goldstein in der Galerie in der Schweizer Straße",
+      "paragraphs": [
+        "Zum Jahresende präsentiert das Atelier Goldstein wieder eine große Gruppenausstellung mit Arbeiten aller Goldstein-Künstler*innen. Viele der gezeigten Werke sind im Laufe des Jahres entstanden und werden nun erstmals der Öffentlichkeit vorgestellt. Die Ausstellung vereint unterschiedlichste künstlerische Positionen und zeigt dabei die unverwechselbare Handschrift jedes Einzelnen. Es ist mittlerweile Tradition, dass die Goldstein Galerie einmal im Jahr zu den „Was ihr wollt“-Verkaufstagen einlädt. An diesen beiden Tagen bietet sich die seltene Gelegenheit, die Kunst aller Goldstein-Künstler*innen in ihrer ganzen Vielfalt zu entdecken und zu erwerben. In diesem Jahr öffnet die Galerie am Samstag, 28. November, und am Freitag, 4. Dezember, jeweils von 11 bis 18 Uhr, ihre Türen für den Verkauf. Neben den in der Ausstellung gezeigten Arbeiten werden zahlreiche weitere Werke präsentiert – eine Einladung zum Stöbern, Entdecken und Sammeln. VERKAUFSTAGE 28. November + 4. Dezember, 11 bis 18 Uhr",
+        "ÖFFNUNGSZEITEN Do – Sa, 14 – 18 Uhr",
+        "GOLDSTEIN GALERIE Schweizer Straße 84 Frankfurt am Main"
+      ],
+      "image": {
+        "thumb": "images/kf-67765-9878-thumb.jpg",
+        "full": "images/kf-67765-9878-full.jpg",
+        "credit": "Außenansicht Schweizer Straße 84, Atelier Goldstein"
+      },
+      "sourceUrl": "https://www.kultur-frankfurt.de/portal/de/startseite/22Gruppenausstellung22vom27.Novemberbis19.Dezember2026inderGoldsteinGalerie/7/1277/67765/mod291-seite2-details1/1159.aspx",
+      "firstSeen": "2026-12-05"
+    },
+    {
+      "id": "kf-102101",
+      "title": "schwarz/weiß und laut/leise",
+      "start": "2026-11-06",
+      "end": "2026-12-23",
+      "venueId": "deutscher-werkbund-hessen-e-v",
+      "teaser": "Alte Fotos und noch einmal aus der Dunkelkammer",
+      "paragraphs": [
+        "Im November und Dezember zeigt der Werkbund Hessen eine Fotoserie von Ursula Wenzel von Mick Jagger von einem Stones-Konzert in der Grugahalle in Essen (1970) und dazu Fotos einiger Zeitgenossen.",
+        "Öffnungszeiten: Dienstag, 14:30–17:30 Uhr Mittwoch, 15:30–18:30 Uhr"
+      ],
+      "image": {
+        "thumb": "images/kf-102101-46474-thumb.jpg",
+        "full": "images/kf-102101-46474-full.jpg",
+        "credit": "Werkbund-Logo"
+      },
+      "sourceUrl": "https://www.kultur-frankfurt.de/portal/de/startseite/22schwarz2fweissundlaut2fleise22vom6.Novemberbis23.Dezember2026imWerkbundForum/7/1277/102101/mod291-seite2-details1/1159.aspx",
+      "firstSeen": "2026-12-05"
+    },
+    {
+      "id": "kf-96082",
+      "title": "Gregor Kalus - Haltlos verbunden",
+      "start": "2026-11-19",
+      "end": "2026-12-31",
+      "venueId": "schlieder-contemporary",
+      "teaser": "Einzelausstellung",
+      "paragraphs": [
+        "Gregor Kalus’ Tuschemalerei bewegt sich zwischen Figuration und Abstraktion, Erinnerung und Wahrnehmung. Seine schwarz-weißen Bilder erinnern an Fotografien oder Filmszenen. Doch Konturen lösen sich auf, Gesichter bleiben schemenhaft, Vertrautes wird rätselhaft. Ausgangspunkt sind oftmals Fotografien und Medienbilder, die der Künstler verfremdet und neu interpretiert.",
+        "In seiner „People in Motion“-Serie fängt er mit dynamischen Pinselzügen flüchtige Bewegungen ein: Figuren scheinen zu tanzen, zu rennen, zu fallen, zu springen oder Karussell zu fahren. Welche Handlung wir erkennen, bleibt offen und hängt von unserer eigenen Deutung und Erinnerung ab. Die unberechenbar fließende Tusche wird Teil der Komposition. Neben Arbeiten auf Papier sind erstmals großformatige, mit Tusche bemalte Leinwände zu sehen. Seine Werke hinterfragen unsere Wahrnehmung und eröffnen Raum für Assoziationen.",
+        "Öffnungszeiten: Di-Fr 14-18 Uhr u.n.V.",
+        "Über das Buchungsportal auf der Galeriewebsite können auch außerhalb der regulären Öffnungszeiten Wunschtermine zum Ausstellungsbesuch gebucht werden.",
+        "SCHLIEDER CONTEMPORARY Berliner Straße 32 60311 Frankfurt",
+        "T +49 174 182 8887 www.schliedercontemporary.com"
+      ],
+      "image": {
+        "thumb": "images/kf-96082-55992-thumb.jpg",
+        "full": "images/kf-96082-55992-full.jpg",
+        "credit": "Gregor Kalus, o.T., 2026"
+      },
+      "sourceUrl": "https://www.kultur-frankfurt.de/portal/de/startseite/22GregorKalus-Haltlosverbunden22vom19.Novemberbis31.Dezember2026beiSchliederContemporary/7/1277/96082/mod291-seite2-details1/1159.aspx",
+      "firstSeen": "2026-12-05"
+    },
+    {
+      "id": "kf-105035",
+      "title": "Kobby Adi: My Skeleton",
+      "start": "2026-10-03",
+      "end": "2027-01-03",
+      "venueId": "portikus",
+      "teaser": "Die Ausstellung entfaltet sich aus dem Begehren, Kunstwerk, Betrachter*in, Ort sowie Innen und Außen unmittelbar miteinander in Beziehung zu setzen.",
+      "paragraphs": [
+        "Etwas in Worte zu fassen, bedeutet schon seine Grenzen zu ziehen, es durch linguistische und technische Systeme greifbar zu machen. Die Ausstellung entfaltet sich aus dem Begehren, Kunstwerk, Betrachter*in, Ort sowie Innen und Außen unmittelbar miteinander in Beziehung zu setzen – indem Grenzen aufgelöst, Schwellen überschritten oder Vorstellungen vorgegebener Trennungen hinter sich gelassen werden."
+      ],
+      "image": {
+        "thumb": "images/kf-105035-1211-thumb.jpg",
+        "full": "images/kf-105035-1211-full.jpg",
+        "credit": "Portikus"
+      },
+      "sourceUrl": "https://www.kultur-frankfurt.de/portal/de/startseite/22KobbyAdi3aMySkeleton22vom3.Oktober2026bis3.Januar2027imPortikus/7/1277/105035/mod291-seite2-details1/1159.aspx",
+      "firstSeen": "2026-12-05"
+    },
+    {
+      "id": "kf-105194",
+      "title": "Janis Krämer",
+      "start": "2026-11-27",
+      "end": "2027-01-08",
+      "venueId": "galerie-perpetuel",
+      "teaser": "Neue Werke",
+      "paragraphs": [
+        "Neue Werke",
+        "Öffnungszeiten: Di., Mi., Do.: 14-18 Uhr, Sa. 12-14 Uhr Und nach Vereinbarung",
+        "Galerie Perpétuel Oppenheimer Str. 39 60594 Frankfurt am Main Tel. 069 66366923 Mobil. 0163 7485480 [email protected] @hello_perpetuel"
+      ],
+      "sourceUrl": "https://www.kultur-frankfurt.de/portal/de/startseite/22JanisKraemer22vom27.November2026bis8.Januar2027inderGaleriePerpc3a9tuel/7/1277/105194/mod291-seite2-details1/1159.aspx",
+      "firstSeen": "2026-12-05"
+    },
+    {
+      "id": "kf-104873",
+      "title": "AMEL BASHIER. ESSENCE OF LIFE",
+      "start": "2026-09-12",
+      "end": "2027-01-10",
+      "venueId": "zollamt-mmk",
+      "teaser": "Die Werke der sudanesischen Künstlerin Amel Bashier würdigen Frauen weltweit und geben ihnen den Raum und den Respekt, den sie verdienen.",
+      "paragraphs": [
+        "Die Bedeutung der Frau im Sozialen, in gesamten Ökonomien oder auch in politischen Auseinandersetzungen wie Kriegen wird weltweit – wenn überhaupt wahrgenommen – unterschätzt und wenig gewürdigt. Würde man die Leistung von Frauen anerkennen, gäbe es keine Gründe mehr für Ungleichbehandlung und Ungerechtigkeit. Man müsste dafür sorgen, dass Frauen gleich, fair und respektvoll behandelt werden und dieselben Chancen erhalten. Die Werke der sudanesischen Künstlerin Amel Bashier (* 1981) würdigen Frauen weltweit und geben ihnen den Raum und den Respekt, den sie verdienen. Frauen allein, zu dritt, in Gruppen, bei der Arbeit, zu Hause, strahlend, stark und visionär – zugleich aber auch einsam, zart und fragil. In leuchtenden, kontrastreichen Farben, symmetrisch und flächig, mit großen Händen und Füßen lassen Bashiers Malereien an nubische, assyrische wie auch an indische Formenbewegungen denken und verleihen ihren gegenwärtigen Themen die historische Bedeutung, die ihnen zusteht.",
+        "Essence of Life ist Amel Bashiers erste institutionelle Einzelausstellung, für die sie zahlreiche neue Arbeiten geschaffen hat."
+      ],
+      "image": {
+        "thumb": "images/kf-104873-55903-thumb.jpg",
+        "full": "images/kf-104873-55903-full.jpg",
+        "credit": "Amel Bashier, Women of the Cotton (Ausschnitt), 2026, © Amel Bashier, Foto: Matthieu Samadet"
+      },
+      "sourceUrl": "https://www.kultur-frankfurt.de/portal/de/startseite/22AMELBASHIER.ESSENCEOFLIFE22vom12.September2026bis10.Januar2027imZOLLAMTMMK/7/1277/104873/mod291-seite2-details1/1159.aspx",
+      "firstSeen": "2026-12-05"
+    },
+    {
+      "id": "kf-104788",
+      "title": "Anna Hulacová",
+      "start": "2026-10-01",
+      "end": "2027-01-10",
+      "venueId": "schirn-kunsthalle-frankfurt",
+      "teaser": "Im Rahmen des Gastlandauftritts von Tschechien auf der Frankfurter Buchmesse zeigt die SCHIRN die erste Einzelausstellung der Künstlerin Anna Hulačová (*1984) in Deutschland.",
+      "paragraphs": [
+        "Im Rahmen des Gastlandauftritts von Tschechien auf der Frankfurter Buchmesse zeigt die SCHIRN die erste Einzelausstellung der Künstlerin Anna Hulačová (*1984) in Deutschland. Ihre Skulpturen verbinden Surrealismus, sozialistischen Brutalismus und tschechische Volkskunst zu einem eigenständigen Kosmos, in dem sie das Verhältnis von Mensch und Natur aus ökofeministischer Perspektive erkundet. Dabei werden Bienen und Beton zu Symbolen einer utopisch-apokalyptischen Vision. Hulačová, die auf einem Bauernhof aufwuchs, schöpft ihre Kunst aus der tiefen Verbundenheit mit Pflanzen und Tieren. Das Verhältnis von Mensch und Natur erkundet die Künstlerin aus ökofeministischer Perspektive. In ihren Arbeiten thematisiert sie den Verlust von Biodiversität, das Insektensterben und die Folgen industrieller Landwirtschaft. Interim: Gabriel-Riesser-Weg 3 60325 Frankfurt am Main"
+      ],
+      "image": {
+        "thumb": "images/kf-104788-55888-thumb.jpg",
+        "full": "images/kf-104788-55888-full.jpg",
+        "credit": "Anna Hulačová, Bugonia, 2025 © Anna Hulačová, courtesy of the artist and National Gallery Prague, Foto: Jakub Přecechtěl"
+      },
+      "sourceUrl": "https://www.kultur-frankfurt.de/portal/de/startseite/22AnnaHulacovc3a122vom1.Oktober2026bis10.Januar2027inderSCHIRNKUNSTHALLEFRANKFURT/7/1277/104788/mod291-seite2-details1/1159.aspx",
+      "firstSeen": "2026-12-05"
+    },
+    {
+      "id": "kf-93686",
+      "title": "SPLASH - Water (E)Motion",
+      "start": "2026-09-16",
+      "end": "2027-01-13",
+      "venueId": "die-galerie",
+      "teaser": "Ausstellung von Fabrizio Plessi",
+      "paragraphs": [
+        "Zum ersten Mal präsentiert DIE GALERIE Werke von Fabrizio Plessi. Der 1940 in Reggio Emilia geborene Künstler und „Wahlvenezianer“ zählt neben Nam June Paik, Bruce Nauman und Valie Export zu den international bedeutendsten Pionieren der Videokunst. Seit den 1970er Jahren steht das Element Wasser im Mittelpunkt seines OEuvres: als Metapher für den Ursprung allen Lebens, für den Fluss der Zeit, des Bewusstseins und der menschlichen Erinnerung. Im Laufe seiner inzwischen mehr als 50-jährigen künstlerischen Karriere hat er dieses Sujet aus den unterschiedlichsten Perspektiven ausgelotet. Die Ausstellung in DIE GALERIE konzentriert sich auf die um 2019 entstandene Werkserie SPLASH, die die Perfektion der modernen Videotechnik mit der zeitlosen, meditativen Ästhetik bewegten Wassers vereint."
+      ],
+      "image": {
+        "thumb": "images/kf-93686-55944-thumb.jpg",
+        "full": "images/kf-93686-55944-full.jpg",
+        "credit": "Ausstellungsansicht \"Fabrizio Plessi: Splash. Water (E)Motion\" © DIE GALERIE"
+      },
+      "sourceUrl": "https://www.kultur-frankfurt.de/portal/de/startseite/22SPLASH-WaterEMotion22vom16.September2026bis13.Januar2027inderDIEGALERIE/7/1277/93686/mod291-seite3-details1/1159.aspx",
+      "firstSeen": "2026-12-05"
+    },
+    {
+      "id": "kf-59630",
+      "title": "Kacper Kowalski: Snie|Nie Träum|Nicht",
+      "start": "2026-11-18",
+      "end": "2027-01-15",
+      "venueId": "arte-giani",
+      "teaser": "Neue erweiterte Fotografie",
+      "paragraphs": [
+        "Der polnische Fotograf Kacper Kowalski hat sich als Luftfotograf einen Namen gemacht, besonders auch, weil er – selbst Pilot - aus dem offenen Cockpit und mit freier Hand Bilder schießt. Seine Sicht auf die Landschaft und Welt ist für uns ungewohnt. Die Werke betören dabei mit reichen Kontrasten, wundersamen Kompositionen und mysteriösen Farbwelten.",
+        "Zu sehen sind seit den letzten Jahren vor allem Winterlandschaften mit rätselhaften Spuren – von Tieren, Menschen oder der Atmosphäre selbst. In seinen neusten Arbeiten geht Kowalski einen Schritt weiter und steigert die Bildwirkung der Schwarz/ Weiß-Fotos mit farbigen Firnissen. In mehreren Schichten lasierend aufgetragen, fügt er eine emotionale Ebene hinzu. Aus der Landschaft, von oben gesehen, entsteht eine Farbwelt, die auf die Befindlichkeit des Betrachters zielt. Die reale Landschaft wird zum abstrakten Raum und erhält eine packende intensive Wirkung."
+      ],
+      "image": {
+        "thumb": "images/kf-59630-55994-thumb.jpg",
+        "full": "images/kf-59630-55994-full.jpg",
+        "credit": "Kacper Kowalski, „Śnie|Nie 007“ (2026)"
+      },
+      "sourceUrl": "https://www.kultur-frankfurt.de/portal/de/startseite/22KacperKowalski3aSnie7cNieTraeum7cNicht22vom18.November2026bis15.Januar2027beiArteGiani/7/1277/59630/mod291-seite3-details1/1159.aspx",
+      "firstSeen": "2026-12-05"
+    },
+    {
+      "id": "kf-85167",
+      "title": "Papierarbeiten und Keramik",
+      "start": "2026-12-01",
+      "end": "2027-01-16",
+      "venueId": "japan-art-galerie",
+      "teaser": "Gruppenausstellung",
+      "paragraphs": [
+        "Gruppenausstellung",
+        "Mit Werken von: Hu Youben YU-ICHI Okudaira Yagyū Andō Kisan Uno Sesson Shirō Tsujimura Shōzō Michikawa Masanao Kaneta Kei Tanimoto Takashi Tanimoto"
+      ],
+      "image": {
+        "thumb": "images/kf-85167-53814-thumb.jpg",
+        "full": "images/kf-85167-53814-full.jpg",
+        "credit": "Japan Art - Galerie Friedrich Müller"
+      },
+      "sourceUrl": "https://www.kultur-frankfurt.de/portal/de/startseite/22PapierarbeitenundKeramik22vom1.Dezember2026bis16.Januar2027inderGalerieFriedrichMueller-JapanArt/7/1277/85167/mod291-seite3-details1/1159.aspx",
+      "firstSeen": "2026-12-05"
+    },
+    {
+      "id": "kf-104388",
+      "title": "Elmgreen & Dragset. Stillleben mit Gemüse",
+      "start": "2026-05-20",
+      "end": "2027-01-17",
+      "venueId": "stadel-museum",
+      "teaser": "Mit der Ausstellung verwandelt das Künstlerduo Elmgreen & Dragset das Städel Museum in ein faszinierendes Spiel zwischen Realität und Illusion.",
+      "paragraphs": [
+        "Mit der Ausstellung „Stillleben mit Gemüse“ verwandelt das Künstlerduo Elmgreen & Dragset das Städel Museum in ein faszinierendes Spiel zwischen Realität und Illusion. Ihre Skulpturen und Installationen treten dabei in einen vielschichtigen Dialog mit der Architektur sowie der über 700 Jahre umfassenden Sammlung des Hauses und eröffnen neue, überraschende Perspektiven.",
+        "Anders als andere Ausstellungen erstreckt sich „Stillleben mit Gemüse“ über das gesamte Städel Museum. Den Ausgangspunkt bilden zwei große Installationen in der Sammlung Gegenwartskunst. Von dort aus entfaltet sich die Präsentation mit Skulpturen und Interventionen durch das gesamte Haus bis in die benachbarte Liebieghaus Skulpturensammlung."
+      ],
+      "image": {
+        "thumb": "images/kf-104388-55785-thumb.jpg",
+        "full": "images/kf-104388-55785-full.jpg",
+        "credit": "The Visitor mit Stillleben mit Gemüse, Elmgreen & Dragset, 2025, Cornelis de Heem, 1658, Städel Museum, Elmgreen & Dragset © VG Bild-Kunst, Bonn 2025"
+      },
+      "sourceUrl": "https://www.kultur-frankfurt.de/portal/de/startseite/22Elmgreen26Dragset.StilllebenmitGemuese22vom20.Mai2026bis17.Januar2027imStaedelMuseum/7/1277/104388/mod291-seite3-details1/1159.aspx",
+      "firstSeen": "2026-12-05"
+    },
+    {
+      "id": "kf-104355",
+      "title": "FRITZ SCHOLDER",
+      "start": "2026-04-25",
+      "end": "2027-01-17",
+      "venueId": "tower-mmk",
+      "teaser": "Die umfassende Ausstellung zeigt erstmals außerhalb Nordamerikas Gemälde, Zeichnungen, Collagen und Lithografien des Künstlers.",
+      "paragraphs": [
+        "Grün, dann Grau, dann Pink, dann Grün, dann Violett, dann wieder Blau schichten sich horizontal die Farben der Landschaften des heutigen New Mexico. Im grellen Kontrast zu den vom Licht vibrierenden Pastellfarben der Landschaften strahlen die Figuren von Fritz Scholder (1937–2005) vor klaren, einfarbigen, satten Hintergründen. Bereits in den 1960er- und 1970er-Jahren thematisierte Scholder, wie Indigene Körper, Lebensrealitäten und Geschichte(n) vor allem als Projektionsflächen einer weißen Mehrheitsgesellschaft in Erscheinung traten. Indem er historische Fotografien übernahm, überzeichnete und ins Groteske kippte, legte er Machtverhältnisse offen, die bis heute die Produktion und Zirkulation von Bildern prägen. Seine Arbeiten verhandeln Fragen visueller Souveränität – das Recht, die eigene Darstellung zu bestimmen – und machen sichtbar, wie sehr die Repräsentation von Native Americans von kolonialen Perspektiven geformt ist. Mit Komik, aber auch mit realistischer, klarer Härte befreite Scholder sich sowohl von diesen Bildregimen als auch von den damals vorherrschenden Indigenen Bildtraditionen und schuf somit eigene, gegenwärtige Bilder.",
+        "Die umfassende Ausstellung Fritz Scholder zeigt erstmals außerhalb Nordamerikas Gemälde, Zeichnungen, Collagen und Lithografien des Künstlers und erweitert so den Horizont dessen, was bisher unter US-amerikanischer Pop-Art verstanden wird."
+      ],
+      "image": {
+        "thumb": "images/kf-104355-55778-thumb.jpg",
+        "full": "images/kf-104355-55778-full.jpg",
+        "credit": "Fritz Scholder, Insane Indian No. 25, 1972 © Fritz Scholder, courtesy of the Collection of Michael Sherman, Los Angeles, CA"
+      },
+      "sourceUrl": "https://www.kultur-frankfurt.de/portal/de/startseite/22FRITZSCHOLDER22vom25.April2026bis17.Januar2027imTOWERMMK/7/1277/104355/mod291-seite3-details1/1159.aspx",
+      "firstSeen": "2026-12-05"
+    },
+    {
+      "id": "kf-104658",
+      "title": "Katharina Greve. Qualitätsideen seit 1972",
+      "start": "2026-06-27",
+      "end": "2027-01-17",
+      "venueId": "caricatura-museum",
+      "teaser": "Katharina Greve zählt zu den profiliertesten Stimmen der zeitgenössischen Komischen Kunst.",
+      "paragraphs": [
+        "Katharina Greve zählt zu den profiliertesten Stimmen der zeitgenössischen Komischen Kunst. Ihr Werk ist geprägt von einer einzigartigen Symbiose, denn hier trifft der analytische Verstand einer Architektin auf den gnadenlosen Humor einer scharfen Beobachterin: Ob sie nun das höchste Comic-Hochhaus der Welt errichtet oder die Absurditäten unseres Alltags in pointierten Cartoons seziert.",
+        "Ihr Stil zeichnet sich durch eine präzise Linienführung und streng durchdachte Komposition aus. Wo andere auf den schnellen, lockeren Strich setzen, besticht Greve durch konstruktive Klarheit. In einer Welt, die oft chaotisch wirkt, setzt sie diesem Durcheinander eine Ordnung entgegen, nur um sie anschließend durch eine unerwartete Schlusspointe zu dekonstruieren. Sie entlarvt dabei gekonnt die gesellschaftlichen und politischen Absurditäten und zeigt uns unsere eigenen Schwächen auf. Greve hat den deutschen Cartoon nachhaltig geprägt und nebenbei 2013 den Rücktritt von Papst Benedikt XVI. vorausgesagt – eine Prognose, die nationale wie internationale Medien aufgriffen.",
+        "Die Werkschau im Caricatura Museum bietet einen umfassenden Einblick in Greves künstlerische Entwicklung. Von Cartoon und Comic über Malerei, Foto- und Filmarbeiten bis zu Texten und Objektkunst veranschaulicht die Einzelausstellung ihre thematische und formale Bandbreite."
+      ],
+      "image": {
+        "thumb": "images/kf-104658-55863-thumb.jpg",
+        "full": "images/kf-104658-55863-full.jpg",
+        "credit": "Plakat \"Katharina Greve\" Caricatura Museum Frankfurt"
+      },
+      "sourceUrl": "https://www.kultur-frankfurt.de/portal/de/startseite/22KatharinaGreve.Qualitaetsideenseit197222vom27.Juni2026bis17.Januar2027imCaricaturaMuseumFrankfurt/7/1277/104658/mod291-seite3-details1/1159.aspx",
+      "firstSeen": "2026-12-05"
+    },
+    {
+      "id": "kf-104891",
+      "title": "Maria Magdalena Sin. Pray. Love.",
+      "start": "2026-09-17",
+      "end": "2027-01-17",
+      "venueId": "stadel-museum",
+      "teaser": "Das Städel Museum und die Liebieghaus Skulpturensammlung präsentieren die erste umfassende Ausstellung im deutschsprachigen Raum, die ihr gewidmet ist.",
+      "paragraphs": [
+        "Zwischen Heiliger, Sünderin und enger Gefährtin Christi: Seit Jahrhunderten zählt Maria Magdalena zu den faszinierendsten Frauenfiguren der Bibel und der Kunstgeschichte. Das Städel Museum und die Liebieghaus Skulpturensammlung präsentieren die erste umfassende Ausstellung im deutschsprachigen Raum, die ihr gewidmet ist. Dabei erscheint sie nicht nur als Projektionsfläche kultureller und religiöser Vorstellungen, sondern auch als eigenständige Figur, an der sich unterschiedliche Vorstellungen von Körper, Glaube und gesellschaftlichen Rollen zeigen.",
+        "Ausgehend von zentralen Werken der Sammlungen des Städel Museums und der Liebieghaus Skulpturensammlung vereint die Ausstellung insgesamt über 100 hochkarätige Gemälde, Skulpturen und Grafiken vom Mittelalter bis in die Gegenwart. Dazu gehören bedeutende Leihgaben aus internationalen Sammlungen, darunter fünf exzellente Werke aus der National Gallery in London sowie weitere aus der Berliner Gemäldegalerie, dem Metropolitan Museum of Art in New York, dem Louvre in Paris, den Vatikanischen Museen und der National Gallery of Art in Washington."
+      ],
+      "image": {
+        "thumb": "images/kf-104891-55907-thumb.jpg",
+        "full": "images/kf-104891-55907-full.jpg",
+        "credit": "Arnold Böcklin, Trauer der Maria Magdalena an der Leiche Christi, 1867, Kunstmuseum Basel, Basel"
+      },
+      "sourceUrl": "https://www.kultur-frankfurt.de/portal/de/startseite/22MariaMagdalenaSin.Pray.Love.22von17.September2026bis17.Januar2027imStaedelMuseum/7/1277/104891/mod291-seite3-details1/1159.aspx",
+      "firstSeen": "2026-12-05"
+    },
+    {
+      "id": "kf-104785",
+      "title": "TONY RIZZI: WORK HARD, DON'T LIE AND TRY NOT TO HURT ANYBODY",
+      "start": "2026-09-19",
+      "end": "2027-01-17",
+      "venueId": "fotografie-forum-frankfurt",
+      "teaser": "Bislang umfangreichste Ausstellung des renommierten US-amerikanischen Tänzers, Choreografen und Fotokünstlers Tony Rizzi",
+      "paragraphs": [
+        "Bislang umfangreichste Ausstellung des renommierten US-amerikanischen Tänzers, Choreografen und Fotokünstlers Tony Rizzi, der seit 40 Jahren in Frankfurt lebt und arbeitet 2025 wurde Tony Rizzi vom Magazin TANZ in der jährlichen Kritikerumfrage zum besten Tänzer Europas nominiert.",
+        "Die Arbeiten von Tony Rizzi zeichnen sich durch einen mutigen und zugleich sensiblen Umgang mit dem Medium Fotografie aus. Seine Polaroid-Collagen schaffen einzigartige Tableaus über den Wandel der Zeit, den menschlichen Körper, Bewegung und Form – geprägt vom selben Arbeitsprinzip wie sein Tanz: Anpassungen der Wiederholung, der Impuls der Intuition, Technik und gelebte Erfahrung. Sowohl in Selbstporträts wie auch in ausdruckstarken und oft ironischen Aufnahmen von Familienmitgliedern, Liebhabern und Weggefährt*innen aus der Frankfurter Tanz- und Kulturszene erkundet er Fragen von Identität, Zugehörigkeit und Selbstbestimmung.",
+        "Die Ausstellung umspannt damit Rizzis gesamtes fotografisches Schaffen bis heute: von frühen Schwarzweißfotografien aus 1980er Jahren, über seine charakteristischen Polaroid-Collagen bis hin zu großformatigen Montagen realisiert in verschiedenen Druckverfahren und Videoarbeiten, mit denen er seit 2025 neue Wege erprobt."
+      ],
+      "image": {
+        "thumb": "images/kf-104785-55886-thumb.jpg",
+        "full": "images/kf-104785-55886-full.jpg",
+        "credit": "Tony Rizzi: An accident, 1996 © Tony Rizzi, 2026"
+      },
+      "sourceUrl": "https://www.kultur-frankfurt.de/portal/de/startseite/22TONYRIZZI3aWORKHARD2cDON27TLIEANDTRYNOTTOHURTANYBODY22vom19.Septemberbis17.Januar2027imFotografieForumFrankfurt/7/1277/104785/mod291-seite3-details1/1159.aspx",
+      "firstSeen": "2026-12-05"
+    },
+    {
+      "id": "kf-93774",
+      "title": "THE ART OF BEING",
+      "start": "2026-11-27",
+      "end": "2027-01-20",
+      "venueId": "galerie-barbara-von-stechow",
+      "teaser": "Gruppenausstellung",
+      "paragraphs": [
+        "Die Ausstellung vereint drei eigenständige Positionen der zeitgenössischen figurativen Kunst, die sich auf unterschiedliche Weise mit dem Menschen als Bildmotiv auseinandersetzen. Angel Peychinovs virtuoser Hyperrealismus knüpft an die Tradition der Alten Meisteran und verbindet technische Perfektion mit stiller Emotionalität. Cveta Markova erschafft vielschichtige Bildräume von großer malerischer Sensibilität, während Christof Paul seinen expressiven Holzskulpturen durch Gestik und Narration eine eindringliche Präsenz verleiht. Im Spannungsfeld von Malerei und Skulptur entsteht ein facettenreicher Dialog über Körper, Wahrnehmung und Ausdruck."
+      ],
+      "image": {
+        "thumb": "images/kf-93774-1707-thumb.jpg",
+        "full": "images/kf-93774-1707-full.jpg",
+        "credit": "Galerie Barbara von Stechow"
+      },
+      "sourceUrl": "https://www.kultur-frankfurt.de/portal/de/startseite/22THEARTOFBEING22vom27.November2026bis20.Januar2027inderGalerieBarbaravonStechow/7/1277/93774/mod291-seite3-details1/1159.aspx",
+      "firstSeen": "2026-12-05"
+    },
+    {
+      "id": "kf-69276",
+      "title": "KRISTINA + LEON FIAND - FAMILY AFFAIRS",
+      "start": "2026-10-23",
+      "end": "2027-01-23",
+      "venueId": "christel-wagner-galerie",
+      "teaser": "Doppelausstellung",
+      "paragraphs": [
+        "Mutter und Sohn stellen erstmals gemeinsam aus. Leon Fiand reizt der direkte Umgang mit dem Material und der Prozess, in dem sich die Figur Schritt für Schritt aus dem Holz entwickelt. Seine Figuren zeichnen sich durch bildhauerische Feinheit und Perfektion aus, die ihnen einen präsenten und konzentrierten Ausdruck verleihen. Kristina Fiand arbeitet im Medium der Bildhauerei schon lange in ihrer Serie der Edekafrauen. Als zusätzliches meditatives Medium hat sie das Arbeiten mit Pigmenten auf Keramik für sich entdeckt. Überwiegend kobaltblaue Portraits platziert sie in grafische Hintergründe auf weißen Kacheln, die gebrannt werden."
+      ],
+      "image": {
+        "thumb": "images/kf-69276-49581-thumb.jpg",
+        "full": "images/kf-69276-49581-full.jpg",
+        "credit": "© CHRISTEL WAGNER GALERIE"
+      },
+      "sourceUrl": "https://www.kultur-frankfurt.de/portal/de/startseite/22KRISTINA2bLEONFIAND-FAMILYAFFAIRS22vom23.Oktober2026bis23.Januar2027inderCHRISTELWAGNERGALERIE/7/1277/69276/mod291-seite3-details1/1159.aspx",
+      "firstSeen": "2026-12-05"
+    },
+    {
+      "id": "kf-63489",
+      "title": "LAYERS",
+      "start": "2026-12-04",
+      "end": "2027-01-23",
+      "venueId": "galerie-leuenroth",
+      "teaser": "Gruppenausstellung",
+      "paragraphs": [
+        "Gruppenausstellung",
+        "Schichten als Prinzip von Bild, Raum und Wahrnehmung: Die Gruppenausstellung LAYERS versammelt vier künstlerische Positionen, die dem Übereinanderlagern von Material, Farbe und Licht auf ganz eigene Weise nachgehen. Ob transparent, konstruktiv, spiegelnd oder reliefartig angelegt: In jedem Werk wird die Schichtung selbst zum eigentlichen Akteur."
+      ],
+      "image": {
+        "thumb": "images/kf-63489-49224-thumb.jpg",
+        "full": "images/kf-63489-49224-full.jpg",
+        "credit": "Ausstellungsansicht © Galerie Leuenroth"
+      },
+      "sourceUrl": "https://www.kultur-frankfurt.de/portal/de/startseite/22LAYERS22vom4.Dezember2026bis23.Januar2027inderGalerieLeuenroth/7/1277/63489/mod291-seite4-details1/1159.aspx",
+      "firstSeen": "2026-12-05"
+    },
+    {
+      "id": "kf-105123",
+      "title": "Die Originale",
+      "start": "2026-12-02",
+      "end": "2027-01-28",
+      "venueId": "zentralbibliothek",
+      "teaser": "Präsentiert werden Werke aus den Kunstateliers der Praunheimer Werkstätten und die Originalwerke des pw°-Kunstkalenders 2027",
+      "paragraphs": [
+        "Jedes Jahr neu wird von der Stiftung Praunheimer Werkstätten gemeinsam mit den drei Kunstateliers der Praunheimer Werkstätten (pw°) – dem ‚Kunstatelier Praunheim‘, ‚Kunstatelier Praunheimer Mühle und Kunstatelier ‚Kunst in Serie‘ – eine Auswahl an Werken getroffen, die in einem hochwertigen Kunstkalender veröffentlicht werden. Die diesjährigen Kunstwerke und weitere Werke werden vom 2. Dezember 2026 bis 28. Januar 2027 in der Zentralbibliothek der Stadtbücherei Frankfurt im 1. UG zu sehen sein. Die jährlich stattfindende Ausstellung ist mittlerweile zu einem Treffpunkt für Kunstbegeisterte aus dem Frankfurter Kunstmilieu geworden; gleichzeitig sind die Veranstaltungen Impulsgeber für gemeinsame Kunstprojekte und weitere Ausstellungsprojekte. Der Eintritt ist frei. Die ausgestellten Werke stehen zum Verkauf."
+      ],
+      "image": {
+        "thumb": "images/kf-105123-1835-thumb.jpg",
+        "full": "images/kf-105123-1835-full.jpg",
+        "credit": "Leseturm der Zentralbibliothek, Foto: Stadtbücherei Frankfurt"
+      },
+      "sourceUrl": "https://www.kultur-frankfurt.de/portal/de/startseite/22DieOriginale22vom2.Dezember2026bis28.Januar2027inderZentralbibliothek/7/1277/105123/mod291-seite4-details1/1159.aspx",
+      "firstSeen": "2026-12-05"
+    },
+    {
+      "id": "kf-63613",
+      "title": "Franziska Kneidl. Neues Ensemble",
+      "start": "2026-11-19",
+      "end": "2027-01-30",
+      "venueId": "heussenstamm-stiftung",
+      "teaser": "Ausstellung zur Verleihung des Horst Haas und Irene Haas-Scheuermann Kunstpreises",
+      "paragraphs": [
+        "Zweiter Horst Haas und Irene Haas-Scheuermann Kunstpreis der Heussenstamm-Stiftung geht an Franziska Kneidl",
+        "Mit dem Preis würdigt die Heussenstamm-Stiftung Kneidls eigenständiges und vielschichtiges Werk, das sich an der Schnittstelle von Malerei, Skulptur und Raum bewegt. Aus bemalten und gefärbten Papier- und Folienbahnen entwickelt die Künstlerin lebensgroße, frei im Raum hängende Figuren und räumliche Gebilde. Durch Faltung, Drapierung und die Überführung der bemalten Fläche in den Raum entstehen fragile Körper, die zugleich körperlich präsent und merkwürdig immateriell wirken. Kneidls Arbeiten bewegen sich dabei zwischen Hülle und Körper, Bild und Skulptur, Verletzlichkeit und Widerstandskraft.",
+        "Im Rahmen der mit dem Preis verbundenen Ausstellung wird Franziska Kneidl in diesem Jahr erstmals eine über vier Meter hohe, begehbare Figur präsentieren, die eigens für die Räume der Heussenstamm-Stiftung entsteht. Ergänzt wird die Ausstellung durch eine neue Serie lebensgroßer Wandreliefs. Damit gibt die Künstlerin einen umfassenden Einblick in ihr aktuelles Schaffen und führt ihre Auseinandersetzung mit dem Verhältnis von Malerei, Körper und Raum weiter."
+      ],
+      "image": {
+        "thumb": "images/kf-63613-53195-thumb.jpg",
+        "full": "images/kf-63613-53195-full.jpg",
+        "credit": "© Heussenstamm. Raum für Kunst und Stadt"
+      },
+      "sourceUrl": "https://www.kultur-frankfurt.de/portal/de/startseite/22FranziskaKneidl.NeuesEnsemble22vom19.November2026bis30.Januar2027inderHeussenstamm-Galerie/7/1277/63613/mod291-seite4-details1/1159.aspx",
+      "firstSeen": "2026-12-05"
+    },
+    {
+      "id": "kf-103226",
+      "title": "PAPER WORKS",
+      "start": "2026-11-06",
+      "end": "2027-01-30",
+      "venueId": "galerie-hanna-bekker-vom-rath",
+      "teaser": "Gruppenausstellung",
+      "paragraphs": [
+        "Ob Skizze, Radierung, Holzschnitt oder Handzeichnung, ob figurativ, abstrakt, aus der Epoche der Klassischen Moderne oder frisch aus den Ateliers der Künstlerinnen und Künstler der Galerie – die Ausstellung bietet Wiederbegegnungen und Neuentdeckungen mit Arbeiten auf Papier. Mit Arbeiten von: Rudolf Alexander Agricola, Gabriele Aulehla, Max Beckmann, Dieter Benecke, Karl Friedrich Brust, Ingrid Drews, Max Ernst, K.O. Götz, Georg Heck, Holger Herrmann, HOLMEAD, Horst Janssen, Robert Klümpen, Florian Köhler, Doro Koidl, Karl Kunz, Ludwig Meidner, Willy Meyer-Osburg, Ulrike von der Osten, Katrin Paul, Wanda Pratschke, Thomas Roth, Ymer Shaqiri, Hans Steinbrenner, Eberhard Steneberg, Artur Stoll, Hans Ticha, Karl Tratt, Christoph Voll und anderen."
+      ],
+      "image": {
+        "thumb": "images/kf-103226-53167-thumb.jpg",
+        "full": "images/kf-103226-53167-full.jpg",
+        "credit": "holgerherrmann, \"Juli 2005\""
+      },
+      "sourceUrl": "https://www.kultur-frankfurt.de/portal/de/startseite/22PAPERWORKS22vom6.November2026bis30.Januar2027inderGalerieHannaBekkervomRath/7/1277/103226/mod291-seite4-details1/1159.aspx",
+      "firstSeen": "2026-12-05"
+    },
+    {
+      "id": "kf-60578",
+      "title": "RAFFAELE CIOFFI | SEQUENZE",
+      "start": "2026-11-06",
+      "end": "2027-01-30",
+      "venueId": "frankfurter-westend-galerie",
+      "teaser": "Mit einer Klanginstallation von Nadir Vassena",
+      "paragraphs": [
+        "Der Maler Raffaele Cioffi und der Komponist Nadir Vassena stellen sich in dieser Ausstellung der Herausforderung, unterschiedliche Sinnesphänomene durch gemeinsame Prinzipien miteinander zu verbinden. Cioffis Gemälde des neuen Zyklus «Sequenze» entwickeln sich wie ein Fluss visueller Akkorde: Vertikale Lichter, die aufleuchten und abbrechen – chromatische Variationen, die hervortreten und sich wieder auflösen. Die malerische Oberfläche erschließt sich wie beim Lesen einer Partitur von links nach rechts. Sie wird zu einem Ort, an dem sich das Licht in Rhythmus zu verwandeln scheint. Vassena schafft eine ortsspezifische Klanginstallation, bei der die ‹Grundfarben› der im Raum präsentierten Gemälde jeweils die Grundfrequenz bestimmen, aus der die nachfolgenden spektralen Klangbearbeitungen hervorgehen…"
+      ],
+      "image": {
+        "thumb": "images/kf-60578-55987-thumb.jpg",
+        "full": "images/kf-60578-55987-full.jpg",
+        "credit": "Banner \"RAFFAELE CIOFFI | SEQUENZE\" Frankfurter Westend Galerie"
+      },
+      "sourceUrl": "https://www.kultur-frankfurt.de/portal/de/startseite/22RAFFAELECIOFFI7cSEQUENZE22vom6.November2026bis30.Januar2027inderFrankfurterWestendGalerie/7/1277/60578/mod291-seite4-details1/1159.aspx",
+      "firstSeen": "2026-12-05"
+    },
+    {
+      "id": "kf-67461",
+      "title": "Beyond",
+      "start": "2026-11-02",
+      "end": "2027-01-31",
+      "venueId": "kunstkulturkirche-allerheiligen-forum-fur-moderne-kunst-und-neue-musik",
+      "teaser": "Rauminstallation des Kasseler Künstlers Michael Göbel",
+      "paragraphs": [
+        "Mit zwei raumhohen skulpturalen Eingriffen in Schwefelgelb transformiert der Künstler Michael Göbel den sakralen Raum in einen Ort der Grenzerfahrung und des Übergangs. Im Zentrum von „Beyond“ steht das Motiv der Brücke als Passage und Leerstelle. Göbels raumgreifende Intervention lenkt die Aufmerksamkeit präzise auf das Unbeachtete: das „Dazwischen“. Die Besucherinnen und Besucher werden selbst Teil der Installation, indem sie sich zwischen den monumentalen Strukturen und in der überbrückten Tiefe bewegen. Die Ausstellung lädt dazu ein, Grenzen, Verbindungen und den leeren Raum als offenes Gedankenexperiment neu zu begreifen.",
+        "Die Ausstellung ist von Montag bis Samstag von 10.00–18.00 Uhr und sonntags von 14.00–18.00 Uhr geöffnet (außer während der Gottesdienste). Eintritt frei"
+      ],
+      "image": {
+        "thumb": "images/kf-67461-8229-thumb.jpg",
+        "full": "images/kf-67461-8229-full.jpg",
+        "credit": "Logo KunstKulturKirche"
+      },
+      "sourceUrl": "https://www.kultur-frankfurt.de/portal/de/startseite/22Beyond22vom2.November2026bis31.Januar2027inderKunstKulturKircheAllerheiligen/7/1277/67461/mod291-seite4-details1/1159.aspx",
+      "firstSeen": "2026-12-05"
+    },
+    {
+      "id": "kf-69414",
+      "title": "CHRISTINE GIRONCOLI. EMPATHIE",
+      "start": "2026-10-16",
+      "end": "2027-02-06",
+      "venueId": "kai-middendorff-galerie",
+      "teaser": "Einzelausstellung",
+      "paragraphs": [
+        "Die Arbeiten der Wiener Künstlerin Christine Gironcoli standen bislang ganz im Schatten ihres Mannes Bruno Gironcoli, mit dem sie in den 1950er Jahren Malerei studiert hatte. Der Bildhauer zählt zu den bedeutendsten österreichischen Künstlern des 20. Jahrhunderts. Unter anderem vertrat er Österreich auf der Biennale in Venedig, kuratiert von Kasper König. Christine Gironcoli arbeitet auf zum Teil mehrere hundert Jahre alten Doublierleinwänden, auch Stützleinwänden genannt. Solche Gewebe werden auf die Rückseiten nahezu aller historischen Gemälde aufgebracht, um unter anderem deren Zerfall zu verhindern. Im Zuge umfassender Restaurierungen werden sie abgenommen, entsorgt und durch neue Stützleinwände ersetzt.",
+        "Christine Gironcoli (*1941) wurde am Wiener Konservatorium zur Pianistin ausgebildet und studierte in den 1950er Jahren in Wien Malerei, gemeinsam mit Günter Brus und Bruno Gironcoli."
+      ],
+      "image": {
+        "thumb": "images/kf-69414-52780-thumb.jpg",
+        "full": "images/kf-69414-52780-full.jpg",
+        "credit": "CHRISTINE GIRONCOLI, Ohne Titel, 2006"
+      },
+      "sourceUrl": "https://www.kultur-frankfurt.de/portal/de/startseite/22CHRISTINEGIRONCOLI.EMPATHIE22vom16.Oktober2026bis6.Februar2027inderKaiMiddendorffGalerie/7/1277/69414/mod291-seite4-details1/1159.aspx",
+      "firstSeen": "2026-12-05"
+    },
+    {
+      "id": "kf-92835",
+      "title": "PAPER",
+      "start": "2026-12-04",
+      "end": "2027-02-06",
+      "venueId": "jacky-strenz-galerie",
+      "teaser": "Gruppenausstellung",
+      "paragraphs": [
+        "Gruppenausstellung",
+        "Alexandra Tretter, Raimer Jochims, Ulrike Müller, Franz Xaver Winterhalter, Ulrich Wulff, Lin May Saeed, Max Brand und Martina Vacheva"
+      ],
+      "image": {
+        "thumb": "images/kf-92835-55427-thumb.jpg",
+        "full": "images/kf-92835-55427-full.jpg",
+        "credit": "OZEAN, 1985/2003 © Raimer Jochims"
+      },
+      "sourceUrl": "https://www.kultur-frankfurt.de/portal/de/startseite/22PAPER22vom4.Dezember2026bis6.Februar2027inderGalerieJACKYSTRENZ/7/1277/92835/mod291-seite4-details1/1159.aspx",
+      "firstSeen": "2026-12-05"
+    },
+    {
+      "id": "kf-104476",
+      "title": "Einnerungen / Begegnungen aus zwei Welten",
+      "start": "2026-11-27",
+      "end": "2027-02-09",
+      "venueId": "galerie-drei-konig",
+      "teaser": "Werke von Frauke Gerlach (Oberursel) und Kazuko Kasuya-Schlegel (Oberstedten)",
+      "paragraphs": [
+        "Werke von Frauke Gerlach (Oberursel) und Kazuko Kasuya-Schlegel (Oberstedten) Galerieferien vom 19. Dezember 2026 bis 19. Januar 2027",
+        "Im Oktober 2025 wurde Frauke Gerlach der Ehrenpreis des Online-Wettbewerbs >On fire< vom World-Art-Cooperation-Club in der Galerie Drei König verliehen, dotiert mit einer Einzelausstellung. Kurze Zeit später äußerte sie den Wunsch, das sie gerne mit ihrer Freundin Kazuko eine Duo-Ausstellung möchte. Beide kennen sich seit Jahrzehnten und ihre Wege in Oberursel und Oberstedten kreuzten sich immer wieder bei der Kunst.",
+        "Galerie Drei König Oppenheimer Straße 20-24 60594 Frankfurt-Sachsenhausen [email protected] Angela Preijs 0171 78 44 364 Karl-Heinz Weigl 0151 46 297 847 OPEN: Die., Do., Fr. 15-19 Uhr und nach Vereinbarung !"
+      ],
+      "sourceUrl": "https://www.kultur-frankfurt.de/portal/de/startseite/22Einnerungen2fBegegnungenauszweiWelten22vom27.November2026bis9.Februar2027inderGalerieDreiKoenig/7/1277/104476/mod291-seite4-details1/1159.aspx",
+      "firstSeen": "2026-12-05"
+    },
+    {
+      "id": "kf-102103",
+      "title": "Sébastien de Ganay: Outside the box. Grids, Cartons and folded Flats",
+      "start": "2026-11-27",
+      "end": "2027-02-13",
+      "venueId": "bernhard-knaus-fine-art-gmbh",
+      "teaser": "Einzelausstellung",
+      "paragraphs": [
+        "Die Ausstellung \"Outside the box\" versammelt drei zentrale Werkgruppen von Sébastien de Ganay: Grids, Cartons und Folded Flats. Gemeinsam offenbaren sie sein anhaltendes Interesse an Wahrnehmung, Materialität und der Erweiterung des Bildbegriffs. Der Titel benennt eine Haltung, die viele Arbeiten prägt: das Spiel von Leichtigkeit und Schwere, Vergänglichkeit und Beständigkeit, Gestik und Struktur. Zugleich trägt er eine spielerische Dimension: Was zunächst wie eine vorgefundene, industrielle Form erscheint, wird durch Verformung, Farbe, Licht und räumliche Setzung in einen neuen Zustand überführt. Die \"Box\" ist dabei nicht nur der Karton, das Raster oder das tragende Stahlgerüst, sondern auch die gewohnte Vorstellung davon, was Malerei, Skulptur oder Design sein können. Im Zentrum der Schau stehen die neu entstandenen Kimono Grids und Doodle Grids (2024-2026), zwei aktuelle Untergruppen der Werkserie Grids. In ihnen intensiviert de Ganay seinen Ansatz, industrielle Materialien aus ihrer funktionalen Bestimmung zu lösen und in neue räumliche Zusammenhänge zu überführen."
+      ],
+      "image": {
+        "thumb": "images/kf-102103-53369-thumb.jpg",
+        "full": "images/kf-102103-53369-full.jpg",
+        "credit": "Ausstellungsansicht: Giacomo Santiago Rogado \"Depth of Field\" 2019 © Bernhard Knaus Fine Art"
+      },
+      "sourceUrl": "https://www.kultur-frankfurt.de/portal/de/startseite/22Sc3a9bastiendeGanay3aOutsidethebox.Grids2cCartonsandfoldedFlats22vom27.November2026bis13.Februar2027beiBernhardKnausFineArt/7/1277/102103/mod291-seite5-details1/1159.aspx",
+      "firstSeen": "2026-12-05"
+    },
+    {
+      "id": "kf-104900",
+      "title": "Leonor Fini",
+      "start": "2026-10-23",
+      "end": "2027-02-21",
+      "venueId": "schirn-kunsthalle-frankfurt",
+      "teaser": "Die SCHIRN präsentiert im Herbst 2026 die erste große Ausstellung zu Leonor Fini in Deutschland.",
+      "paragraphs": [
+        "Die SCHIRN präsentiert die erste große Ausstellung zu Leonor Fini in Deutschland. Rund 100 Werke, darunter Gemälde, Zeichnungen, Fotografien und Objekte, geben einen umfassenden Einblick in das faszinierende Œuvre der Künstlerin. Beeinflusst von Renaissance, Symbolismus, deutscher Romantik und magischem Surrealismus entwickelte Fini eine unverwechselbare Bildsprache zwischen Traum, Mythos und Fantasie.",
+        "Leonor Fini (1907–1996) war als Künstlerin wie auch als Privatperson eine Rebellin. Priesterinnen, Sphinxe, hybride Gestalten – mit ihrem charakteristisch altmeisterlichen Stil schuf sie traumartige Szenen, die klassische Geschlechterrollen umkehren.",
+        "Interim: Gabriel-Riesser-Weg 3 60325 Frankfurt am Main"
+      ],
+      "image": {
+        "thumb": "images/kf-104900-55913-thumb.jpg",
+        "full": "images/kf-104900-55913-full.jpg",
+        "credit": "Leonor Fini, Les Fileuses, 1954, Privatsammlung © VG Bild-Kunst, Bonn 2026, Foto: Galerie Minsky, Paris"
+      },
+      "sourceUrl": "https://www.kultur-frankfurt.de/portal/de/startseite/22LeonorFini22vom23.Oktober2026bis21.Februar2027inderSCHIRNinBockenheim/7/1277/104900/mod291-seite4-details1/1159.aspx",
+      "firstSeen": "2026-12-05"
+    },
+    {
+      "id": "kf-93957",
+      "title": "Resonance. Six Voices, Two Cities",
+      "start": "2026-12-02",
+      "end": "2027-02-21",
+      "venueId": "villa-102-der-kfw-stiftung",
+      "teaser": "Austauschprogramm im Rahmen des Förderprogramms Frankfurt Moves!",
+      "paragraphs": [
+        "Die Ausstellung bringt sechs junge Kunstschaffende der Hochschule für Bildende Künste – Städelschule Frankfurt und der Kwame Nkrumah University of Science and Technology (KNUST) aus Kumasi, Ghana, zusammen. Sie ist das Ergebnis eines lebendigen Austauschs, entstanden während sechsmonatiger Aufenthalte an der jeweils anderen Institution und weitergeführt in den Arbeiten selbst, die nun erstmals gemeinsam in der VILLA 102 zu sehen sind. Gezeigt werden raumgreifende Installationen und Arbeiten in verschiedenen Medien, die Körper, Raum und Geschichte in ein produktives Spannungsverhältnis setzen. Indem sie Stadtlandschaften kartografieren und weiterdenken, werden die Künstler*innen und ihre Werke Teil einer relationalen Auseinandersetzung. Resonance lädt ein, diesen künstlerischen Positionen zu begegnen: Sie zeugen von Erfahrungen des Reisens, des Ankommens und des Dazwischenseins.",
+        "Mit Abdul-Salam Alhassan, Neal Hoey, Sopo Kashakashvili, Priscilla Kennedy, Daniel Arnan Quarshie und Ana Paula dos Santos",
+        "Öffnungszeiten: Do-Fr 13-19 Uhr Sa-So 12-18 Uhr Montags, dienstags geschlossen",
+        "Freier Eintritt",
+        "Villa 102 Bockenheimer Landstraße 102 60325 Frankfurt am Main [email protected] https://kfw-stiftung.de/"
+      ],
+      "image": {
+        "thumb": "images/kf-93957-55536-thumb.jpg",
+        "full": "images/kf-93957-55536-full.jpg",
+        "credit": "Villa 102 © KfW, Urheber / Fotograf: Jens Steingässer"
+      },
+      "sourceUrl": "https://www.kultur-frankfurt.de/portal/de/startseite/22Resonance.SixVoices2cTwoCities22vom2.Dezember2026bis21.Februar2027inderVilla102derKfWStiftung/7/1277/93957/mod291-seite5-details1/1159.aspx",
+      "firstSeen": "2026-12-05"
+    },
+    {
+      "id": "kf-105124",
+      "title": "SurFace. Über Haut",
+      "start": "2026-12-02",
+      "end": "2027-02-28",
+      "venueId": "stadel-museum",
+      "teaser": "Die Ausstellung präsentiert ausgehend von ausgewählten Arbeiten der Graphischen Sammlung über 60 Werke verschiedener Medien und Epochen zu diesem Thema.",
+      "paragraphs": [
+        "Mit rund zwei Quadratmetern ist die Haut das größte Organ des Menschen. Sie bedeckt und umhüllt den Körper, begrenzt und schützt ihn, ermöglicht zu fühlen. Auf ihrer Oberfläche schreiben sich Erfahrungen und Empfindungen ein. In der Kunst verbinden sich mit der Haut sowohl technische als auch inhaltliche Fragestellungen.",
+        "Die Ausstellung präsentiert ausgehend von ausgewählten Arbeiten der Graphischen Sammlung über 60 Werke verschiedener Medien und Epochen zu diesem faszinierenden Thema: Zeichnung, Malerei oder Skulptur – von den Alten Meistern bis zur Gegenwartskunst entfaltet sich ein vielschichtiges Panorama, das die Wiedergabe der Haut als eine der grundlegenden Aufgaben künstlerischer Praxis vor Augen führt."
+      ],
+      "image": {
+        "thumb": "images/kf-105124-55950-thumb.jpg",
+        "full": "images/kf-105124-55950-full.jpg",
+        "credit": "Dora Maar, Mannequin mit Dauerwelle, 1935, Städel Museum, Frankfurt am Main, Eigentum des Städelschen Museums-Vereins e.V. © VG Bild-Kunst, Bonn 2025"
+      },
+      "sourceUrl": "https://www.kultur-frankfurt.de/portal/de/startseite/22SurFace.c39cberHaut22vom2.Dezember2026bis28.Februar2027imStaedelMuseum/7/1277/105124/mod291-seite5-details1/1159.aspx",
+      "firstSeen": "2026-12-05"
+    },
+    {
+      "id": "kf-105118",
+      "title": "Propaganda – Flooding the Zone with Shit – It’s About Money, Stupid!",
+      "start": "2026-11-14",
+      "end": "2027-03-07",
+      "venueId": "frankfurter-kunstverein",
+      "teaser": "Propaganda in der Ära des „post-truth“ ist rasant, chaotisch und emotional.",
+      "paragraphs": [
+        "In Kooperation mit dem Institut für Demokratie und Zivilgesellschaft (IDZ Jena) und dem DFG-Graduiertenkolleg Ästhetik der Demokratie der Goethe-Universität Frankfurt und der TU Darmstadt",
+        "Propaganda in der Ära des „post-truth“ ist rasant, chaotisch und emotional. Vor allem aber ist sie messbar geworden. Das Verhalten der Nutzer:innen wird in Echtzeit getrackt. Klicks, Likes, Shares, Follower*innenzahlen, Kommentare und Verweildauer bestimmen nahezu in Echtzeit, welche Bilder, Erzählungen und Gefühle mit Aufmerksamkeit belohnt werden.",
+        "Alles ist transparent: jede Suchanfrage, jeder Onlinekauf, jede Nachricht in den Sozialen Medien trägt zum Profiling Einzelner und ganzer Zielgruppen bei. Wer diese Daten besitzt, kann Trends setzten und über Microtargeting Inhalte gezielt verteilen.",
+        "Offline wie online tobt ein Kampf um die Köpfe. Ein Kulturkampf, in dem es um konträre Weltbilder geht. Es geht um Auffassungen davon, wer dazugehört und wer ausgeschlossen wird, wer wir glauben zu sein und sein zu wollen, und schlussendlich auch darum, wer über wen bestimmt. Aus den Internetforen ist dieser Kampf um die Deutungen bereits an den Wahlurnen angekommen. Und das weltweit.",
+        "Mit Joshua Citarella Ganslmeier&Zibelnik Ben Grosser Playfool (Daniel Coppen and Saki Maruyama) Oguz Sen"
+      ],
+      "image": {
+        "thumb": "images/kf-105118-55949-thumb.jpg",
+        "full": "images/kf-105118-55949-full.jpg",
+        "credit": "Banner \"Propaganda – Flooding the Zone with Shit – It’s About Money, Stupid!\" Frankfurter Kunstverein"
+      },
+      "sourceUrl": "https://www.kultur-frankfurt.de/portal/de/startseite/22Propagandae28093FloodingtheZonewithShite28093Ite28099sAboutMoney2cStupid22vom14.November2026bis7.Maerz2027imFrankfurterKunstverein/7/1277/105118/mod291-seite5-details1/1159.aspx",
+      "firstSeen": "2026-12-05"
+    },
+    {
+      "id": "kf-105351",
+      "title": "Wu Tsang",
+      "start": "2027-02-05",
+      "end": "2027-05-09",
+      "venueId": "schirn-kunsthalle-frankfurt",
+      "teaser": "Wu Tsang widmet sich in ihren Filminstallationen der weltberühmten Oper \"Carmen\".",
+      "paragraphs": [
+        "Was bedeutet Carmen heute? Wu Tsang widmet sich in ihren Filminstallationen der weltberühmten Oper und rückt ihre Protagonistin als Pionierin weiblicher Selbstermächtigung in den patriarchalen Strukturen des 19. Jahrhunderts ins Zentrum. In „La gran mentira de la muerte“ (2024) und „On Our Way to the General Strike“ (2026) verbindet Tsang Flamenco und Stierkampf mit einer Auseinandersetzung über Tod als Spektakel und die Ästhetisierung von Gewalt.",
+        "Interim: Gabriel-Riesser-Weg 3 60325 Frankfurt am Main"
+      ],
+      "image": {
+        "thumb": "images/kf-105351-55659-thumb.jpg",
+        "full": "images/kf-105351-55659-full.jpg",
+        "credit": "© Schirn Kunsthalle Frankfurt 2025, Foto: Norbert Miguletz"
+      },
+      "sourceUrl": "https://www.kultur-frankfurt.de/portal/de/startseite/22WuTsang22vom5.Februarbis9.Mai2027inderSCHIRNinBockenheim/7/1277/105351/mod291-seite5-details1/1159.aspx",
+      "firstSeen": "2026-12-05"
+    },
+    {
+      "id": "kf-105132",
+      "title": "DEEP FIELD. Die Vermessung des Unvorstellbaren",
+      "start": "2026-11-06",
+      "end": "2027-05-30",
+      "venueId": "museum-giersch-der-goethe-universitat",
+      "teaser": "Die Ausstellung greift die Faszination für den Weltraum auf und verbindet aktuelle astronomische und astrophysikalische Forschung mit zeitgenössischer Kunst.",
+      "paragraphs": [
+        "Woher kommen wir? Die Frage der menschlichen Verortung im Kosmos ist so alt wie die Menschheit selbst. Aus ihr rührt die Faszination für den Weltraum, dessen Erforschung in der Antike zur Entstehung der Astronomie als eine der wohl ältesten Wissenschaften der Menschheitsgeschichte geführt hat. Heute sind Astronomie und Astrophysik hochtechnologisierte Wissenschaftsfelder – doch ihre Forschungsfragen tragen im Kern immer noch denselben Antrieb in sich, der die Menschen seit Urzeiten beschäftigt – die Frage nach unserem Platz im Universum.",
+        "Die Ausstellung greift die Faszination für den Weltraum auf und verbindet aktuelle astronomische und astrophysikalische Forschung mit zeitgenössischer Kunst."
+      ],
+      "image": {
+        "thumb": "images/kf-105132-55956-thumb.jpg",
+        "full": "images/kf-105132-55956-full.jpg",
+        "credit": "Nina Caviezel: From Dust to Data, 2026, Videostill © Nina Caviezel, 2026. Video collage incorporating public-domain material from the Harvard Plate St"
+      },
+      "sourceUrl": "https://www.kultur-frankfurt.de/portal/de/startseite/22DEEPFIELD.DieVermessungdesUnvorstellbaren22vom6.November2026bis30.Mai2027imMuseumGierschderGoethe-Universitaet/7/1277/105132/mod291-seite5-details1/1159.aspx",
+      "firstSeen": "2026-12-05"
+    },
+    {
+      "id": "kf-105349",
+      "title": "And This Is Us 2027 – Junge Kunst aus Frankfurt",
+      "start": "2027-04-23",
+      "end": "2027-07-25",
+      "venueId": "frankfurter-kunstverein",
+      "teaser": "Zum sechsten Mal seit 2017 zeigt der Kunstverein aktuelle Kunst aus Frankfurt und Offenbach.",
+      "paragraphs": [
+        "Zum sechsten Mal seit 2017 zeigt der Kunstverein aktuelle Kunst aus Frankfurt und Offenbach. Die Ausstellung, die alle zwei Jahre vom Frankfurter Kunstverein kuratiert und produziert wird, bietet Künstler*innen der Hochschule für Bildende Künste – Städelschule und der Hochschule für Gestaltung Offenbach eine national sichtbare Bühne. Nicht ein übergeordnetes Thema steht im Vordergrund, sondern die Teilnehmer:innen werden bei der Konzeption und Umsetzung ihrer ganz eigenen Themen begleitet, um ihnen die Produktion neuer Werke in institutioneller Dimension zu ermöglichen."
+      ],
+      "image": {
+        "thumb": "images/kf-105349-56001-thumb.jpg",
+        "full": "images/kf-105349-56001-full.jpg",
+        "credit": "Keyvisual \"And This Is Us 2027 – Junge Kunst aus Frankfurt\" Frankfurter Kunstverein"
+      },
+      "sourceUrl": "https://www.kultur-frankfurt.de/portal/de/startseite/22AndThisIsUs2027e28093JungeKunstausFrankfurt22vom23.Aprilbis25.Juli2027imFrankfurterKunstverein/7/1277/105349/mod291-seite5-details1/1159.aspx",
+      "firstSeen": "2026-12-05"
+    },
+    {
+      "id": "kf-104565",
+      "title": "Bühne frei für Athena. Das Parthenon Puzzle",
+      "start": "2026-11-18",
+      "end": "2027-07-25",
+      "venueId": "liebieghaus-skulpturensammlung",
+      "teaser": "Das Museum präsentiert eine Ausstellung zu den Skulpturen des Parthenon, des berühmten Tempels auf der Akropolis von Athen.",
+      "paragraphs": [
+        "Das Museum präsentiert eine Ausstellung zu den Skulpturen des Parthenon, des berühmten Tempels auf der Akropolis von Athen. Im Zentrum der Präsentation steht eine nahezu vollständige archäologische Rekonstruktion der Skulpturengruppe des Ostgiebels. Er zeigte die Geburt der Göttin Athena aus dem Haupt des Zeus – ein urzeitlich-kosmologisches Ereignis, das aus antiken Schriftquellen überliefert ist. Die ursprünglich 35 Figuren dieser monumentalen Giebelgruppe wurden größtenteils in christlicher Zeit zerstört.",
+        "In jahrelanger Forschungsarbeit identifizierte das Team der Liebieghaus Skulpturensammlung Darstellungen der verlorenen Ostgiebel-Komposition in römischen Reliefs, insbesondere auf Sarkophagen. In Verbindung mit den bereits 1910 publizierten Fragmenten der weiteren Giebel gelang so erstmals eine weitgehend geschlossene Rekonstruktion. Anhand ausgewählter Exponate und internationaler Leihgaben werden die neuen Forschungsergebnisse in einer Ausstellung erstmals der Öffentlichkeit vorgestellt."
+      ],
+      "image": {
+        "thumb": "images/kf-104565-2187-thumb.jpg",
+        "full": "images/kf-104565-2187-full.jpg",
+        "credit": "Liebieghaus Skulpturensammlung, Antikensammlung, Foto: Norbert Miguletz"
+      },
+      "sourceUrl": "https://www.kultur-frankfurt.de/portal/de/startseite/22BuehnefreifuerAthena.DasParthenonPuzzle22vom18.November2026bis25.Juli2027imLiebieghaus/7/1277/104565/mod291-seite5-details1/1159.aspx",
+      "firstSeen": "2026-12-05"
+    }
+  ]
+}

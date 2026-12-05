@@ -3,7 +3,15 @@
     "arte-giani": { "type": "G" },
     "zentralbibliothek": { "type": "A" },
     "deutscher-werkbund-hessen-e-v": { "type": "A" },
-    "frankfurter-kunstlerclub-e-v": { "type": "A" }
+    "frankfurter-kunstlerclub-e-v": { "type": "A" },
+    "ausstellungsraum-becker": { "type": "A", "street": "Balduinstraße 35", "zip": "60599", "city": "Frankfurt am Main", "website": "https://www.ausstellungsraum-becker.de" },
+    "filiale": { "type": "G", "street": "Stiftstraße 14", "zip": "60313", "city": "Frankfurt am Main", "website": "https://www.galerie-filiale.de" },
+    "studiengalerie-1-357-goethe-universitat-frankfurt-am-main": { "type": "A", "name": "Studiengalerie 1.357", "street": "Norbert-Wollheim-Platz 1", "zip": "60323", "city": "Frankfurt am Main", "website": "https://studiengalerie-1357.de/" },
+    "e30-gallery": { "street": "Egenolffstraße 30", "zip": "60316", "city": "Frankfurt am Main", "website": "https://www.e30gallery.com" },
+    "schlieder-contemporary": { "type": "G", "street": "Berliner Straße 32", "zip": "60311", "city": "Frankfurt am Main", "website": "https://www.schliedercontemporary.com" },
+    "galerie-perpetuel": { "street": "Oppenheimer Straße 39", "zip": "60594", "city": "Frankfurt am Main" },
+    "galerie-drei-konig": { "street": "Oppenheimer Straße 20-24", "zip": "60594", "city": "Frankfurt am Main" },
+    "villa-102-der-kfw-stiftung": { "name": "Villa 102 der KfW Stiftung", "street": "Bockenheimer Landstraße 102", "zip": "60325", "city": "Frankfurt am Main", "website": "https://kfw-stiftung.de/villa-102" }
   },
   "aliases": {}
 }
