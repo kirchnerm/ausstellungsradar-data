@@ -11,7 +11,8 @@ Feed: `https://kirchnerm.github.io/finissage-data/exhibitions.json`
 
 ## Täglicher Lauf
 kultur-frankfurt.de liegt hinter Cloudflare und blockt Rechenzentrums-IPs (GitHub Actions bekommt 403).
-Deshalb läuft der Scraper lokal per launchd:
+Deshalb läuft der Scraper lokal per launchd, in einem eigenen Clone unter `~/.local/share/finissage-data`.
+Der Grund: Hintergrundjobs dürfen ohne Freigabe nicht auf externe Volumes zugreifen. Der Clone holt sich vor jedem Lauf per `git pull` den aktuellen Stand.
 
 ```sh
 scripts/install-launchd.sh            # täglich 07:30 (oder: scripts/install-launchd.sh 6 0)
