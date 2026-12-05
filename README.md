@@ -1,7 +1,7 @@
 # Ausstellungsradar – Daten
 
 Öffentliche Ausstellungsdaten für Frankfurt, täglich aus kultur-frankfurt.de erzeugt.
-Feed: `https://kirchnerm.github.io/ausstellungsradar-data/exhibitions.json`
+Feed: `https://ausstellungsradar.de/exhibitions.json`
 
 - `pipeline/` – Scraper (kultur-frankfurt.de → `site/exhibitions.json`)
 - `data/overrides.json` – manuelle Korrekturen für Orte (Typ, Adresse, Koordinaten, Aliasse)
