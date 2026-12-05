@@ -1,0 +1,9 @@
+{
+  "venues": {
+    "arte-giani": { "type": "G" },
+    "zentralbibliothek": { "type": "A" },
+    "deutscher-werkbund-hessen-e-v": { "type": "A" },
+    "frankfurter-kunstlerclub-e-v": { "type": "A" }
+  },
+  "aliases": {}
+}
