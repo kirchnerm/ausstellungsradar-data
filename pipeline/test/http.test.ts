@@ -5,7 +5,8 @@ describe('createPoliteFetcher', () => {
   it('sends user agent and waits between requests', async () => {
     const calls: { url: string; ua: string | null; at: number }[] = [];
     const fake = (async (url: string, init?: RequestInit) => {
-      calls.push({ url, ua: new Headers(init?.headers).get('User-Agent'), at: Date.now() });
+      const at = Date.now();
+      calls.push({ url, ua: new Headers(init?.headers).get('User-Agent'), at });
       return new Response('ok');
     }) as typeof fetch;
     const f = createPoliteFetcher(50, fake, 1);
