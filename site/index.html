@@ -3,38 +3,80 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Ausstellungsradar – Ausstellungen in Frankfurt</title>
-  <meta name="description" content="Ausstellungsradar zeigt alle laufenden Ausstellungen in Frankfurts Museen, Galerien und Ausstellungsräumen – sortiert nach Ablaufdatum.">
-  <link rel="icon" href="icon.png">
+  <title>Ausstellungsradar – Kunst in Reichweite</title>
+  <meta name="description" content="Kunst in Reichweite: Ausstellungsradar zeigt alle laufenden Ausstellungen in Frankfurts Museen, Galerien und Ausstellungsräumen – sortiert nach Ablaufdatum.">
+  <meta name="theme-color" content="#0e1116">
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+  <link rel="icon" type="image/png" sizes="512x512" href="icon.png">
+  <link rel="apple-touch-icon" href="icon.png">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<main>
-  <header>
-    <img src="icon.png" alt="">
-    <h1>Ausstellungsradar</h1>
-  </header>
+<main class="wide">
+  <nav class="top" aria-label="Hauptnavigation">
+    <a class="logo" href="./" aria-label="Ausstellungsradar"><svg viewBox="19 12 82 97" aria-hidden="true"><path d="M60 12 37.2 60.9A54 54 0 0 0 82.8 60.9ZM30.8 74.5 19.4 99A96 96 0 0 0 100.6 99L89.2 74.5A69 69 0 0 1 30.8 74.5Z"/></svg><span aria-hidden="true">usstellungsradar</span></a>
+    <div class="links">
+      <a href="https://app.ausstellungsradar.de/">Im Browser öffnen</a>
+      <a href="#hilfe">Hilfe</a>
+      <a href="datenschutz.html">Datenschutz</a>
+    </div>
+  </nav>
 
-  <p class="lead">Ausstellungsradar zeigt alle laufenden Ausstellungen in Frankfurts Museen, Galerien und Ausstellungsräumen, sortiert nach Ablaufdatum. So sind Sie rechtzeitig vor der Finissage dort.</p>
-  <p>Die App ist kostenlos, werbefrei und kommt ohne Konto aus. Die Daten werden täglich aktualisiert.</p>
+  <section class="hero">
+    <div>
+      <p class="label">FRANKFURT · TÄGLICH AKTUELL</p>
+      <h1>Kunst in Reichweite.</h1>
+      <p class="lead">Ausstellungsradar zeigt alle laufenden Ausstellungen in Frankfurts Museen, Galerien und Ausstellungsräumen, sortiert nach Ablaufdatum. So sind Sie rechtzeitig vor der Finissage dort.</p>
+      <p class="cta">
+        <a class="btn primary" href="https://apps.apple.com/de/app/id1062666187">Im App Store laden</a>
+        <a class="btn" href="https://app.ausstellungsradar.de/">Im Browser öffnen</a>
+      </p>
+    </div>
+    <svg class="art" viewBox="0 0 400 360" aria-hidden="true">
+      <g fill="none" stroke="#1b2029" stroke-width="1.5"><circle cx="200" cy="64" r="110"/><circle cx="200" cy="64" r="190"/><circle cx="200" cy="64" r="270"/><circle cx="200" cy="64" r="350"/></g>
+      <path transform="translate(50 34) scale(2.5)" fill="#ffd23f" d="M60 12 35.7 64.1A57.5 57.5 0 0 0 84.3 64.1ZM31.9 72.3 19.4 99A96 96 0 0 0 100.6 99L88.1 72.3A66.5 66.5 0 0 1 31.9 72.3Z"/>
+    </svg>
+  </section>
 
-  <h2>Hilfe &amp; Kontakt</h2>
-  <h3>Eine Ausstellung fehlt oder ist falsch?</h3>
-  <p>Schreiben Sie uns an <a href="mailto:hallo@ausstellungsradar.de?subject=Ausstellungsradar">hallo@ausstellungsradar.de</a>. Wir sehen uns das gern an.</p>
-  <h3>Warum sehe ich meinen Standort nicht auf der Karte?</h3>
-  <p>Erlauben Sie den Standortzugriff unter Einstellungen → Apps → Ausstellungsradar → Standort. Der Standort wird nur auf Ihrem Gerät verwendet.</p>
-  <h3>Funktioniert die App offline?</h3>
-  <p>Ja. Die zuletzt geladenen Ausstellungen und bereits angesehene Bilder bleiben auf dem Gerät gespeichert.</p>
+  <section class="cards" aria-label="Was die App zeigt">
+    <div class="card">
+      <p class="fact">Täglich neu</p>
+      <h2>Was läuft</h2>
+      <p>Alle laufenden Ausstellungen in Frankfurt, mit Suche und Filter für Museen, Galerien und Ausstellungsräume.</p>
+    </div>
+    <div class="card">
+      <p class="fact ember">Letzter Tag</p>
+      <h2>Was endet</h2>
+      <p>Sortiert nach Ablaufdatum, mit Countdown bis zur Finissage. Mit einem Tipp steht der Besuch in Ihrem Kalender.</p>
+    </div>
+    <div class="card">
+      <p class="fact signal">Um die Ecke</p>
+      <h2>Wo es ist</h2>
+      <p>Alle Orte auf einer Karte, auf Wunsch mit Ihrem Standort. Dazu Adresse, Website und Beschreibung.</p>
+    </div>
+  </section>
 
-  <h2>Datenschutz</h2>
-  <p>Ausstellungsradar erfasst keine personenbezogenen Daten, verwendet kein Tracking und zeigt keine Werbung. Einzelheiten stehen in der <a href="datenschutz.html">Datenschutzerklärung</a>.</p>
+  <div class="text">
+    <h2>Ohne Schnickschnack</h2>
+    <p>Die App ist kostenlos, werbefrei und kommt ohne Konto aus. Die Daten werden täglich aktualisiert.</p>
 
-  <h2 id="impressum">Impressum</h2>
-  <p>Angaben gemäß § 5 DDG</p>
-  <p>Manuel Kirchner<br>Schloßstr. 87<br>60486 Frankfurt am Main</p>
-  <p>Telefon: 0152-37093083<br>E-Mail: <a href="mailto:hallo@ausstellungsradar.de">hallo@ausstellungsradar.de</a></p>
+    <h2 id="hilfe">Hilfe &amp; Kontakt</h2>
+    <h3>Eine Ausstellung fehlt oder ist falsch?</h3>
+    <p>Schreiben Sie uns an <a href="mailto:hallo@ausstellungsradar.de?subject=Ausstellungsradar">hallo@ausstellungsradar.de</a>. Wir sehen uns das gern an.</p>
+    <h3>Warum sehe ich meinen Standort nicht auf der Karte?</h3>
+    <p>Erlauben Sie den Standortzugriff unter Einstellungen → Apps → Ausstellungsradar → Standort. Der Standort wird nur auf Ihrem Gerät verwendet.</p>
+    <h3>Funktioniert die App offline?</h3>
+    <p>Ja. Die zuletzt geladenen Ausstellungen und bereits angesehene Bilder bleiben auf dem Gerät gespeichert.</p>
 
-  <footer>Ausstellungsdaten: KulturPortal Frankfurt · Koordinaten: © OpenStreetMap-Mitwirkende</footer>
+    <h2>Datenschutz</h2>
+    <p>Ausstellungsradar erfasst keine personenbezogenen Daten, verwendet kein Tracking und zeigt keine Werbung. Einzelheiten stehen in der <a href="datenschutz.html">Datenschutzerklärung</a>.</p>
+
+    <h2 id="impressum">Impressum</h2>
+    <p>Angaben gemäß § 5 DDG</p>
+    <p>Manuel Kirchner<br>Schloßstr. 87<br>60486 Frankfurt am Main</p>
+    <p>Telefon: 0152-37093083<br>E-Mail: <a href="mailto:hallo@ausstellungsradar.de">hallo@ausstellungsradar.de</a></p>
+    <p class="small">Ausstellungsdaten: KulturPortal Frankfurt · Koordinaten: © OpenStreetMap-Mitwirkende</p>
+  </div>
 </main>
 </body>
 </html>
