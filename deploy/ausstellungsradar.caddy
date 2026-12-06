@@ -9,6 +9,10 @@ ausstellungsradar.de {
 	@feed path /exhibitions.json
 	header @feed Cache-Control "no-cache"
 
+	# Seiten und Stylesheet immer neu prüfen, sonst passt nach einem Deploy altes CSS zu neuem HTML
+	@pages path / /*.html /*.css
+	header @pages Cache-Control "no-cache"
+
 	@images path /images/*
 	header @images Cache-Control "public, max-age=31536000, immutable"
 
