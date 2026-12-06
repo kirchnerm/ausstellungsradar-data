@@ -15,7 +15,7 @@ export function resolveVenue(input: {
   const name = a?.name ?? input.titleVenueName;
   const rawId = slug(name);
   const id = input.overrides.aliases?.[rawId] ?? rawId;
-  const ov = input.overrides.venues?.[id] ?? {};
+  const { osm: _osm, hours: _hours, ...ov } = input.overrides.venues?.[id] ?? {};
   const type = ov.type ?? classify(name, a?.website, input.index);
 
   const warnings: string[] = [];

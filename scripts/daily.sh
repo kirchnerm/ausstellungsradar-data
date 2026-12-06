@@ -31,7 +31,7 @@ main() {
   cd "$REPO"
 
   # 4. Daten-Historie in main
-  git add site/exhibitions.json data/venues-cache.json
+  git add site/exhibitions.json data/venues-cache.json data/hours-cache.json
   if ! git diff --cached --quiet; then
     git commit --quiet -m "data: $(date +%F)"
     git push --quiet

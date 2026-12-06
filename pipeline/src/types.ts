@@ -42,7 +42,11 @@ export interface Venue {
   website?: string;
   lat?: number;
   lng?: number;
+  /** Öffnungszeiten je Wochentag (Montag zuerst) als [von, bis] im Format HH:MM; fehlt, wenn unbekannt. */
+  hours?: Week;
 }
+
+export type Week = [string, string][][];
 
 export interface ExhibitionImage {
   thumb: string;
@@ -70,12 +74,16 @@ export interface Feed {
   exhibitions: Exhibition[];
 }
 
+/** `osm`: OSM-Objekt mit opening_hours ("node/123"); `hours`: Öffnungszeiten im OSM-Format, gehen `osm` vor. */
+export type VenueOverride = Partial<Omit<Venue, 'hours'>> & { osm?: string; hours?: string };
+
 export interface Overrides {
-  venues?: Record<string, Partial<Venue>>;
+  venues?: Record<string, VenueOverride>;
   aliases?: Record<string, string>;
 }
 
 export interface LatLng { lat: number; lng: number }
 export type VenueCache = Record<string, LatLng | { failed: string }>;
+export type HoursCache = Record<string, { fetched: string; opening_hours?: string }>;
 
 export interface CategoryLink { url: string; name: string; type: VenueType }

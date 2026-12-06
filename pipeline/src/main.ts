@@ -8,15 +8,17 @@ import { CATEGORY_PAGES, parseCategoryLinks } from './parseCategories';
 import { CategoryIndex } from './classify';
 import { addCoordinates, mergeVenue, resolveVenue } from './venues';
 import { geocode } from './geocode';
+import { addHours, refreshOsmHours } from './hours';
 import { ensureImages, pruneImages } from './images';
 import { berlinToday, finalizeFeed, sameContent, validateFeed } from './build';
-import type { CategoryLink, Exhibition, ExhibitionImage, Feed, ListItem, Overrides, Venue, VenueCache } from './types';
+import type { CategoryLink, Exhibition, ExhibitionImage, Feed, HoursCache, ListItem, Overrides, Venue, VenueCache } from './types';
 
 const ROOT = resolve(import.meta.dirname, '../..');
 const SITE = join(ROOT, 'site');
 const FEED_FILE = join(SITE, 'exhibitions.json');
 const CACHE_FILE = join(ROOT, 'data', 'venues-cache.json');
 const OVERRIDES_FILE = join(ROOT, 'data', 'overrides.json');
+const HOURS_FILE = join(ROOT, 'data', 'hours-cache.json');
 const MAX_PAGES = 15;
 
 async function readJson<T>(file: string, fallback: T): Promise<T> {
@@ -30,6 +32,7 @@ async function main() {
   const previous = await readJson<Feed | null>(FEED_FILE, null);
   const cache = await readJson<VenueCache>(CACHE_FILE, {});
   const overrides = await readJson<Overrides>(OVERRIDES_FILE, {});
+  const hoursCache = await readJson<HoursCache>(HOURS_FILE, {});
   const kf = createPoliteFetcher(1000);
   const osm = createPoliteFetcher(1100);
 
@@ -87,7 +90,12 @@ async function main() {
   // 4. Koordinaten
   (await addCoordinates(venues, cache, (q) => geocode(q, osm), today)).forEach(warn);
 
-  // 5. Feed bauen, prüfen, schreiben
+  // 5. Öffnungszeiten (OpenStreetMap, wöchentlich aufgefrischt; manuelle in overrides.json gehen vor)
+  const osmIds = [...new Set(Object.values(overrides.venues ?? {}).flatMap((o) => (o.osm && !o.hours ? [o.osm] : [])))];
+  (await refreshOsmHours(osmIds, hoursCache, osm, today)).forEach(warn);
+  addHours(venues, overrides, hoursCache).forEach(warn);
+
+  // 6. Feed bauen, prüfen, schreiben
   const feed = finalizeFeed({ exhibitions, venues, previous, today, now });
   const errors = validateFeed(feed, previous);
   if (errors.length > 0) {
@@ -96,6 +104,8 @@ async function main() {
   }
   const sortedCache = Object.fromEntries(Object.entries(cache).sort(([a], [b]) => a.localeCompare(b)));
   await writeFile(CACHE_FILE, JSON.stringify(sortedCache, null, 2) + '\n');
+  const sortedHours = Object.fromEntries(Object.entries(hoursCache).sort(([a], [b]) => a.localeCompare(b)));
+  await writeFile(HOURS_FILE, JSON.stringify(sortedHours, null, 2) + '\n');
   if (previous && sameContent(previous, feed)) {
     console.log('Keine inhaltlichen Änderungen.');
   } else {
