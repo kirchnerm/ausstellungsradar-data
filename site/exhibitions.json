@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-05T17:54:33.298Z",
+  "generatedAt": "2026-12-06T06:30:06.915Z",
   "venues": {
     "arte-giani": {
       "name": "Arte Giani",
@@ -25,17 +25,6 @@
       "type": "A",
       "lat": 50.0969821,
       "lng": 8.685545
-    },
-    "ausstellungsraum-becker": {
-      "name": "Ausstellungsraum Becker",
-      "type": "A",
-      "street": "Balduinstraße 35",
-      "zip": "60599",
-      "city": "Frankfurt am Main",
-      "website": "https://www.ausstellungsraum-becker.de",
-      "id": "ausstellungsraum-becker",
-      "lat": 50.0998232,
-      "lng": 8.7145974
     },
     "basis-e-v": {
       "name": "basis e.V.",
@@ -119,17 +108,6 @@
       "type": "G",
       "lat": 50.1265235,
       "lng": 8.6934674
-    },
-    "filiale": {
-      "name": "FILIALE",
-      "type": "G",
-      "street": "Stiftstraße 14",
-      "zip": "60313",
-      "city": "Frankfurt am Main",
-      "website": "https://www.galerie-filiale.de",
-      "id": "filiale",
-      "lat": 50.1155627,
-      "lng": 8.682726
     },
     "fotografie-forum-frankfurt": {
       "name": "Fotografie Forum Frankfurt",
@@ -449,47 +427,6 @@
   },
   "exhibitions": [
     {
-      "id": "kf-86464",
-      "title": "Eva Weingärtner: the way in is the way out",
-      "start": "2026-11-26",
-      "end": "2026-12-05",
-      "venueId": "ausstellungsraum-becker",
-      "teaser": "Einzelausstellung",
-      "paragraphs": [
-        "Einzelausstellung",
-        "Künstlerinnengespräch mit Dr. Isa Bickmann 5. Dezember 2026, 16 Uhr Öffnungszeiten: 28. November, 2. und 5. Dezember jeweils 14 - 18 Uhr",
-        "Individuelle Termine nach telefonischer Vereinbarung unter 0163 6081179",
-        "Ausstellungsraum Becker Balduinstrasse 35 60599 Frankfurt / Oberrad",
-        "www.ausstellungsraum-becker.de"
-      ],
-      "image": {
-        "thumb": "images/kf-86464-55991-thumb.jpg",
-        "full": "images/kf-86464-55991-full.jpg",
-        "credit": "© Eva Weingärtner"
-      },
-      "sourceUrl": "https://www.kultur-frankfurt.de/portal/de/startseite/22EvaWeingaertner3athewayinisthewayout22vom26.Novemberbis5.Dezember2026imAusstellungsraumBecker/7/1277/86464/mod291-details1/1159.aspx",
-      "firstSeen": "2026-12-05"
-    },
-    {
-      "id": "kf-95135",
-      "title": "RACHEL VON MORGENSTERN: PENUMBRA",
-      "start": "2026-10-30",
-      "end": "2026-12-05",
-      "venueId": "filiale",
-      "teaser": "Neue Werke",
-      "paragraphs": [
-        "Neue Werke",
-        "FILIALE Stiftstraße 14 60313 Frankfurt/Main 069 7805 10 90 [email protected] www.galerie-filiale.de"
-      ],
-      "image": {
-        "thumb": "images/kf-95135-54241-thumb.jpg",
-        "full": "images/kf-95135-54241-full.jpg",
-        "credit": "Rachel von Morgenstern, Fledermäuse, 2022"
-      },
-      "sourceUrl": "https://www.kultur-frankfurt.de/portal/de/startseite/22RACHELVONMORGENSTERN3aPENUMBRA22vom30.Oktoberbis5.Dezember2026inderFILIALE/7/1277/95135/mod291-details1/1159.aspx",
-      "firstSeen": "2026-12-05"
-    },
-    {
       "id": "kf-100371",
       "title": "Grande Finale",
       "start": "2026-11-18",
@@ -567,7 +504,7 @@
         "full": "images/kf-60620-55977-full.jpg",
         "credit": "malatsion, Regenwald 2026"
       },
-      "sourceUrl": "https://www.kultur-frankfurt.de/portal/de/startseite/22DietiefeForm22vom26.Oktoberbis12.Dezember2026inderGalerieWolfstaedter/7/1277/60620/mod291-seite2-details1/1159.aspx",
+      "sourceUrl": "https://www.kultur-frankfurt.de/portal/de/startseite/22DietiefeForm22vom26.Oktoberbis12.Dezember2026inderGalerieWolfstaedter/7/1277/60620/mod291-details1/1159.aspx",
       "firstSeen": "2026-12-05"
     },
     {
@@ -586,7 +523,7 @@
         "full": "images/kf-97405-55261-full.jpg",
         "credit": "Außenansicht E30 Gallery © E30 Gallery"
       },
-      "sourceUrl": "https://www.kultur-frankfurt.de/portal/de/startseite/22SweetDreaming22vom30.Oktoberbis18.Dezember2026inderE30Gallery/7/1277/97405/mod291-seite2-details1/1159.aspx",
+      "sourceUrl": "https://www.kultur-frankfurt.de/portal/de/startseite/22SweetDreaming22vom30.Oktoberbis18.Dezember2026inderE30Gallery/7/1277/97405/mod291-details1/1159.aspx",
       "firstSeen": "2026-12-05"
     },
     {
@@ -754,7 +691,7 @@
         "full": "images/kf-93686-55944-full.jpg",
         "credit": "Ausstellungsansicht \"Fabrizio Plessi: Splash. Water (E)Motion\" © DIE GALERIE"
       },
-      "sourceUrl": "https://www.kultur-frankfurt.de/portal/de/startseite/22SPLASH-WaterEMotion22vom16.September2026bis13.Januar2027inderDIEGALERIE/7/1277/93686/mod291-seite3-details1/1159.aspx",
+      "sourceUrl": "https://www.kultur-frankfurt.de/portal/de/startseite/22SPLASH-WaterEMotion22vom16.September2026bis13.Januar2027inderDIEGALERIE/7/1277/93686/mod291-seite2-details1/1159.aspx",
       "firstSeen": "2026-12-05"
     },
     {
@@ -773,7 +710,7 @@
         "full": "images/kf-59630-55994-full.jpg",
         "credit": "Kacper Kowalski, „Śnie|Nie 007“ (2026)"
       },
-      "sourceUrl": "https://www.kultur-frankfurt.de/portal/de/startseite/22KacperKowalski3aSnie7cNieTraeum7cNicht22vom18.November2026bis15.Januar2027beiArteGiani/7/1277/59630/mod291-seite3-details1/1159.aspx",
+      "sourceUrl": "https://www.kultur-frankfurt.de/portal/de/startseite/22KacperKowalski3aSnie7cNieTraeum7cNicht22vom18.November2026bis15.Januar2027beiArteGiani/7/1277/59630/mod291-seite2-details1/1159.aspx",
       "firstSeen": "2026-12-05"
     },
     {
@@ -944,7 +881,7 @@
         "full": "images/kf-63489-49224-full.jpg",
         "credit": "Ausstellungsansicht © Galerie Leuenroth"
       },
-      "sourceUrl": "https://www.kultur-frankfurt.de/portal/de/startseite/22LAYERS22vom4.Dezember2026bis23.Januar2027inderGalerieLeuenroth/7/1277/63489/mod291-seite4-details1/1159.aspx",
+      "sourceUrl": "https://www.kultur-frankfurt.de/portal/de/startseite/22LAYERS22vom4.Dezember2026bis23.Januar2027inderGalerieLeuenroth/7/1277/63489/mod291-seite3-details1/1159.aspx",
       "firstSeen": "2026-12-05"
     },
     {
@@ -962,7 +899,7 @@
         "full": "images/kf-105123-1835-full.jpg",
         "credit": "Leseturm der Zentralbibliothek, Foto: Stadtbücherei Frankfurt"
       },
-      "sourceUrl": "https://www.kultur-frankfurt.de/portal/de/startseite/22DieOriginale22vom2.Dezember2026bis28.Januar2027inderZentralbibliothek/7/1277/105123/mod291-seite4-details1/1159.aspx",
+      "sourceUrl": "https://www.kultur-frankfurt.de/portal/de/startseite/22DieOriginale22vom2.Dezember2026bis28.Januar2027inderZentralbibliothek/7/1277/105123/mod291-seite3-details1/1159.aspx",
       "firstSeen": "2026-12-05"
     },
     {
@@ -1108,7 +1045,7 @@
         "full": "images/kf-102103-53369-full.jpg",
         "credit": "Ausstellungsansicht: Giacomo Santiago Rogado \"Depth of Field\" 2019 © Bernhard Knaus Fine Art"
       },
-      "sourceUrl": "https://www.kultur-frankfurt.de/portal/de/startseite/22Sc3a9bastiendeGanay3aOutsidethebox.Grids2cCartonsandfoldedFlats22vom27.November2026bis13.Februar2027beiBernhardKnausFineArt/7/1277/102103/mod291-seite5-details1/1159.aspx",
+      "sourceUrl": "https://www.kultur-frankfurt.de/portal/de/startseite/22Sc3a9bastiendeGanay3aOutsidethebox.Grids2cCartonsandfoldedFlats22vom27.November2026bis13.Februar2027beiBernhardKnausFineArt/7/1277/102103/mod291-seite4-details1/1159.aspx",
       "firstSeen": "2026-12-05"
     },
     {
@@ -1150,7 +1087,7 @@
         "full": "images/kf-93957-55536-full.jpg",
         "credit": "Villa 102 © KfW, Urheber / Fotograf: Jens Steingässer"
       },
-      "sourceUrl": "https://www.kultur-frankfurt.de/portal/de/startseite/22Resonance.SixVoices2cTwoCities22vom2.Dezember2026bis21.Februar2027inderVilla102derKfWStiftung/7/1277/93957/mod291-seite5-details1/1159.aspx",
+      "sourceUrl": "https://www.kultur-frankfurt.de/portal/de/startseite/22Resonance.SixVoices2cTwoCities22vom2.Dezember2026bis21.Februar2027inderVilla102derKfWStiftung/7/1277/93957/mod291-seite4-details1/1159.aspx",
       "firstSeen": "2026-12-05"
     },
     {
