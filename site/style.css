@@ -49,6 +49,13 @@ a.logo:hover { color: var(--fg); }
 .btn { display: inline-flex; align-items: center; height: 52px; padding: 0 24px; border-radius: 14px; border: 1px solid #3a4250; font-weight: 500; text-decoration: none; }
 .btn.primary { background: var(--signal); border-color: var(--signal); color: #0e1116; font-weight: 600; }
 .btn.primary:hover { color: #0e1116; filter: brightness(1.06); }
+/* Film zum Radar */
+/* Eine Fläche wie die Karten darunter: Der Film hat denselben Grund wie die Seite und braucht einen Rahmen. */
+.film { margin-bottom: 20px; padding: clamp(18px, 3vw, 32px); border-radius: 20px; background: var(--surface); }
+.film .label { margin-bottom: 12px; }
+.film h2 { margin: 0 0 10px; padding: 0; border: 0; font-size: clamp(1.4rem, 3vw, 1.9rem); line-height: 1.12; letter-spacing: -0.025em; }
+.film .lead { max-width: 620px; font-size: 1rem; }
+.film video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; margin-top: clamp(16px, 2.4vw, 24px); border-radius: 12px; border: 1px solid var(--line); background: var(--bg); }
 .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(270px, 100%), 1fr)); gap: 20px; }
 .card { border-radius: 20px; background: var(--surface); padding: 28px; }
 .card .fact { margin: 0 0 12px; font: 500 1.9rem/1.1 var(--mono); letter-spacing: -0.02em; color: var(--fg); }
