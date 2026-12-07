@@ -27,7 +27,7 @@
     "liebieghaus-skulpturensammlung": { "osm": "node/144349808" },
     "museum-giersch-der-goethe-universitat": { "osm": "node/7427950218" },
     "portikus": { "osm": "way/39383376" },
-    "schirn-kunsthalle-frankfurt": { "hours": "Tu-Su 10:00-19:00; Th 10:00-22:00" },
+    "schirn-kunsthalle-frankfurt": { "street": "Gabriel-Riesser-Weg 3", "zip": "60325", "city": "Frankfurt am Main", "lat": 50.1211951, "lng": 8.6528173, "hours": "Tu,Fr-Su 10:00-19:00; We,Th 10:00-22:00" },
     "schlieder-contemporary": { "type": "G", "street": "Berliner Straße 32", "zip": "60311", "city": "Frankfurt am Main", "website": "https://www.schliedercontemporary.com", "hours": "Tu-Fr 14:00-18:00" },
     "stadel-museum": { "osm": "node/144346893" },
     "studiengalerie-1-357-goethe-universitat-frankfurt-am-main": { "type": "A", "name": "Studiengalerie 1.357", "street": "Norbert-Wollheim-Platz 1", "zip": "60323", "city": "Frankfurt am Main", "website": "https://studiengalerie-1357.de/", "hours": "Mo-Th 12:00-17:00" },

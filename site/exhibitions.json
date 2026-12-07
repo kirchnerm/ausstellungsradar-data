@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-06T18:36:46.483Z",
+  "generatedAt": "2026-12-07T14:38:45.300Z",
   "venues": {
     "arte-giani": {
       "name": "Arte Giani",
@@ -25,57 +25,6 @@
       "type": "A",
       "lat": 50.0969821,
       "lng": 8.685545
-    },
-    "basis-e-v": {
-      "name": "basis e.V.",
-      "street": "Gutleutstraße 8-12",
-      "zip": "60329",
-      "city": "Frankfurt am Main",
-      "phone": "+49 (0) 69 40037617",
-      "website": "http://www.basis-frankfurt.de",
-      "id": "basis-e-v",
-      "type": "A",
-      "lat": 50.1078505,
-      "lng": 8.6715332,
-      "hours": [
-        [],
-        [
-          [
-            "15:00",
-            "19:00"
-          ]
-        ],
-        [
-          [
-            "15:00",
-            "19:00"
-          ]
-        ],
-        [
-          [
-            "15:00",
-            "21:00"
-          ]
-        ],
-        [
-          [
-            "15:00",
-            "19:00"
-          ]
-        ],
-        [
-          [
-            "12:00",
-            "18:00"
-          ]
-        ],
-        [
-          [
-            "12:00",
-            "18:00"
-          ]
-        ]
-      ]
     },
     "bernhard-knaus-fine-art-gmbh": {
       "name": "Bernhard Knaus Fine Art GmbH",
@@ -316,52 +265,6 @@
           [
             "11:00",
             "18:00"
-          ]
-        ]
-      ]
-    },
-    "frankfurter-kunstlerclub-e-v": {
-      "name": "Frankfurter Künstlerclub e.V.",
-      "street": "Bockenheimer Anlage 5",
-      "zip": "60322",
-      "city": "Frankfurt am Main",
-      "phone": "+49 (0) 69 281794",
-      "website": "https://www.frankfurter-kuenstlerclub.de/",
-      "type": "A",
-      "id": "frankfurter-kunstlerclub-e-v",
-      "lat": 50.1180811,
-      "lng": 8.6774121,
-      "hours": [
-        [],
-        [],
-        [
-          [
-            "12:00",
-            "17:00"
-          ]
-        ],
-        [
-          [
-            "12:00",
-            "17:00"
-          ]
-        ],
-        [
-          [
-            "12:00",
-            "17:00"
-          ]
-        ],
-        [
-          [
-            "12:00",
-            "17:00"
-          ]
-        ],
-        [
-          [
-            "12:00",
-            "17:00"
           ]
         ]
       ]
@@ -1116,15 +1019,15 @@
     },
     "schirn-kunsthalle-frankfurt": {
       "name": "Schirn Kunsthalle Frankfurt",
-      "street": "Römerberg",
-      "zip": "60311",
+      "street": "Gabriel-Riesser-Weg 3",
+      "zip": "60325",
       "city": "Frankfurt am Main",
       "phone": "+49 (0) 69 299882 0",
       "website": "https://www.schirn.de",
+      "lat": 50.1211951,
+      "lng": 8.6528173,
       "id": "schirn-kunsthalle-frankfurt",
       "type": "M",
-      "lat": 50.1102096,
-      "lng": 8.6821665,
       "hours": [
         [],
         [
@@ -1136,7 +1039,7 @@
         [
           [
             "10:00",
-            "19:00"
+            "22:00"
           ]
         ],
         [
@@ -1491,48 +1394,6 @@
   },
   "exhibitions": [
     {
-      "id": "kf-100371",
-      "title": "Grande Finale",
-      "start": "2026-11-18",
-      "end": "2026-12-06",
-      "venueId": "frankfurter-kunstlerclub-e-v",
-      "teaser": "Werke von Mitgliedern des Frankfurter Künstlerclubs",
-      "paragraphs": [
-        "Werke von Mitgliedern des Frankfurter Künstlerclubs",
-        "Öffnungszeiten: Mi-So von 12 - 17 Uhr",
-        "Die Ausstellungen findet statt im Nebbienschen Gartenhaus Bockenheimer Anlage, beim Hilton-Hotel zwischen Alter Oper und Eschenheimer Turm",
-        "U-Bahn: Eschenheimer Tor, Alte Oper",
-        "P-Haus: Alte Oper, Schillerpassage, Börse"
-      ],
-      "image": {
-        "thumb": "images/kf-100371-4309-thumb.jpg",
-        "full": "images/kf-100371-4309-full.jpg",
-        "credit": "E.-D. Haberland"
-      },
-      "sourceUrl": "https://www.kultur-frankfurt.de/portal/de/startseite/22GrandeFinale22vom18.Novemberbis6.Dezember2026vomFrankfurterKuenstlerclubimNebbienschenGartenhaus/7/1277/100371/mod291-details1/1159.aspx",
-      "firstSeen": "2026-12-05"
-    },
-    {
-      "id": "kf-89231",
-      "title": "Marianne Mispelaëre - From One Hand to Another",
-      "start": "2026-09-04",
-      "end": "2026-12-06",
-      "venueId": "basis-e-v",
-      "teaser": "Marianne Mispelaëre rückt in ihrer Arbeit kleine Gesten und leise Zeichen des Zusammenlebens in den Fokus.",
-      "paragraphs": [
-        "Marianne Mispelaëre rückt in ihrer Arbeit kleine Gesten und leise Zeichen des Zusammenlebens in den Fokus. In Zeichnungen, Videos, Fotografien, Texten und Installationen erforscht sie Details und Spuren des menschlichen Lebens und sozialen Miteinanders und schafft dabei teils flüchtige, teils bleibende Werke. Dabei agiert sie als eine aufmerksame Beobachterin und beleuchtet die verschiedenen Dimensionen dessen, was Gesellschaft ausmacht.",
-        "In ihren poetisch anmutenden Arbeiten ist das Thema der Sprache zentral: Wie wir uns ausdrücken, bestimmt unsere Vorstellungen und Wahrnehmungen, es formt und verfestigt Hierarchien und Machtstrukturen. So kann Sprache vereinen, aber auch spalten und befindet sich dabei selbst in ständiger Bewegung, Veränderung und Übersetzung. In der Praxis von Marianne Mispelaëre wird Sprache zu einem Instrument, um verankerte gesellschaftliche Prozesse und zwischenmenschliche Beziehungen sichtbar zu machen, aufzubrechen und neu zu denken.",
-        "Bei basis e. V. sind nun mit „From one hand to another“ neue und bestehende Werke von Marianne Mispelaëre erstmals umfassend in Deutschland zu sehen. Die Ausstellung lädt zum Teilnehmen und Verweilen ein."
-      ],
-      "image": {
-        "thumb": "images/kf-89231-55009-thumb.jpg",
-        "full": "images/kf-89231-55009-full.jpg",
-        "credit": "basis e.V. Gutleutstraße 8-12, Foto: Günther Dächert, 2014 © basis e.V."
-      },
-      "sourceUrl": "https://www.kultur-frankfurt.de/portal/de/startseite/22MarianneMispelac3abre-FromOneHandtoAnother22vom4.Septemberbis6.Dezember2026inderbasis/7/1277/89231/mod291-details1/1159.aspx",
-      "firstSeen": "2026-12-05"
-    },
-    {
       "id": "kf-105210",
       "title": "Rashiyah Elanga. Another dream under the Troposphere",
       "start": "2026-11-04",
@@ -1605,7 +1466,7 @@
         "full": "images/kf-102104-55980-full.jpg",
         "credit": "a t a r a x i a, Katalogtitel © Eberhard Ross"
       },
-      "sourceUrl": "https://www.kultur-frankfurt.de/portal/de/startseite/22EberhardRoss3aataraxia22vom23.Oktoberbis19.Dezember2026inderGalerieHeikeStrelow/7/1277/102104/mod291-seite2-details1/1159.aspx",
+      "sourceUrl": "https://www.kultur-frankfurt.de/portal/de/startseite/22EberhardRoss3aataraxia22vom23.Oktoberbis19.Dezember2026inderGalerieHeikeStrelow/7/1277/102104/mod291-details1/1159.aspx",
       "firstSeen": "2026-12-05"
     },
     {
@@ -1625,7 +1486,7 @@
         "full": "images/kf-67765-9878-full.jpg",
         "credit": "Außenansicht Schweizer Straße 84, Atelier Goldstein"
       },
-      "sourceUrl": "https://www.kultur-frankfurt.de/portal/de/startseite/22Gruppenausstellung22vom27.Novemberbis19.Dezember2026inderGoldsteinGalerie/7/1277/67765/mod291-seite2-details1/1159.aspx",
+      "sourceUrl": "https://www.kultur-frankfurt.de/portal/de/startseite/22Gruppenausstellung22vom27.Novemberbis19.Dezember2026inderGoldsteinGalerie/7/1277/67765/mod291-details1/1159.aspx",
       "firstSeen": "2026-12-05"
     },
     {
@@ -1793,7 +1654,7 @@
         "full": "images/kf-85167-53814-full.jpg",
         "credit": "Japan Art - Galerie Friedrich Müller"
       },
-      "sourceUrl": "https://www.kultur-frankfurt.de/portal/de/startseite/22PapierarbeitenundKeramik22vom1.Dezember2026bis16.Januar2027inderGalerieFriedrichMueller-JapanArt/7/1277/85167/mod291-seite3-details1/1159.aspx",
+      "sourceUrl": "https://www.kultur-frankfurt.de/portal/de/startseite/22PapierarbeitenundKeramik22vom1.Dezember2026bis16.Januar2027inderGalerieFriedrichMueller-JapanArt/7/1277/85167/mod291-seite2-details1/1159.aspx",
       "firstSeen": "2026-12-05"
     },
     {
@@ -1812,7 +1673,7 @@
         "full": "images/kf-104388-55785-full.jpg",
         "credit": "The Visitor mit Stillleben mit Gemüse, Elmgreen & Dragset, 2025, Cornelis de Heem, 1658, Städel Museum, Elmgreen & Dragset © VG Bild-Kunst, Bonn 2025"
       },
-      "sourceUrl": "https://www.kultur-frankfurt.de/portal/de/startseite/22Elmgreen26Dragset.StilllebenmitGemuese22vom20.Mai2026bis17.Januar2027imStaedelMuseum/7/1277/104388/mod291-seite3-details1/1159.aspx",
+      "sourceUrl": "https://www.kultur-frankfurt.de/portal/de/startseite/22Elmgreen26Dragset.StilllebenmitGemuese22vom20.Mai2026bis17.Januar2027imStaedelMuseum/7/1277/104388/mod291-seite2-details1/1159.aspx",
       "firstSeen": "2026-12-05"
     },
     {
@@ -1983,7 +1844,7 @@
         "full": "images/kf-63613-53195-full.jpg",
         "credit": "© Heussenstamm. Raum für Kunst und Stadt"
       },
-      "sourceUrl": "https://www.kultur-frankfurt.de/portal/de/startseite/22FranziskaKneidl.NeuesEnsemble22vom19.November2026bis30.Januar2027inderHeussenstamm-Galerie/7/1277/63613/mod291-seite4-details1/1159.aspx",
+      "sourceUrl": "https://www.kultur-frankfurt.de/portal/de/startseite/22FranziskaKneidl.NeuesEnsemble22vom19.November2026bis30.Januar2027inderHeussenstamm-Galerie/7/1277/63613/mod291-seite3-details1/1159.aspx",
       "firstSeen": "2026-12-05"
     },
     {
@@ -2001,7 +1862,7 @@
         "full": "images/kf-103226-53167-full.jpg",
         "credit": "holgerherrmann, \"Juli 2005\""
       },
-      "sourceUrl": "https://www.kultur-frankfurt.de/portal/de/startseite/22PAPERWORKS22vom6.November2026bis30.Januar2027inderGalerieHannaBekkervomRath/7/1277/103226/mod291-seite4-details1/1159.aspx",
+      "sourceUrl": "https://www.kultur-frankfurt.de/portal/de/startseite/22PAPERWORKS22vom6.November2026bis30.Januar2027inderGalerieHannaBekkervomRath/7/1277/103226/mod291-seite3-details1/1159.aspx",
       "firstSeen": "2026-12-05"
     },
     {
@@ -2170,7 +2031,7 @@
         "full": "images/kf-105124-55950-full.jpg",
         "credit": "Dora Maar, Mannequin mit Dauerwelle, 1935, Städel Museum, Frankfurt am Main, Eigentum des Städelschen Museums-Vereins e.V. © VG Bild-Kunst, Bonn 2025"
       },
-      "sourceUrl": "https://www.kultur-frankfurt.de/portal/de/startseite/22SurFace.c39cberHaut22vom2.Dezember2026bis28.Februar2027imStaedelMuseum/7/1277/105124/mod291-seite5-details1/1159.aspx",
+      "sourceUrl": "https://www.kultur-frankfurt.de/portal/de/startseite/22SurFace.c39cberHaut22vom2.Dezember2026bis28.Februar2027imStaedelMuseum/7/1277/105124/mod291-seite4-details1/1159.aspx",
       "firstSeen": "2026-12-05"
     },
     {
@@ -2192,7 +2053,7 @@
         "full": "images/kf-105118-55949-full.jpg",
         "credit": "Banner \"Propaganda – Flooding the Zone with Shit – It’s About Money, Stupid!\" Frankfurter Kunstverein"
       },
-      "sourceUrl": "https://www.kultur-frankfurt.de/portal/de/startseite/22Propagandae28093FloodingtheZonewithShite28093Ite28099sAboutMoney2cStupid22vom14.November2026bis7.Maerz2027imFrankfurterKunstverein/7/1277/105118/mod291-seite5-details1/1159.aspx",
+      "sourceUrl": "https://www.kultur-frankfurt.de/portal/de/startseite/22Propagandae28093FloodingtheZonewithShite28093Ite28099sAboutMoney2cStupid22vom14.November2026bis7.Maerz2027imFrankfurterKunstverein/7/1277/105118/mod291-seite4-details1/1159.aspx",
       "firstSeen": "2026-12-05"
     },
     {
