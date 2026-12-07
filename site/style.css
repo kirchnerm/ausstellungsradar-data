@@ -13,7 +13,7 @@
 * { box-sizing: border-box; }
 body { margin: 0; background: var(--bg); color: var(--fg); font: 17px/1.6 "Instrument Sans", -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif; -webkit-font-smoothing: antialiased; }
 main { max-width: 680px; margin: 0 auto; padding: 0 24px 64px; }
-main.wide { max-width: 1128px; padding: 0 clamp(20px, 5vw, 48px) 64px; }
+main.wide { overflow-x: clip; max-width: 1128px; padding: 0 clamp(20px, 5vw, 48px) 64px; }
 .text { max-width: 680px; }
 a { color: var(--fg); text-underline-offset: 3px; }
 a:hover { color: var(--signal); }
@@ -37,11 +37,18 @@ a.logo:hover { color: var(--fg); }
 
 /* Startseite */
 .top { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px 28px; padding: 22px 0; }
-.top .links { display: flex; flex-wrap: wrap; gap: 4px 24px; font-size: .92rem; }
-.top .links a { padding: 10px 0; text-decoration: none; }
+footer.links { display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 24px 0 40px; border-top: 1px solid var(--line); }
+footer.links a { padding: 10px 0; text-decoration: none; }
 .hero { display: flex; flex-wrap: wrap; align-items: center; gap: 32px 56px; padding: 40px 0 72px; }
 .hero > div { flex: 1 1 420px; min-width: 0; }
-.hero .art { flex: 1 1 300px; min-width: 0; max-width: 460px; height: auto; }
+/* Imagefilm im Hero: Hochformat im Handy-Rahmen, Radar-Ringe dahinter */
+.showreel { position: relative; isolation: isolate; flex: 1 1 300px; min-width: 0; max-width: 460px; margin: 0; display: grid; place-items: center; }
+.showreel .rings { position: absolute; inset: 50% auto auto 50%; width: 150%; height: auto; transform: translate(-50%, -50%); z-index: -1; pointer-events: none; }
+@media (max-width: 720px) { .showreel { max-width: none; } .showreel .rings { width: 125%; } }
+.phone { position: relative; width: min(280px, 72vw); aspect-ratio: 9 / 16; border-radius: 34px; padding: 8px; background: #050608; border: 1px solid #3a4250; box-shadow: 0 30px 80px rgba(0,0,0,.55); }
+.phone video { display: block; width: 100%; height: 100%; object-fit: cover; border-radius: 26px; background: var(--surface); }
+.phone .sound { position: absolute; right: 18px; bottom: 18px; height: 36px; padding: 0 14px; border-radius: 18px; border: 0; background: rgba(14,17,22,.72); color: var(--fg); font: 500 .8rem/1 var(--mono); letter-spacing: .04em; cursor: pointer; -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px); }
+.phone .sound:hover, .phone .sound[aria-pressed="true"] { background: var(--signal); color: #0e1116; }
 .label { margin: 0 0 18px; font: 400 .72rem/1.4 var(--mono); letter-spacing: .1em; color: var(--muted); }
 .hero h1 { margin: 0 0 20px; font-size: clamp(2.8rem, 7.4vw, 4.9rem); line-height: 1; letter-spacing: -0.035em; }
 .lead { max-width: 520px; font-size: 1.14rem; line-height: 1.5; margin: 0; }

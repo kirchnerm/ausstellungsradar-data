@@ -15,11 +15,6 @@
 <main class="wide">
   <nav class="top" aria-label="Hauptnavigation">
     <a class="logo" href="./" aria-label="Ausstellungsradar"><svg viewBox="19 12 82 97" aria-hidden="true"><path d="M60 12 37.2 60.9A54 54 0 0 0 82.8 60.9ZM30.8 74.5 19.4 99A96 96 0 0 0 100.6 99L89.2 74.5A69 69 0 0 1 30.8 74.5Z"/></svg><span aria-hidden="true">usstellungsradar</span></a>
-    <div class="links">
-      <a href="https://app.ausstellungsradar.de/">Im Browser öffnen</a>
-      <a href="#hilfe">Hilfe</a>
-      <a href="datenschutz.html">Datenschutz</a>
-    </div>
   </nav>
 
   <section class="hero">
@@ -32,10 +27,17 @@
         <a class="btn" href="https://app.ausstellungsradar.de/">Im Browser öffnen</a>
       </p>
     </div>
-    <svg class="art" viewBox="0 0 400 360" aria-hidden="true">
-      <g fill="none" stroke="#1b2029" stroke-width="1.5"><circle cx="200" cy="64" r="110"/><circle cx="200" cy="64" r="190"/><circle cx="200" cy="64" r="270"/><circle cx="200" cy="64" r="350"/></g>
-      <path transform="translate(50 34) scale(2.5)" fill="#ffd23f" d="M60 12 35.7 64.1A57.5 57.5 0 0 0 84.3 64.1ZM31.9 72.3 19.4 99A96 96 0 0 0 100.6 99L88.1 72.3A66.5 66.5 0 0 1 31.9 72.3Z"/>
-    </svg>
+    <figure class="showreel">
+      <svg class="rings" viewBox="0 0 600 600" aria-hidden="true">
+        <g fill="none" stroke="#1b2029" stroke-width="1.5"><circle cx="300" cy="300" r="110"/><circle cx="300" cy="300" r="180"/><circle cx="300" cy="300" r="250"/><circle cx="300" cy="300" r="299"/></g>
+      </svg>
+      <div class="phone">
+        <video id="showreel" autoplay muted loop playsinline preload="metadata" poster="film/image-poster.jpg" width="720" height="1280" aria-label="Imagefilm Ausstellungsradar">
+          <source src="film/image.mp4" type="video/mp4">
+        </video>
+        <button class="sound" type="button" aria-pressed="false" aria-label="Ton einschalten">Ton an</button>
+      </div>
+    </figure>
   </section>
 
   <section class="film" aria-labelledby="film-titel">
@@ -87,6 +89,27 @@
     <p>Telefon: 0152-37093083<br>E-Mail: <a href="mailto:hallo@ausstellungsradar.de">hallo@ausstellungsradar.de</a></p>
     <p class="small">Ausstellungsdaten: KulturPortal Frankfurt · Koordinaten und Öffnungszeiten: © OpenStreetMap-Mitwirkende</p>
   </div>
+
+  <footer class="links">
+    <a href="https://app.ausstellungsradar.de/">Im Browser öffnen</a>
+    <a href="#hilfe">Hilfe</a>
+    <a href="datenschutz.html">Datenschutz</a>
+  </footer>
 </main>
+<script>
+  // Imagefilm läuft stumm; der Knopf schaltet den Ton zu und startet bei Bedarf von vorn.
+  (() => {
+    const v = document.getElementById('showreel'), b = v.parentNode.querySelector('.sound');
+    if (matchMedia('(prefers-reduced-motion: reduce)').matches) { v.removeAttribute('autoplay'); v.pause(); }
+    b.addEventListener('click', () => {
+      const an = v.muted;
+      v.muted = !an;
+      if (an) { v.currentTime = 0; v.play(); }
+      b.textContent = an ? 'Ton aus' : 'Ton an';
+      b.setAttribute('aria-pressed', String(an));
+      b.setAttribute('aria-label', an ? 'Ton ausschalten' : 'Ton einschalten');
+    });
+  })();
+</script>
 </body>
 </html>
