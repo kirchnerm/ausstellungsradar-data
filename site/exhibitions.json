@@ -1,7 +1,12 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-07T14:38:45.300Z",
+  "generatedAt": "2026-12-08T06:36:06.358Z",
   "venues": {
+    "42-43-und-44-stock-des-trianon-hochhauses": {
+      "name": "42., 43. und 44. Stock des Trianon-Hochhauses",
+      "id": "42-43-und-44-stock-des-trianon-hochhauses",
+      "type": "A"
+    },
     "arte-giani": {
       "name": "Arte Giani",
       "street": "Taunusanlage 18",
@@ -1810,6 +1815,29 @@
       "firstSeen": "2026-12-05"
     },
     {
+      "id": "kf-102644",
+      "title": "HOUSE OF GALLERIES",
+      "start": "2027-01-21",
+      "end": "2027-01-24",
+      "venueId": "42-43-und-44-stock-des-trianon-hochhauses",
+      "teaser": "Über 40 Galerien aus Frankfurt und ganz Deutschland quartieren sich in den ehemaligen Vorstandsetagen ein.",
+      "paragraphs": [
+        "Das ‚House of Galleries‘ ist der Jahresauftakt für zeitgenössische Kunst vom 21. bis 24. Januar in Frankfurt am Main. Über 40 Galerien aus Frankfurt und ganz Deutschland quartieren sich in den ehemaligen Vorstandsetagen im 42., 43. und 44. Stock des Trianon-Hochhauses ein. Damit erhält der Kunststandort Frankfurt wieder ein überregionales Format, das führende Galerien aus der Stadt sowie von außerhalb zusammenführt.",
+        "21.–24. Januar",
+        "Eröffnungsabend Donnerstag: 18:00–20:00 Opening (nur auf Einladung) 20:00–23:00 Uhr Opening-Night (öffentlich)",
+        "Publikumstage: Freitag: 11:00–20:00 Uhr Samstag: 11:00–20:00 Uhr Sonntag: 11:00–18:30 Uhr Opening-Night: 60€ Online-Vorverkauf: 25€ / Tageskasse: 30€ Ermäßigt (Schüler & Studierende): 15€ Kinder und Jugendliche unter 12 Jahren frei",
+        "Adresse Trianon 42./43./44. Etage Mainzer Landstraße 16 60325 Frankfurt am Main",
+        "https://www.frankfurtexperience.art/"
+      ],
+      "image": {
+        "thumb": "images/kf-102644-9114-thumb.jpg",
+        "full": "images/kf-102644-9114-full.jpg",
+        "credit": "Trianon, Foto: O. Stapf"
+      },
+      "sourceUrl": "https://www.kultur-frankfurt.de/portal/de/startseite/22HOUSEOFGALLERIES22vom21.bis24.Januar2027im42.2c43.und44.StockdesTrianon-Hochhauses/7/1277/102644/mod291-seite3-details1/1159.aspx",
+      "firstSeen": "2026-12-08"
+    },
+    {
       "id": "kf-105123",
       "title": "Die Originale",
       "start": "2026-12-02",
@@ -1862,7 +1890,7 @@
         "full": "images/kf-103226-53167-full.jpg",
         "credit": "holgerherrmann, \"Juli 2005\""
       },
-      "sourceUrl": "https://www.kultur-frankfurt.de/portal/de/startseite/22PAPERWORKS22vom6.November2026bis30.Januar2027inderGalerieHannaBekkervomRath/7/1277/103226/mod291-seite3-details1/1159.aspx",
+      "sourceUrl": "https://www.kultur-frankfurt.de/portal/de/startseite/22PAPERWORKS22vom6.November2026bis30.Januar2027inderGalerieHannaBekkervomRath/7/1277/103226/mod291-seite4-details1/1159.aspx",
       "firstSeen": "2026-12-05"
     },
     {
@@ -2053,7 +2081,7 @@
         "full": "images/kf-105118-55949-full.jpg",
         "credit": "Banner \"Propaganda – Flooding the Zone with Shit – It’s About Money, Stupid!\" Frankfurter Kunstverein"
       },
-      "sourceUrl": "https://www.kultur-frankfurt.de/portal/de/startseite/22Propagandae28093FloodingtheZonewithShite28093Ite28099sAboutMoney2cStupid22vom14.November2026bis7.Maerz2027imFrankfurterKunstverein/7/1277/105118/mod291-seite4-details1/1159.aspx",
+      "sourceUrl": "https://www.kultur-frankfurt.de/portal/de/startseite/22Propagandae28093FloodingtheZonewithShite28093Ite28099sAboutMoney2cStupid22vom14.November2026bis7.Maerz2027imFrankfurterKunstverein/7/1277/105118/mod291-seite5-details1/1159.aspx",
       "firstSeen": "2026-12-05"
     },
     {
