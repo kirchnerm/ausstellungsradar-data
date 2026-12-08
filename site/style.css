@@ -70,3 +70,11 @@ footer.links a { padding: 10px 0; text-decoration: none; }
 .card .fact.signal { color: var(--signal); }
 .card h2 { font-size: 1.3rem; margin: 0 0 8px; padding: 0; border: 0; }
 .card p { margin: 0; font-size: .92rem; line-height: 1.5; }
+
+/* Neuerungen: kurze Fassung auf der Startseite, gleiche Fläche wie der Film */
+.news { margin-top: 20px; padding: clamp(18px, 3vw, 32px); border-radius: 20px; background: var(--surface); }
+.news .label { margin-bottom: 12px; }
+.news h2 { margin: 0 0 10px; padding: 0; border: 0; font-size: clamp(1.4rem, 3vw, 1.9rem); line-height: 1.12; letter-spacing: -0.025em; }
+.news ul { max-width: 680px; margin: 0; padding-left: 1.2em; }
+.news p:last-child { margin: 14px 0 0; }
+.version { color: var(--muted); font: 400 .8rem/1.4 var(--mono); letter-spacing: .06em; margin-top: -.2em; }
