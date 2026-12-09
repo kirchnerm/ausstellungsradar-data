@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-08T06:36:06.358Z",
+  "generatedAt": "2026-12-09T06:31:06.579Z",
   "venues": {
     "42-43-und-44-stock-des-trianon-hochhauses": {
       "name": "42., 43. und 44. Stock des Trianon-Hochhauses",
@@ -2121,6 +2121,25 @@
       },
       "sourceUrl": "https://www.kultur-frankfurt.de/portal/de/startseite/22DEEPFIELD.DieVermessungdesUnvorstellbaren22vom6.November2026bis30.Mai2027imMuseumGierschderGoethe-Universitaet/7/1277/105132/mod291-seite5-details1/1159.aspx",
       "firstSeen": "2026-12-05"
+    },
+    {
+      "id": "kf-105430",
+      "title": "Willkommen im Paradies",
+      "start": "2027-02-24",
+      "end": "2027-06-27",
+      "venueId": "stadel-museum",
+      "teaser": "Im Zentrum der Ausstellung steht eines der berühmtesten und zugleich rätselhaftesten Gemälde des Städel Museums: „Das Paradiesgärtlein“ (ca. 1415/17).",
+      "paragraphs": [
+        "Das Paradies – ein Ort der Sehnsucht, der seit Jahrhunderten die menschliche Vorstellungskraft beflügelt. Als irdischer wie himmlischer Garten und als Sinnbild einer ursprünglichen Harmonie zwischen Mensch und Natur wurde er zum Projektionsraum für religiöse, philosophische und künstlerische Ideen.",
+        "Im Zentrum der Ausstellung steht eines der berühmtesten und zugleich rätselhaftesten Gemälde des Städel Museums: „Das Paradiesgärtlein“ (ca. 1415/17). Die Tafel – kaum größer als ein aufgeschlagenes Buch – erstaunt mit zahlreichen Details. Die Muttergottes sitzt darin mitten in einer höfischen Gesellschaft, während der umschlossene Garten sowohl als religiöses Symbol als auch als Ort weltlicher Liebe verstanden werden kann. Besonders eindrucksvoll ist die Nähe zur Natur innerhalb des Werks. Die Ausstellung rückt diese bahnbrechende Verbindung von Kunst und Naturwahrnehmung ins Zentrum und verortet das Paradiesgärtlein umfassend im historischen und künstlerischen Kontext Europas um 1400 – eine Zeit des Umbruchs, des intellektuellen Austauschs und einer Revolution in der Kunst."
+      ],
+      "image": {
+        "thumb": "images/kf-105430-56008-thumb.jpg",
+        "full": "images/kf-105430-56008-full.jpg",
+        "credit": "Meister des Frankfurter Paradiesgärtlein, um 1410/20, Paradiesgärtlein, um 1410/20, Frankfurt am Main, Städel Museum"
+      },
+      "sourceUrl": "https://www.kultur-frankfurt.de/portal/de/startseite/22WillkommenimParadies22vom24.Februarbis27.Juni2027imStaedelMuseum/7/1277/105430/mod291-seite5-details1/1159.aspx",
+      "firstSeen": "2026-12-09"
     },
     {
       "id": "kf-105349",
