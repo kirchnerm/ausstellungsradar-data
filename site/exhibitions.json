@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-09T06:31:06.579Z",
+  "generatedAt": "2026-12-10T06:37:27.552Z",
   "venues": {
     "42-43-und-44-stock-des-trianon-hochhauses": {
       "name": "42., 43. und 44. Stock des Trianon-Hochhauses",
@@ -1164,46 +1164,6 @@
         ]
       ]
     },
-    "studiengalerie-1-357-goethe-universitat-frankfurt-am-main": {
-      "name": "Studiengalerie 1.357",
-      "type": "A",
-      "street": "Norbert-Wollheim-Platz 1",
-      "zip": "60323",
-      "city": "Frankfurt am Main",
-      "website": "https://studiengalerie-1357.de/",
-      "id": "studiengalerie-1-357-goethe-universitat-frankfurt-am-main",
-      "lat": 50.1255948,
-      "lng": 8.6683238,
-      "hours": [
-        [
-          [
-            "12:00",
-            "17:00"
-          ]
-        ],
-        [
-          [
-            "12:00",
-            "17:00"
-          ]
-        ],
-        [
-          [
-            "12:00",
-            "17:00"
-          ]
-        ],
-        [
-          [
-            "12:00",
-            "17:00"
-          ]
-        ],
-        [],
-        [],
-        []
-      ]
-    },
     "tower-mmk": {
       "name": "TOWER MMK",
       "street": "Taunustor 1",
@@ -1399,25 +1359,6 @@
   },
   "exhibitions": [
     {
-      "id": "kf-105210",
-      "title": "Rashiyah Elanga. Another dream under the Troposphere",
-      "start": "2026-11-04",
-      "end": "2026-12-09",
-      "venueId": "studiengalerie-1-357-goethe-universitat-frankfurt-am-main",
-      "teaser": "Die Ausstellung in der Studiengalerie 1.357 knüpft an das Seminar „Digital Cosmologies“ an und ist Teil einer Kooperation mit dem Museum Giersch der Goethe-Universität und dem ATELIERFRANKFURT",
-      "paragraphs": [
-        "In „Another dream under the Troposphere“ (2023, Video, 18 min) begibt sich Eli auf eine Reise in den Weltraum, um die Möglichkeiten einer zukünftigen menschlichen Besiedlung des Jupitermonds Europa zu erforschen. Doch im Verlauf dieser Mission werden sowohl Elis Selbstverständnis als auch Elis utopische Vorstellung eines Lebens auf Europa zunehmend erschüttert: Inwiefern lässt sich ein Leben auf dem Mond mit Elis Identität vereinbaren, und wird Eli von dessen Bewohner*innen akzeptier werden? Aus einer afrofuturistischen Perspektive verknüpft Elanga die Expansion ins Weltall mit kolonialen Kontinuitäten und Fragen Schwarzer Identität. Damit bringt they eine dekoloniale Perspektive in aktuelle Debatten über die Nutzung des Weltraums ein und hinterfragt die Machtverhältnisse, die die Vorstellungen von Expansion und Fortschritt prägen. Die Frage, wem die Zukunft gehört und wer sie gestalten darf, spiegelt sich auch in der Ästhetik der Arbeit wider: Die DIY-artige Bildsprache aus Film und digitaler Fotocollage widersetzt sich der Vorstellung, dass die Imagination des Weltraums einer hochtechnologisierten, institutionell legitimierten Bildproduktion vorbehalten ist. Stattdessen lässt sie den scheinbar unzugänglichen Kosmos als einen Raum erscheinen, dessen Bilder und Erzählungen sich aneignen, hinterfragen und neu gestalten lassen.",
-        "Die Ausstellung in der Studiengalerie 1.357 knüpft an das Seminar „Digital Cosmologies“ an und ist Teil einer Kooperation mit dem Museum Giersch der Goethe-Universität und dem ATELIERFRANKFURT. Das Museum Giersch zeigt vom 6. November 2026 bis zum 30. Mai 2027 die Ausstellung „Deep Field“. In diesem Kontext findet dort am 21. November 2026 die Performance-Nacht „Tomorrow’s realm“ mit Ege Aktepe, Jiyoung Wi, Thomias Radin, Weronika Wysocka, Oksana Pawelko und Charmaine Poh statt. Kuratiert wird die Veranstaltung von Studierenden der Curatorial Studies der Goethe-Universität Frankfurt und der Hochschule für Bildende Künste–Städelschule. Das ATELIERFRANKFURT e. V. zeigt vom 30. Oktober 2026 bis zum 11. Februar 2027 die Ausstellung „From Dust to Data“ von Nina Caviezel."
-      ],
-      "image": {
-        "thumb": "images/kf-105210-55968-thumb.jpg",
-        "full": "images/kf-105210-55968-full.jpg",
-        "credit": "Rashiyah Elanga, Another dream under the Troposphere, Filmstill, © the artist, Courtesy: the artist"
-      },
-      "sourceUrl": "https://www.kultur-frankfurt.de/portal/de/startseite/22RashiyahElanga.AnotherdreamundertheTroposphere22vom4.Novemberbis9.Dezember2026inderStudiengalerie1.3572cGoethe-UniversitaetFrankfurtamMain/7/1277/105210/mod291-details1/1159.aspx",
-      "firstSeen": "2026-12-05"
-    },
-    {
       "id": "kf-60620",
       "title": "Die tiefe Form",
       "start": "2026-10-26",
@@ -1510,7 +1451,7 @@
         "full": "images/kf-102101-46474-full.jpg",
         "credit": "Werkbund-Logo"
       },
-      "sourceUrl": "https://www.kultur-frankfurt.de/portal/de/startseite/22schwarz2fweissundlaut2fleise22vom6.Novemberbis23.Dezember2026imWerkbundForum/7/1277/102101/mod291-seite2-details1/1159.aspx",
+      "sourceUrl": "https://www.kultur-frankfurt.de/portal/de/startseite/22schwarz2fweissundlaut2fleise22vom6.Novemberbis23.Dezember2026imWerkbundForum/7/1277/102101/mod291-details1/1159.aspx",
       "firstSeen": "2026-12-05"
     },
     {
@@ -1697,7 +1638,7 @@
         "full": "images/kf-104355-55778-full.jpg",
         "credit": "Fritz Scholder, Insane Indian No. 25, 1972 © Fritz Scholder, courtesy of the Collection of Michael Sherman, Los Angeles, CA"
       },
-      "sourceUrl": "https://www.kultur-frankfurt.de/portal/de/startseite/22FRITZSCHOLDER22vom25.April2026bis17.Januar2027imTOWERMMK/7/1277/104355/mod291-seite3-details1/1159.aspx",
+      "sourceUrl": "https://www.kultur-frankfurt.de/portal/de/startseite/22FRITZSCHOLDER22vom25.April2026bis17.Januar2027imTOWERMMK/7/1277/104355/mod291-seite2-details1/1159.aspx",
       "firstSeen": "2026-12-05"
     },
     {
@@ -1890,7 +1831,7 @@
         "full": "images/kf-103226-53167-full.jpg",
         "credit": "holgerherrmann, \"Juli 2005\""
       },
-      "sourceUrl": "https://www.kultur-frankfurt.de/portal/de/startseite/22PAPERWORKS22vom6.November2026bis30.Januar2027inderGalerieHannaBekkervomRath/7/1277/103226/mod291-seite4-details1/1159.aspx",
+      "sourceUrl": "https://www.kultur-frankfurt.de/portal/de/startseite/22PAPERWORKS22vom6.November2026bis30.Januar2027inderGalerieHannaBekkervomRath/7/1277/103226/mod291-seite3-details1/1159.aspx",
       "firstSeen": "2026-12-05"
     },
     {
@@ -2081,7 +2022,7 @@
         "full": "images/kf-105118-55949-full.jpg",
         "credit": "Banner \"Propaganda – Flooding the Zone with Shit – It’s About Money, Stupid!\" Frankfurter Kunstverein"
       },
-      "sourceUrl": "https://www.kultur-frankfurt.de/portal/de/startseite/22Propagandae28093FloodingtheZonewithShite28093Ite28099sAboutMoney2cStupid22vom14.November2026bis7.Maerz2027imFrankfurterKunstverein/7/1277/105118/mod291-seite5-details1/1159.aspx",
+      "sourceUrl": "https://www.kultur-frankfurt.de/portal/de/startseite/22Propagandae28093FloodingtheZonewithShite28093Ite28099sAboutMoney2cStupid22vom14.November2026bis7.Maerz2027imFrankfurterKunstverein/7/1277/105118/mod291-seite4-details1/1159.aspx",
       "firstSeen": "2026-12-05"
     },
     {
@@ -2121,6 +2062,25 @@
       },
       "sourceUrl": "https://www.kultur-frankfurt.de/portal/de/startseite/22DEEPFIELD.DieVermessungdesUnvorstellbaren22vom6.November2026bis30.Mai2027imMuseumGierschderGoethe-Universitaet/7/1277/105132/mod291-seite5-details1/1159.aspx",
       "firstSeen": "2026-12-05"
+    },
+    {
+      "id": "kf-105440",
+      "title": "©TOM. Touchés, Comics und Cartoons",
+      "start": "2027-01-30",
+      "end": "2027-06-27",
+      "venueId": "caricatura-museum",
+      "teaser": "35 Jahre lang, von 1991 bis 2026, veröffentlichte Thomas Körner alias ©TOM täglich seinen Comic-Strip »Touché« in der Rubrik »Wahrheit« der tageszeitung (taz).",
+      "paragraphs": [
+        "35 Jahre lang, von 1991 bis 2026, veröffentlichte Thomas Körner alias ©TOM täglich seinen Comic-Strip »Touché« in der Rubrik »Wahrheit« der tageszeitung (taz). Eigentlich ein guter Anlass, mit 66 Jahren in den verdienten Ruhestand zu treten. Aber auch er muss länger arbeiten, denn es wäre doch schade, aufzuhören ohne die magische Grenze von 10.000 Touchés geknackt zu haben. Also zeichnet er weiter, jetzt jedoch nur noch für die Wochenendausgabe.",
+        "Die Ausstellung zeigt einen Querschnitt durch sein Gesamtwerk. Zu sehen sind Originalzeichnungen und colorierte Drucke."
+      ],
+      "image": {
+        "thumb": "images/kf-105440-56011-thumb.jpg",
+        "full": "images/kf-105440-56011-full.jpg",
+        "credit": "Ausstellungsplakat \"©TOM\" © ©TOM, Gestaltung: Caricatura Museum Frankfurt"
+      },
+      "sourceUrl": "https://www.kultur-frankfurt.de/portal/de/startseite/22c2a9TOM.Touchc3a9s2cComicsundCartoons22vom30.Januarbis27.Juni2027imCaricaturaMuseumFrankfurt/7/1277/105440/mod291-seite5-details1/1159.aspx",
+      "firstSeen": "2026-12-10"
     },
     {
       "id": "kf-105430",
