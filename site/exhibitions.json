@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-10T06:37:27.552Z",
+  "generatedAt": "2026-12-11T06:30:04.296Z",
   "venues": {
     "42-43-und-44-stock-des-trianon-hochhauses": {
       "name": "42., 43. und 44. Stock des Trianon-Hochhauses",
@@ -420,6 +420,18 @@
         ],
         []
       ]
+    },
+    "galerie-barbel-grasslin": {
+      "name": "Galerie Bärbel Grässlin",
+      "street": "Schäfergasse 46B",
+      "zip": "60313",
+      "city": "Frankfurt am Main",
+      "phone": "+49 (0) 69 29924670",
+      "website": "http://www.galerie-graesslin.de",
+      "id": "galerie-barbel-grasslin",
+      "type": "G",
+      "lat": 50.1159314,
+      "lng": 8.6852415
     },
     "galerie-drei-konig": {
       "name": "Galerie Drei König",
@@ -1398,24 +1410,6 @@
       "firstSeen": "2026-12-05"
     },
     {
-      "id": "kf-102104",
-      "title": "Eberhard Ross: a t a r a x i a",
-      "start": "2026-10-23",
-      "end": "2026-12-19",
-      "venueId": "galerie-heike-strelow",
-      "teaser": "Einzelausstellung",
-      "paragraphs": [
-        "Einzelausstellung"
-      ],
-      "image": {
-        "thumb": "images/kf-102104-55980-thumb.jpg",
-        "full": "images/kf-102104-55980-full.jpg",
-        "credit": "a t a r a x i a, Katalogtitel © Eberhard Ross"
-      },
-      "sourceUrl": "https://www.kultur-frankfurt.de/portal/de/startseite/22EberhardRoss3aataraxia22vom23.Oktoberbis19.Dezember2026inderGalerieHeikeStrelow/7/1277/102104/mod291-details1/1159.aspx",
-      "firstSeen": "2026-12-05"
-    },
-    {
       "id": "kf-67765",
       "title": "Gruppenausstellung",
       "start": "2026-11-27",
@@ -1474,7 +1468,7 @@
         "full": "images/kf-96082-55992-full.jpg",
         "credit": "Gregor Kalus, o.T., 2026"
       },
-      "sourceUrl": "https://www.kultur-frankfurt.de/portal/de/startseite/22GregorKalus-Haltlosverbunden22vom19.Novemberbis31.Dezember2026beiSchliederContemporary/7/1277/96082/mod291-seite2-details1/1159.aspx",
+      "sourceUrl": "https://www.kultur-frankfurt.de/portal/de/startseite/22GregorKalus-Haltlosverbunden22vom19.Novemberbis31.Dezember2026beiSchliederContemporary/7/1277/96082/mod291-details1/1159.aspx",
       "firstSeen": "2026-12-05"
     },
     {
@@ -1509,6 +1503,24 @@
       ],
       "sourceUrl": "https://www.kultur-frankfurt.de/portal/de/startseite/22JanisKraemer22vom27.November2026bis8.Januar2027inderGaleriePerpc3a9tuel/7/1277/105194/mod291-seite2-details1/1159.aspx",
       "firstSeen": "2026-12-05"
+    },
+    {
+      "id": "kf-102102",
+      "title": "MARKUS OEHLEN",
+      "start": "2026-12-04",
+      "end": "2027-01-09",
+      "venueId": "galerie-barbel-grasslin",
+      "teaser": "Einzelausstellung",
+      "paragraphs": [
+        "Einzelausstellung"
+      ],
+      "image": {
+        "thumb": "images/kf-102102-1265-thumb.jpg",
+        "full": "images/kf-102102-1265-full.jpg",
+        "credit": "Innenansicht Galerie Grässlin, Foto: Wolfgang Günzel"
+      },
+      "sourceUrl": "https://www.kultur-frankfurt.de/portal/de/startseite/22MARKUSOEHLEN22vom4.Dezember2026bis9.Januar2027inderGalerieBaerbelGraesslin/7/1277/102102/mod291-seite2-details1/1159.aspx",
+      "firstSeen": "2026-12-11"
     },
     {
       "id": "kf-104873",
@@ -1719,6 +1731,24 @@
       "firstSeen": "2026-12-05"
     },
     {
+      "id": "kf-102104",
+      "title": "Eberhard Ross: a t a r a x i a",
+      "start": "2026-10-23",
+      "end": "2027-01-23",
+      "venueId": "galerie-heike-strelow",
+      "teaser": "Einzelausstellung und Gruppenausstellung \"Beyond the Years\" im Office und 1. Stock",
+      "paragraphs": [
+        "Einzelausstellung und Gruppenausstellung \"Beyond the Years\" im Office und 1. Stock mit Werken von Nadja Adelmann, Felix Becker, Isabelle Borges, Artjom Chepovetskyy, Irene Hardjanegara, Mathias Kessler, Rolf Kissel, Dirk Krecker, Leonie Mertes, Myriam Quiel, Alyona Volkova, Friedrike Walter, Herbert Warmuth und Hendrik Zimmer"
+      ],
+      "image": {
+        "thumb": "images/kf-102104-55980-thumb.jpg",
+        "full": "images/kf-102104-55980-full.jpg",
+        "credit": "a t a r a x i a, Katalogtitel © Eberhard Ross"
+      },
+      "sourceUrl": "https://www.kultur-frankfurt.de/portal/de/startseite/22EberhardRoss3aataraxia22vom23.Oktober2026bis23.Januar2027inderGalerieHeikeStrelow/7/1277/102104/mod291-seite3-details1/1159.aspx",
+      "firstSeen": "2026-12-05"
+    },
+    {
       "id": "kf-69276",
       "title": "KRISTINA + LEON FIAND - FAMILY AFFAIRS",
       "start": "2026-10-23",
@@ -1831,7 +1861,7 @@
         "full": "images/kf-103226-53167-full.jpg",
         "credit": "holgerherrmann, \"Juli 2005\""
       },
-      "sourceUrl": "https://www.kultur-frankfurt.de/portal/de/startseite/22PAPERWORKS22vom6.November2026bis30.Januar2027inderGalerieHannaBekkervomRath/7/1277/103226/mod291-seite3-details1/1159.aspx",
+      "sourceUrl": "https://www.kultur-frankfurt.de/portal/de/startseite/22PAPERWORKS22vom6.November2026bis30.Januar2027inderGalerieHannaBekkervomRath/7/1277/103226/mod291-seite4-details1/1159.aspx",
       "firstSeen": "2026-12-05"
     },
     {
@@ -2022,7 +2052,7 @@
         "full": "images/kf-105118-55949-full.jpg",
         "credit": "Banner \"Propaganda – Flooding the Zone with Shit – It’s About Money, Stupid!\" Frankfurter Kunstverein"
       },
-      "sourceUrl": "https://www.kultur-frankfurt.de/portal/de/startseite/22Propagandae28093FloodingtheZonewithShite28093Ite28099sAboutMoney2cStupid22vom14.November2026bis7.Maerz2027imFrankfurterKunstverein/7/1277/105118/mod291-seite4-details1/1159.aspx",
+      "sourceUrl": "https://www.kultur-frankfurt.de/portal/de/startseite/22Propagandae28093FloodingtheZonewithShite28093Ite28099sAboutMoney2cStupid22vom14.November2026bis7.Maerz2027imFrankfurterKunstverein/7/1277/105118/mod291-seite5-details1/1159.aspx",
       "firstSeen": "2026-12-05"
     },
     {
