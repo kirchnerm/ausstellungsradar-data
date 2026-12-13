@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-11T06:30:04.296Z",
+  "generatedAt": "2026-12-13T06:30:02.001Z",
   "venues": {
     "42-43-und-44-stock-des-trianon-hochhauses": {
       "name": "42., 43. und 44. Stock des Trianon-Hochhauses",
@@ -515,46 +515,6 @@
           [
             "12:00",
             "15:00"
-          ]
-        ],
-        []
-      ]
-    },
-    "galerie-jurgen-georg-wolfstadter": {
-      "name": "Galerie Jürgen Georg Wolfstädter",
-      "street": "Rotlintstraße 98",
-      "zip": "60389",
-      "city": "Frankfurt am Main",
-      "website": "http://www.wolfstaedter.de",
-      "id": "galerie-jurgen-georg-wolfstadter",
-      "type": "G",
-      "lat": 50.1296322,
-      "lng": 8.6959338,
-      "hours": [
-        [],
-        [],
-        [
-          [
-            "14:00",
-            "18:00"
-          ]
-        ],
-        [
-          [
-            "14:00",
-            "18:00"
-          ]
-        ],
-        [
-          [
-            "14:00",
-            "18:00"
-          ]
-        ],
-        [
-          [
-            "13:00",
-            "16:00"
           ]
         ],
         []
@@ -1371,26 +1331,6 @@
   },
   "exhibitions": [
     {
-      "id": "kf-60620",
-      "title": "Die tiefe Form",
-      "start": "2026-10-26",
-      "end": "2026-12-12",
-      "venueId": "galerie-jurgen-georg-wolfstadter",
-      "teaser": "Werke von malatsion und Anja Sieber",
-      "paragraphs": [
-        "Wie viel Natur liegt im Verborgenen, und was geschieht an der Schnittstelle zwischen wissenschaftlicher Erfassung und künstlerischer Transformation? Mit malatsion und Anja Sieber treffen zwei außergewöhnliche Positionen aufeinander, die der Natur mit analytischem Blick und philosophischer Schärfe auf den Grund gehen.",
-        "In ihrer fortlaufenden Serie Im Regenwald verbindet malatsion Monotypie-Zeichnungen in schwarzer Ölfarbe auf Glas mit lichtbildhaften Erzählungen. Inspiriert von Stop-Motion und Graphic Novels entfaltet sich ein ephemerer Lebenskampf: Insekten treffen auf die unerbittliche Mechanik von Kettensägen, Traktoren und Baggern.",
-        "Anja Siebers digitale Bildwelten bewegen sich zwischen dem Sichtbaren und dem, was sich erst im Moment der Betrachtung konstituiert. Ausgehend von dreidimensionalen und fotografischen Vermessungen von Räumen und Körpern löst Sieber die gegebene Ordnung auf. Durch Überlagerung von Fragmenten und das Setzen gezielter Leerstellen entstehen eigenständige Zwischenwelten."
-      ],
-      "image": {
-        "thumb": "images/kf-60620-55977-thumb.jpg",
-        "full": "images/kf-60620-55977-full.jpg",
-        "credit": "malatsion, Regenwald 2026"
-      },
-      "sourceUrl": "https://www.kultur-frankfurt.de/portal/de/startseite/22DietiefeForm22vom26.Oktoberbis12.Dezember2026inderGalerieWolfstaedter/7/1277/60620/mod291-details1/1159.aspx",
-      "firstSeen": "2026-12-05"
-    },
-    {
       "id": "kf-97405",
       "title": "Sweet Dreaming",
       "start": "2026-10-30",
@@ -1486,7 +1426,7 @@
         "full": "images/kf-105035-1211-full.jpg",
         "credit": "Portikus"
       },
-      "sourceUrl": "https://www.kultur-frankfurt.de/portal/de/startseite/22KobbyAdi3aMySkeleton22vom3.Oktober2026bis3.Januar2027imPortikus/7/1277/105035/mod291-seite2-details1/1159.aspx",
+      "sourceUrl": "https://www.kultur-frankfurt.de/portal/de/startseite/22KobbyAdi3aMySkeleton22vom3.Oktober2026bis3.Januar2027imPortikus/7/1277/105035/mod291-details1/1159.aspx",
       "firstSeen": "2026-12-05"
     },
     {
@@ -1670,7 +1610,7 @@
         "full": "images/kf-104658-55863-full.jpg",
         "credit": "Plakat \"Katharina Greve\" Caricatura Museum Frankfurt"
       },
-      "sourceUrl": "https://www.kultur-frankfurt.de/portal/de/startseite/22KatharinaGreve.Qualitaetsideenseit197222vom27.Juni2026bis17.Januar2027imCaricaturaMuseumFrankfurt/7/1277/104658/mod291-seite3-details1/1159.aspx",
+      "sourceUrl": "https://www.kultur-frankfurt.de/portal/de/startseite/22KatharinaGreve.Qualitaetsideenseit197222vom27.Juni2026bis17.Januar2027imCaricaturaMuseumFrankfurt/7/1277/104658/mod291-seite2-details1/1159.aspx",
       "firstSeen": "2026-12-05"
     },
     {
@@ -1861,7 +1801,7 @@
         "full": "images/kf-103226-53167-full.jpg",
         "credit": "holgerherrmann, \"Juli 2005\""
       },
-      "sourceUrl": "https://www.kultur-frankfurt.de/portal/de/startseite/22PAPERWORKS22vom6.November2026bis30.Januar2027inderGalerieHannaBekkervomRath/7/1277/103226/mod291-seite4-details1/1159.aspx",
+      "sourceUrl": "https://www.kultur-frankfurt.de/portal/de/startseite/22PAPERWORKS22vom6.November2026bis30.Januar2027inderGalerieHannaBekkervomRath/7/1277/103226/mod291-seite3-details1/1159.aspx",
       "firstSeen": "2026-12-05"
     },
     {
@@ -2052,7 +1992,7 @@
         "full": "images/kf-105118-55949-full.jpg",
         "credit": "Banner \"Propaganda – Flooding the Zone with Shit – It’s About Money, Stupid!\" Frankfurter Kunstverein"
       },
-      "sourceUrl": "https://www.kultur-frankfurt.de/portal/de/startseite/22Propagandae28093FloodingtheZonewithShite28093Ite28099sAboutMoney2cStupid22vom14.November2026bis7.Maerz2027imFrankfurterKunstverein/7/1277/105118/mod291-seite5-details1/1159.aspx",
+      "sourceUrl": "https://www.kultur-frankfurt.de/portal/de/startseite/22Propagandae28093FloodingtheZonewithShite28093Ite28099sAboutMoney2cStupid22vom14.November2026bis7.Maerz2027imFrankfurterKunstverein/7/1277/105118/mod291-seite4-details1/1159.aspx",
       "firstSeen": "2026-12-05"
     },
     {
