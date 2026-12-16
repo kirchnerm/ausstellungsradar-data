@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-13T06:30:02.001Z",
+  "generatedAt": "2026-12-16T06:30:03.736Z",
   "venues": {
     "42-43-und-44-stock-des-trianon-hochhauses": {
       "name": "42., 43. und 44. Stock des Trianon-Hochhauses",
@@ -520,6 +520,46 @@
         []
       ]
     },
+    "galerie-jurgen-georg-wolfstadter": {
+      "name": "Galerie Jürgen Georg Wolfstädter",
+      "street": "Rotlintstraße 98",
+      "zip": "60389",
+      "city": "Frankfurt am Main",
+      "website": "http://www.wolfstaedter.de",
+      "id": "galerie-jurgen-georg-wolfstadter",
+      "type": "G",
+      "lat": 50.1296322,
+      "lng": 8.6959338,
+      "hours": [
+        [],
+        [],
+        [
+          [
+            "14:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "14:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "14:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "13:00",
+            "16:00"
+          ]
+        ],
+        []
+      ]
+    },
     "galerie-leuenroth": {
       "name": "Galerie Leuenroth",
       "street": "Fahrgasse 15",
@@ -994,6 +1034,11 @@
         ]
       ]
     },
+    "schierke-seinecke": {
+      "name": "Schierke Seinecke",
+      "id": "schierke-seinecke",
+      "type": "A"
+    },
     "schirn-kunsthalle-frankfurt": {
       "name": "Schirn Kunsthalle Frankfurt",
       "street": "Gabriel-Riesser-Weg 3",
@@ -1452,12 +1497,13 @@
       "venueId": "galerie-barbel-grasslin",
       "teaser": "Einzelausstellung",
       "paragraphs": [
-        "Einzelausstellung"
+        "Einzelausstellung",
+        "Zur Feier seines 70. Geburtstags freut sich die Galerie Bärbel Grässlin, die 15. Einzelausstellung von Markus Oehlen zu präsentieren, den sie seit 1986 vertritt. Die Aktualität seines Werks mit frischem Blick zu entdecken, ist dabei so faszinierend wie wachrüttelnd."
       ],
       "image": {
-        "thumb": "images/kf-102102-1265-thumb.jpg",
-        "full": "images/kf-102102-1265-full.jpg",
-        "credit": "Innenansicht Galerie Grässlin, Foto: Wolfgang Günzel"
+        "thumb": "images/kf-102102-56014-thumb.jpg",
+        "full": "images/kf-102102-56014-full.jpg",
+        "credit": "Markus Oehlen, Now you've done it, 2026"
       },
       "sourceUrl": "https://www.kultur-frankfurt.de/portal/de/startseite/22MARKUSOEHLEN22vom4.Dezember2026bis9.Januar2027inderGalerieBaerbelGraesslin/7/1277/102102/mod291-seite2-details1/1159.aspx",
       "firstSeen": "2026-12-11"
@@ -1594,6 +1640,23 @@
       "firstSeen": "2026-12-05"
     },
     {
+      "id": "kf-80777",
+      "title": "Gary Schlingheider: BLACK METAL",
+      "start": "2026-12-04",
+      "end": "2027-01-17",
+      "venueId": "schierke-seinecke",
+      "teaser": "Einzelausstellung",
+      "paragraphs": [
+        "Einzelausstellung",
+        "In seinen neuen Arbeiten lotet Gary Schlingheider das Zusammenspiel von Bild und Skulptur noch engmaschiger und verzweigter aus.",
+        "Die entscheidende Neuerung liegt im Umgang mit den Aluminiumrahmen: Sie begrenzen das Werk nicht länger von außen, sondern lassen sich flexibel und individuell einsetzen, sodass sie selbst zum integralen Bestandteil der Bildkomposition werden. Durch diese Verschiebung entsteht eine neue optische Erfahrung, die die Grenzen zwischen Zwei- und Dreidimensionalität grundlegend neu denkt.",
+        "Do-Sa: 15-18 Uhr",
+        "Schierke Seinecke Petersstr. 2 60313 Frankfurt am Main [email protected] +49 173 3135212"
+      ],
+      "sourceUrl": "https://www.kultur-frankfurt.de/portal/de/startseite/22GarySchlingheider3aBLACKMETAL22vom4.Dezember2026bis17.Januar2027beiSchierkeSeinecke/7/1277/80777/mod291-seite2-details1/1159.aspx",
+      "firstSeen": "2026-12-16"
+    },
+    {
       "id": "kf-104658",
       "title": "Katharina Greve. Qualitätsideen seit 1972",
       "start": "2026-06-27",
@@ -1610,7 +1673,7 @@
         "full": "images/kf-104658-55863-full.jpg",
         "credit": "Plakat \"Katharina Greve\" Caricatura Museum Frankfurt"
       },
-      "sourceUrl": "https://www.kultur-frankfurt.de/portal/de/startseite/22KatharinaGreve.Qualitaetsideenseit197222vom27.Juni2026bis17.Januar2027imCaricaturaMuseumFrankfurt/7/1277/104658/mod291-seite2-details1/1159.aspx",
+      "sourceUrl": "https://www.kultur-frankfurt.de/portal/de/startseite/22KatharinaGreve.Qualitaetsideenseit197222vom27.Juni2026bis17.Januar2027imCaricaturaMuseumFrankfurt/7/1277/104658/mod291-seite3-details1/1159.aspx",
       "firstSeen": "2026-12-05"
     },
     {
@@ -1801,7 +1864,7 @@
         "full": "images/kf-103226-53167-full.jpg",
         "credit": "holgerherrmann, \"Juli 2005\""
       },
-      "sourceUrl": "https://www.kultur-frankfurt.de/portal/de/startseite/22PAPERWORKS22vom6.November2026bis30.Januar2027inderGalerieHannaBekkervomRath/7/1277/103226/mod291-seite3-details1/1159.aspx",
+      "sourceUrl": "https://www.kultur-frankfurt.de/portal/de/startseite/22PAPERWORKS22vom6.November2026bis30.Januar2027inderGalerieHannaBekkervomRath/7/1277/103226/mod291-seite4-details1/1159.aspx",
       "firstSeen": "2026-12-05"
     },
     {
@@ -1895,6 +1958,25 @@
       "firstSeen": "2026-12-05"
     },
     {
+      "id": "kf-60620",
+      "title": "Bunt und Farbig, Schwarz und Weiß",
+      "start": "2026-12-13",
+      "end": "2027-02-13",
+      "venueId": "galerie-jurgen-georg-wolfstadter",
+      "teaser": "Gruppenausstellung",
+      "paragraphs": [
+        "Vroni Schwegler, Johanna van Emden, Anja Sieber, Slava Seidel, Diane Preyer, Isabelle Lafeuillle, malatsion, Hans Jürgen Diez, Karlheinz Deutzmann",
+        "Neun Künstlerinnen und Künstler zeigen ein breites Spektrum: von realistischer Malerei bis hin zu abstrakten Darstellungen. Jede und jeder Ausstellende bringt ein eigenes Alleinstellungsmerkmal mit, einen hohen Wiedererkennungswert und die Bereitschaft, Risiken einzugehen. Die Werke verweigern sich der schnellen Rezeption. Sie erschließen sich erst beim zweiten Blick, auf vielfältigen und überraschenden Wegen. Hinter allen Arbeiten steht ein philosophischer Hintergrund, der weit über die Ästhetik hinausgeht."
+      ],
+      "image": {
+        "thumb": "images/kf-60620-55977-thumb.jpg",
+        "full": "images/kf-60620-55977-full.jpg",
+        "credit": "malatsion, Regenwald 2026"
+      },
+      "sourceUrl": "https://www.kultur-frankfurt.de/portal/de/startseite/22BuntundFarbig2cSchwarzundWeiss22vom13.Dezember2026bis13.Februar2027inderGalerieWolfstaedter/7/1277/60620/mod291-seite4-details1/1159.aspx",
+      "firstSeen": "2026-12-16"
+    },
+    {
       "id": "kf-102103",
       "title": "Sébastien de Ganay: Outside the box. Grids, Cartons and folded Flats",
       "start": "2026-11-27",
@@ -1970,7 +2052,7 @@
         "full": "images/kf-105124-55950-full.jpg",
         "credit": "Dora Maar, Mannequin mit Dauerwelle, 1935, Städel Museum, Frankfurt am Main, Eigentum des Städelschen Museums-Vereins e.V. © VG Bild-Kunst, Bonn 2025"
       },
-      "sourceUrl": "https://www.kultur-frankfurt.de/portal/de/startseite/22SurFace.c39cberHaut22vom2.Dezember2026bis28.Februar2027imStaedelMuseum/7/1277/105124/mod291-seite4-details1/1159.aspx",
+      "sourceUrl": "https://www.kultur-frankfurt.de/portal/de/startseite/22SurFace.c39cberHaut22vom2.Dezember2026bis28.Februar2027imStaedelMuseum/7/1277/105124/mod291-seite5-details1/1159.aspx",
       "firstSeen": "2026-12-05"
     },
     {
@@ -1992,7 +2074,7 @@
         "full": "images/kf-105118-55949-full.jpg",
         "credit": "Banner \"Propaganda – Flooding the Zone with Shit – It’s About Money, Stupid!\" Frankfurter Kunstverein"
       },
-      "sourceUrl": "https://www.kultur-frankfurt.de/portal/de/startseite/22Propagandae28093FloodingtheZonewithShite28093Ite28099sAboutMoney2cStupid22vom14.November2026bis7.Maerz2027imFrankfurterKunstverein/7/1277/105118/mod291-seite4-details1/1159.aspx",
+      "sourceUrl": "https://www.kultur-frankfurt.de/portal/de/startseite/22Propagandae28093FloodingtheZonewithShite28093Ite28099sAboutMoney2cStupid22vom14.November2026bis7.Maerz2027imFrankfurterKunstverein/7/1277/105118/mod291-seite5-details1/1159.aspx",
       "firstSeen": "2026-12-05"
     },
     {
