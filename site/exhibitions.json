@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-17T06:39:23.960Z",
+  "generatedAt": "2026-12-19T06:30:07.383Z",
   "venues": {
     "42-43-und-44-stock-des-trianon-hochhauses": {
       "name": "42., 43. und 44. Stock des Trianon-Hochhauses",
@@ -211,17 +211,6 @@
       "type": "G",
       "lat": 50.1229823,
       "lng": 8.6616445
-    },
-    "e30-gallery": {
-      "name": "E30 Gallery",
-      "street": "Egenolffstraße 30",
-      "zip": "60316",
-      "city": "Frankfurt am Main",
-      "website": "https://www.e30gallery.com",
-      "id": "e30-gallery",
-      "type": "G",
-      "lat": 50.1265235,
-      "lng": 8.6934674
     },
     "fotografie-forum-frankfurt": {
       "name": "Fotografie Forum Frankfurt",
@@ -1376,25 +1365,6 @@
   },
   "exhibitions": [
     {
-      "id": "kf-97405",
-      "title": "Sweet Dreaming",
-      "start": "2026-10-30",
-      "end": "2026-12-18",
-      "venueId": "e30-gallery",
-      "teaser": "Werke von Winnie Seifert, Dorothee Liebscher, Klara Landwehr und Katrina",
-      "paragraphs": [
-        "„Sweet Dreaming“ vereint vier Positionen zeitgenössischer Malerei, die sich auf ganz unterschiedliche Weise mit den Übergängen von inneren Zuständen und äußerer Realität auseinandersetzen. Mit: Winnie Seifert, Dorothee Liebscher, Klara Landwehr und Katrina Pennington",
-        "E30 Gallery Egenolffstr. 30 60316 Frankfurt [email protected] www.e30gallery.com"
-      ],
-      "image": {
-        "thumb": "images/kf-97405-55261-thumb.jpg",
-        "full": "images/kf-97405-55261-full.jpg",
-        "credit": "Außenansicht E30 Gallery © E30 Gallery"
-      },
-      "sourceUrl": "https://www.kultur-frankfurt.de/portal/de/startseite/22SweetDreaming22vom30.Oktoberbis18.Dezember2026inderE30Gallery/7/1277/97405/mod291-details1/1159.aspx",
-      "firstSeen": "2026-12-05"
-    },
-    {
       "id": "kf-67765",
       "title": "Gruppenausstellung",
       "start": "2026-11-27",
@@ -1486,7 +1456,7 @@
         "Öffnungszeiten: Di., Mi., Do.: 14-18 Uhr, Sa. 12-14 Uhr Und nach Vereinbarung",
         "Galerie Perpétuel Oppenheimer Str. 39 60594 Frankfurt am Main Tel. 069 66366923 Mobil. 0163 7485480 [email protected] @hello_perpetuel"
       ],
-      "sourceUrl": "https://www.kultur-frankfurt.de/portal/de/startseite/22JanisKraemer22vom27.November2026bis8.Januar2027inderGaleriePerpc3a9tuel/7/1277/105194/mod291-seite2-details1/1159.aspx",
+      "sourceUrl": "https://www.kultur-frankfurt.de/portal/de/startseite/22JanisKraemer22vom27.November2026bis8.Januar2027inderGaleriePerpc3a9tuel/7/1277/105194/mod291-details1/1159.aspx",
       "firstSeen": "2026-12-05"
     },
     {
@@ -1673,7 +1643,7 @@
         "full": "images/kf-104658-55863-full.jpg",
         "credit": "Plakat \"Katharina Greve\" Caricatura Museum Frankfurt"
       },
-      "sourceUrl": "https://www.kultur-frankfurt.de/portal/de/startseite/22KatharinaGreve.Qualitaetsideenseit197222vom27.Juni2026bis17.Januar2027imCaricaturaMuseumFrankfurt/7/1277/104658/mod291-seite3-details1/1159.aspx",
+      "sourceUrl": "https://www.kultur-frankfurt.de/portal/de/startseite/22KatharinaGreve.Qualitaetsideenseit197222vom27.Juni2026bis17.Januar2027imCaricaturaMuseumFrankfurt/7/1277/104658/mod291-seite2-details1/1159.aspx",
       "firstSeen": "2026-12-05"
     },
     {
@@ -1864,7 +1834,7 @@
         "full": "images/kf-103226-53167-full.jpg",
         "credit": "holgerherrmann, \"Juli 2005\""
       },
-      "sourceUrl": "https://www.kultur-frankfurt.de/portal/de/startseite/22PAPERWORKS22vom6.November2026bis30.Januar2027inderGalerieHannaBekkervomRath/7/1277/103226/mod291-seite4-details1/1159.aspx",
+      "sourceUrl": "https://www.kultur-frankfurt.de/portal/de/startseite/22PAPERWORKS22vom6.November2026bis30.Januar2027inderGalerieHannaBekkervomRath/7/1277/103226/mod291-seite3-details1/1159.aspx",
       "firstSeen": "2026-12-05"
     },
     {
@@ -2052,7 +2022,7 @@
         "full": "images/kf-105124-55950-full.jpg",
         "credit": "Dora Maar, Mannequin mit Dauerwelle, 1935, Städel Museum, Frankfurt am Main, Eigentum des Städelschen Museums-Vereins e.V. © VG Bild-Kunst, Bonn 2025"
       },
-      "sourceUrl": "https://www.kultur-frankfurt.de/portal/de/startseite/22SurFace.c39cberHaut22vom2.Dezember2026bis28.Februar2027imStaedelMuseum/7/1277/105124/mod291-seite5-details1/1159.aspx",
+      "sourceUrl": "https://www.kultur-frankfurt.de/portal/de/startseite/22SurFace.c39cberHaut22vom2.Dezember2026bis28.Februar2027imStaedelMuseum/7/1277/105124/mod291-seite4-details1/1159.aspx",
       "firstSeen": "2026-12-05"
     },
     {
