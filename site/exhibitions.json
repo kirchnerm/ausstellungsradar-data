@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-19T06:30:07.383Z",
+  "generatedAt": "2026-12-20T06:42:41.001Z",
   "venues": {
     "42-43-und-44-stock-des-trianon-hochhauses": {
       "name": "42., 43. und 44. Stock des Trianon-Hochhauses",
@@ -18,18 +18,6 @@
       "id": "arte-giani",
       "lat": 50.1150154,
       "lng": 8.6683448
-    },
-    "atelier-goldstein-der-lebenshilfe-frankfurt-am-main": {
-      "name": "Atelier Goldstein der Lebenshilfe Frankfurt am Main",
-      "street": "Mittlerer Hasenpfad 5",
-      "zip": "60598",
-      "city": "Frankfurt am Main",
-      "phone": "+49 (0) 69 20172023",
-      "website": "http://www.atelier-goldstein.de",
-      "id": "atelier-goldstein-der-lebenshilfe-frankfurt-am-main",
-      "type": "A",
-      "lat": 50.0969821,
-      "lng": 8.685545
     },
     "bernhard-knaus-fine-art-gmbh": {
       "name": "Bernhard Knaus Fine Art GmbH",
@@ -1365,26 +1353,6 @@
   },
   "exhibitions": [
     {
-      "id": "kf-67765",
-      "title": "Gruppenausstellung",
-      "start": "2026-11-27",
-      "end": "2026-12-19",
-      "venueId": "atelier-goldstein-der-lebenshilfe-frankfurt-am-main",
-      "teaser": "Ausstellung des Atelier Goldstein in der Galerie in der Schweizer Straße",
-      "paragraphs": [
-        "Zum Jahresende präsentiert das Atelier Goldstein wieder eine große Gruppenausstellung mit Arbeiten aller Goldstein-Künstler*innen. Viele der gezeigten Werke sind im Laufe des Jahres entstanden und werden nun erstmals der Öffentlichkeit vorgestellt. Die Ausstellung vereint unterschiedlichste künstlerische Positionen und zeigt dabei die unverwechselbare Handschrift jedes Einzelnen. Es ist mittlerweile Tradition, dass die Goldstein Galerie einmal im Jahr zu den „Was ihr wollt“-Verkaufstagen einlädt. An diesen beiden Tagen bietet sich die seltene Gelegenheit, die Kunst aller Goldstein-Künstler*innen in ihrer ganzen Vielfalt zu entdecken und zu erwerben. In diesem Jahr öffnet die Galerie am Samstag, 28. November, und am Freitag, 4. Dezember, jeweils von 11 bis 18 Uhr, ihre Türen für den Verkauf. Neben den in der Ausstellung gezeigten Arbeiten werden zahlreiche weitere Werke präsentiert – eine Einladung zum Stöbern, Entdecken und Sammeln. VERKAUFSTAGE 28. November + 4. Dezember, 11 bis 18 Uhr",
-        "ÖFFNUNGSZEITEN Do – Sa, 14 – 18 Uhr",
-        "GOLDSTEIN GALERIE Schweizer Straße 84 Frankfurt am Main"
-      ],
-      "image": {
-        "thumb": "images/kf-67765-9878-thumb.jpg",
-        "full": "images/kf-67765-9878-full.jpg",
-        "credit": "Außenansicht Schweizer Straße 84, Atelier Goldstein"
-      },
-      "sourceUrl": "https://www.kultur-frankfurt.de/portal/de/startseite/22Gruppenausstellung22vom27.Novemberbis19.Dezember2026inderGoldsteinGalerie/7/1277/67765/mod291-details1/1159.aspx",
-      "firstSeen": "2026-12-05"
-    },
-    {
       "id": "kf-102101",
       "title": "schwarz/weiß und laut/leise",
       "start": "2026-11-06",
@@ -1475,7 +1443,7 @@
         "full": "images/kf-102102-56014-full.jpg",
         "credit": "Markus Oehlen, Now you've done it, 2026"
       },
-      "sourceUrl": "https://www.kultur-frankfurt.de/portal/de/startseite/22MARKUSOEHLEN22vom4.Dezember2026bis9.Januar2027inderGalerieBaerbelGraesslin/7/1277/102102/mod291-seite2-details1/1159.aspx",
+      "sourceUrl": "https://www.kultur-frankfurt.de/portal/de/startseite/22MARKUSOEHLEN22vom4.Dezember2026bis9.Januar2027inderGalerieBaerbelGraesslin/7/1277/102102/mod291-details1/1159.aspx",
       "firstSeen": "2026-12-11"
     },
     {
@@ -1662,7 +1630,7 @@
         "full": "images/kf-104891-55907-full.jpg",
         "credit": "Arnold Böcklin, Trauer der Maria Magdalena an der Leiche Christi, 1867, Kunstmuseum Basel, Basel"
       },
-      "sourceUrl": "https://www.kultur-frankfurt.de/portal/de/startseite/22MariaMagdalenaSin.Pray.Love.22von17.September2026bis17.Januar2027imStaedelMuseum/7/1277/104891/mod291-seite3-details1/1159.aspx",
+      "sourceUrl": "https://www.kultur-frankfurt.de/portal/de/startseite/22MariaMagdalenaSin.Pray.Love.22von17.September2026bis17.Januar2027imStaedelMuseum/7/1277/104891/mod291-seite2-details1/1159.aspx",
       "firstSeen": "2026-12-05"
     },
     {
@@ -1852,7 +1820,7 @@
         "full": "images/kf-60578-55987-full.jpg",
         "credit": "Banner \"RAFFAELE CIOFFI | SEQUENZE\" Frankfurter Westend Galerie"
       },
-      "sourceUrl": "https://www.kultur-frankfurt.de/portal/de/startseite/22RAFFAELECIOFFI7cSEQUENZE22vom6.November2026bis30.Januar2027inderFrankfurterWestendGalerie/7/1277/60578/mod291-seite4-details1/1159.aspx",
+      "sourceUrl": "https://www.kultur-frankfurt.de/portal/de/startseite/22RAFFAELECIOFFI7cSEQUENZE22vom6.November2026bis30.Januar2027inderFrankfurterWestendGalerie/7/1277/60578/mod291-seite3-details1/1159.aspx",
       "firstSeen": "2026-12-05"
     },
     {
@@ -2044,7 +2012,7 @@
         "full": "images/kf-105118-55949-full.jpg",
         "credit": "Banner \"Propaganda – Flooding the Zone with Shit – It’s About Money, Stupid!\" Frankfurter Kunstverein"
       },
-      "sourceUrl": "https://www.kultur-frankfurt.de/portal/de/startseite/22Propagandae28093FloodingtheZonewithShite28093Ite28099sAboutMoney2cStupid22vom14.November2026bis7.Maerz2027imFrankfurterKunstverein/7/1277/105118/mod291-seite5-details1/1159.aspx",
+      "sourceUrl": "https://www.kultur-frankfurt.de/portal/de/startseite/22Propagandae28093FloodingtheZonewithShite28093Ite28099sAboutMoney2cStupid22vom14.November2026bis7.Maerz2027imFrankfurterKunstverein/7/1277/105118/mod291-seite4-details1/1159.aspx",
       "firstSeen": "2026-12-05"
     },
     {
