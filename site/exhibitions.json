@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-20T06:42:41.001Z",
+  "generatedAt": "2026-12-24T06:36:29.484Z",
   "venues": {
     "42-43-und-44-stock-des-trianon-hochhauses": {
       "name": "42., 43. und 44. Stock des Trianon-Hochhauses",
@@ -154,37 +154,6 @@
             "15:00"
           ]
         ],
-        []
-      ]
-    },
-    "deutscher-werkbund-hessen-e-v": {
-      "name": "Deutscher Werkbund Hessen e.V.",
-      "street": "Weckmarkt 5",
-      "zip": "60311",
-      "city": "Frankfurt am Main",
-      "phone": "+49 (0) 69 28 55 80",
-      "website": "http://www.deutscher-werkbund.de",
-      "type": "A",
-      "id": "deutscher-werkbund-hessen-e-v",
-      "lat": 50.1103536,
-      "lng": 8.6865651,
-      "hours": [
-        [],
-        [
-          [
-            "14:30",
-            "17:30"
-          ]
-        ],
-        [
-          [
-            "15:30",
-            "18:30"
-          ]
-        ],
-        [],
-        [],
-        [],
         []
       ]
     },
@@ -1353,25 +1322,6 @@
   },
   "exhibitions": [
     {
-      "id": "kf-102101",
-      "title": "schwarz/weiß und laut/leise",
-      "start": "2026-11-06",
-      "end": "2026-12-23",
-      "venueId": "deutscher-werkbund-hessen-e-v",
-      "teaser": "Alte Fotos und noch einmal aus der Dunkelkammer",
-      "paragraphs": [
-        "Im November und Dezember zeigt der Werkbund Hessen eine Fotoserie von Ursula Wenzel von Mick Jagger von einem Stones-Konzert in der Grugahalle in Essen (1970) und dazu Fotos einiger Zeitgenossen.",
-        "Öffnungszeiten: Dienstag, 14:30–17:30 Uhr Mittwoch, 15:30–18:30 Uhr"
-      ],
-      "image": {
-        "thumb": "images/kf-102101-46474-thumb.jpg",
-        "full": "images/kf-102101-46474-full.jpg",
-        "credit": "Werkbund-Logo"
-      },
-      "sourceUrl": "https://www.kultur-frankfurt.de/portal/de/startseite/22schwarz2fweissundlaut2fleise22vom6.Novemberbis23.Dezember2026imWerkbundForum/7/1277/102101/mod291-details1/1159.aspx",
-      "firstSeen": "2026-12-05"
-    },
-    {
       "id": "kf-96082",
       "title": "Gregor Kalus - Haltlos verbunden",
       "start": "2026-11-19",
@@ -1462,7 +1412,7 @@
         "full": "images/kf-104873-55903-full.jpg",
         "credit": "Amel Bashier, Women of the Cotton (Ausschnitt), 2026, © Amel Bashier, Foto: Matthieu Samadet"
       },
-      "sourceUrl": "https://www.kultur-frankfurt.de/portal/de/startseite/22AMELBASHIER.ESSENCEOFLIFE22vom12.September2026bis10.Januar2027imZOLLAMTMMK/7/1277/104873/mod291-seite2-details1/1159.aspx",
+      "sourceUrl": "https://www.kultur-frankfurt.de/portal/de/startseite/22AMELBASHIER.ESSENCEOFLIFE22vom12.September2026bis10.Januar2027imZOLLAMTMMK/7/1277/104873/mod291-details1/1159.aspx",
       "firstSeen": "2026-12-05"
     },
     {
@@ -1650,7 +1600,7 @@
         "full": "images/kf-104785-55886-full.jpg",
         "credit": "Tony Rizzi: An accident, 1996 © Tony Rizzi, 2026"
       },
-      "sourceUrl": "https://www.kultur-frankfurt.de/portal/de/startseite/22TONYRIZZI3aWORKHARD2cDON27TLIEANDTRYNOTTOHURTANYBODY22vom19.Septemberbis17.Januar2027imFotografieForumFrankfurt/7/1277/104785/mod291-seite3-details1/1159.aspx",
+      "sourceUrl": "https://www.kultur-frankfurt.de/portal/de/startseite/22TONYRIZZI3aWORKHARD2cDON27TLIEANDTRYNOTTOHURTANYBODY22vom19.Septemberbis17.Januar2027imFotografieForumFrankfurt/7/1277/104785/mod291-seite2-details1/1159.aspx",
       "firstSeen": "2026-12-05"
     },
     {
@@ -1839,7 +1789,7 @@
         "full": "images/kf-67461-8229-full.jpg",
         "credit": "Logo KunstKulturKirche"
       },
-      "sourceUrl": "https://www.kultur-frankfurt.de/portal/de/startseite/22Beyond22vom2.November2026bis31.Januar2027inderKunstKulturKircheAllerheiligen/7/1277/67461/mod291-seite4-details1/1159.aspx",
+      "sourceUrl": "https://www.kultur-frankfurt.de/portal/de/startseite/22Beyond22vom2.November2026bis31.Januar2027inderKunstKulturKircheAllerheiligen/7/1277/67461/mod291-seite3-details1/1159.aspx",
       "firstSeen": "2026-12-05"
     },
     {
@@ -2031,7 +1981,7 @@
         "full": "images/kf-105351-56015-full.jpg",
         "credit": "Wu Tsang, La gran mentira de la muerte (The big lie of death), A film by Wu Tsang, 2024. Production still, “El Oruco”, Photo © Jaime Tuñón García"
       },
-      "sourceUrl": "https://www.kultur-frankfurt.de/portal/de/startseite/22WuTsang22vom5.Februarbis9.Mai2027inderSCHIRNinBockenheim/7/1277/105351/mod291-seite5-details1/1159.aspx",
+      "sourceUrl": "https://www.kultur-frankfurt.de/portal/de/startseite/22WuTsang22vom5.Februarbis9.Mai2027inderSCHIRNinBockenheim/7/1277/105351/mod291-seite4-details1/1159.aspx",
       "firstSeen": "2026-12-05"
     },
     {
