@@ -14,6 +14,8 @@ DEPLOY_TARGET="${RADAR_DEPLOY_TARGET:-kirchner@89.167.99.230:/var/www/ausstellun
 STAMP="$REPO/.git/published-tree"
 
 notify() { osascript -e "display notification \"$1\" with title \"Ausstellungsradar-Daten\"" >/dev/null 2>&1 || true; }
+# Auf dem Server: Mail (scripts/mail.sh, nur mit RADAR_MAIL_TO). Ein Abbruch meldet dort systemd per OnFailure.
+send_mail() { printf '%s\n\n%s\n' "$1" "${2:-}" | "$REPO/scripts/mail.sh" "Ausstellungsradar: $1" || true; }
 trap 'notify "Täglicher Lauf fehlgeschlagen – siehe Log"' ERR
 
 main() {
@@ -36,8 +38,13 @@ main() {
   if [ -n "${RADAR_BROWSER:-}" ] && [ -z "${DISPLAY:-}" ]; then SCRAPE=(xvfb-run -a "${SCRAPE[@]}"); fi
   "${SCRAPE[@]}" | tee "$SCRAPE_LOG"
   FAILED="$(sed -n 's/^::warning::Quelle \([^ ]*\) fehlgeschlagen.*/\1/p' "$SCRAPE_LOG" | paste -sd, - | sed 's/,/, /g')"
+  if [ -n "$FAILED" ]; then
+    notify "Quelle ausgefallen: $FAILED – Einträge vom Vortag übernommen."
+    send_mail "Quelle ausgefallen: $FAILED" "Die Einträge vom Vortag wurden übernommen.
+
+$(grep '^::' "$SCRAPE_LOG" || true)"
+  fi
   rm -f "$SCRAPE_LOG"
-  if [ -n "$FAILED" ]; then notify "Quelle ausgefallen: $FAILED – Einträge vom Vortag übernommen."; fi
   cd "$REPO"
 
   # 4. Daten-Historie in main
