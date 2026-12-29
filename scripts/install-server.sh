@@ -1,0 +1,74 @@
+#!/bin/bash
+# Richtet den täglichen Lauf auf dem Webserver ein (Ubuntu, systemd-Timer, Standard 07:30 Europe/Berlin).
+# Läuft auf dem Server im Clone (z. B. ~/ausstellungsradar-data). Voraussetzungen, die das Skript anlegt bzw. prüft:
+#   - Node 24 unter ~/.local/node (offizielles Tarball, Prüfsumme wird geprüft)
+#   - xvfb + Chromium-Abhängigkeiten (apt, braucht sudo) und Playwright-Chromium
+#   - Push-Zugang zu GitHub (Deploy-Key mit Schreibrecht, ~/.ssh/ausstellungsradar_deploy)
+# Aufruf: scripts/install-server.sh [HH:MM]   –   Entfernen: scripts/install-server.sh --uninstall
+set -euo pipefail
+
+UNIT=ausstellungsradar-data
+REPO="$(cd "$(dirname "$0")/.." && pwd)"
+NODE_DIR="$HOME/.local/node"
+WEBROOT=/var/www/ausstellungsradar/
+
+if [ "${1:-}" = "--uninstall" ]; then
+  sudo systemctl disable --now "$UNIT.timer" 2>/dev/null || true
+  sudo rm -f "/etc/systemd/system/$UNIT.service" "/etc/systemd/system/$UNIT.timer"
+  sudo systemctl daemon-reload
+  echo "Entfernt (Clone $REPO bleibt liegen)."; exit 0
+fi
+TIME="${1:-07:30}"
+
+# Node 24
+if ! "$NODE_DIR/bin/node" -v 2>/dev/null | grep -q '^v24\.'; then
+  BASE=https://nodejs.org/dist/latest-v24.x
+  TMP="$(mktemp -d)"
+  curl -fsS "$BASE/SHASUMS256.txt" -o "$TMP/SHASUMS256.txt"
+  TAR="$(grep -o 'node-v24[^ ]*-linux-x64.tar.xz' "$TMP/SHASUMS256.txt" | head -1)"
+  curl -fsS "$BASE/$TAR" -o "$TMP/$TAR"
+  (cd "$TMP" && grep " $TAR\$" SHASUMS256.txt | sha256sum -c --quiet -)
+  mkdir -p "$NODE_DIR" && tar -xJf "$TMP/$TAR" -C "$NODE_DIR" --strip-components=1
+  rm -rf "$TMP"
+fi
+export PATH="$NODE_DIR/bin:$PATH"
+echo "Node $(node -v)"
+
+# Abhängigkeiten, Chromium, xvfb
+(cd "$REPO/pipeline" && npm ci --silent && sudo env PATH="$PATH" npx playwright install-deps chromium >/dev/null && npx playwright install chromium --no-shell >/dev/null)
+command -v xvfb-run >/dev/null || sudo apt-get install -y -qq xvfb >/dev/null
+
+# GitHub-Zugang prüfen
+git -C "$REPO" ls-remote --quiet origin HEAD >/dev/null || { echo "Kein Zugriff auf $(git -C "$REPO" remote get-url origin) – Deploy-Key fehlt?"; exit 1; }
+
+sudo tee "/etc/systemd/system/$UNIT.service" >/dev/null <<EOF
+[Unit]
+Description=Ausstellungsradar: täglicher Datenlauf
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=oneshot
+User=$(id -un)
+Environment=PATH=$NODE_DIR/bin:/usr/local/bin:/usr/bin:/bin
+Environment=RADAR_BROWSER=1
+Environment=RADAR_DEPLOY_TARGET=$WEBROOT
+ExecStart=/bin/bash $REPO/scripts/daily.sh
+TimeoutStartSec=1h
+EOF
+sudo tee "/etc/systemd/system/$UNIT.timer" >/dev/null <<EOF
+[Unit]
+Description=Ausstellungsradar: täglicher Datenlauf um $TIME
+
+[Timer]
+OnCalendar=*-*-* $TIME:00 Europe/Berlin
+Persistent=true
+RandomizedDelaySec=2min
+
+[Install]
+WantedBy=timers.target
+EOF
+sudo systemctl daemon-reload
+sudo systemctl enable --now "$UNIT.timer"
+echo "Eingerichtet: täglich $TIME (Europe/Berlin) aus $REPO"
+echo "Log: journalctl -u $UNIT   –   Sofort ausführen: sudo systemctl start $UNIT"

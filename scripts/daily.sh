@@ -1,6 +1,8 @@
 #!/bin/bash
-# Täglicher Lauf (lokal, per launchd): scrapen, Daten nach main pushen, site/ nach gh-pages veröffentlichen.
-# kultur-frankfurt.de blockt Rechenzentrums-IPs (GitHub Actions → 403), deshalb läuft das hier lokal.
+# Täglicher Lauf: scrapen, Daten nach main pushen, site/ auf den Webserver und nach gh-pages.
+# Läuft auf dem Webserver per systemd-Timer (scripts/install-server.sh) oder auf dem Mac per launchd.
+# kultur-frankfurt.de und museumsufer.de setzen Rechenzentrums-IPs eine Cloudflare-Prüfung vor; auf dem Server
+# laufen diese Abrufe deshalb mit RADAR_BROWSER=1 über Chromium unter xvfb.
 # Fällt eine einzelne Quelle aus, läuft der Rest weiter (Einträge vom Vortag bleiben) und es gibt eine Mitteilung.
 set -Eeuo pipefail
 # Alles steckt in main(), damit bash das Skript komplett liest, bevor git pull es eventuell ändert.
@@ -12,7 +14,7 @@ DEPLOY_TARGET="${RADAR_DEPLOY_TARGET:-kirchner@89.167.99.230:/var/www/ausstellun
 STAMP="$REPO/.git/published-tree"
 
 notify() { osascript -e "display notification \"$1\" with title \"Ausstellungsradar-Daten\"" >/dev/null 2>&1 || true; }
-trap 'notify "Täglicher Lauf fehlgeschlagen – siehe ~/Library/Logs/ausstellungsradar-data.log"' ERR
+trap 'notify "Täglicher Lauf fehlgeschlagen – siehe Log"' ERR
 
 main() {
   echo "=== $(date '+%F %T') ==="
@@ -25,11 +27,14 @@ main() {
   cd pipeline
   if [ ! -f node_modules/.package-lock.json ] || [ package-lock.json -nt node_modules/.package-lock.json ]; then
     npm ci --silent
+    if [ -n "${RADAR_BROWSER:-}" ]; then npx playwright install chromium --no-shell >/dev/null; fi
   fi
 
   # 3. Scrapen (bricht bei Validierungsfehlern ab → nichts wird veröffentlicht)
   SCRAPE_LOG="$(mktemp)"
-  npm run --silent scrape | tee "$SCRAPE_LOG"
+  SCRAPE=(npm run --silent scrape)
+  if [ -n "${RADAR_BROWSER:-}" ] && [ -z "${DISPLAY:-}" ]; then SCRAPE=(xvfb-run -a "${SCRAPE[@]}"); fi
+  "${SCRAPE[@]}" | tee "$SCRAPE_LOG"
   FAILED="$(sed -n 's/^::warning::Quelle \([^ ]*\) fehlgeschlagen.*/\1/p' "$SCRAPE_LOG" | paste -sd, - | sed 's/,/, /g')"
   rm -f "$SCRAPE_LOG"
   if [ -n "$FAILED" ]; then notify "Quelle ausgefallen: $FAILED – Einträge vom Vortag übernommen."; fi
@@ -43,7 +48,8 @@ main() {
     echo "Daten committet und gepusht."
   fi
 
-  # 5. site/ auf den Webserver (ausstellungsradar.de); --delete entfernt abgelaufene Bilder
+  # 5. site/ auf den Webserver (ausstellungsradar.de); --delete entfernt abgelaufene Bilder.
+  #    Auf dem Server selbst ist RADAR_DEPLOY_TARGET ein lokaler Pfad (rsync ignoriert dann -e).
   rsync -az --delete --exclude .nojekyll -e "ssh -o BatchMode=yes -o ConnectTimeout=20" site/ "$DEPLOY_TARGET"
   echo "Webserver aktualisiert."
 

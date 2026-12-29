@@ -1,10 +1,11 @@
 export type Fetch = (url: string) => Promise<Response>;
+export type BaseFetch = (url: string, init?: RequestInit) => Promise<Response>;
 
 export const USER_AGENT = 'Ausstellungsradar-Pipeline/1.0 (+https://ausstellungsradar.de)';
 const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
 
 /** Sequenzieller Fetcher: min. `delayMs` zwischen Requests, 3 Versuche bei Netz-/5xx-Fehlern. */
-export function createPoliteFetcher(delayMs: number, baseFetch: typeof fetch = fetch, retryDelayMs = 2000): Fetch {
+export function createPoliteFetcher(delayMs: number, baseFetch: BaseFetch = fetch, retryDelayMs = 2000): Fetch {
   let next = 0;
   return async (url) => {
     let lastError: unknown;

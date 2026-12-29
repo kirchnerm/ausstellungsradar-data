@@ -1,6 +1,7 @@
 import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import { join, resolve } from 'node:path';
-import { createPoliteFetcher } from './http';
+import { createPoliteFetcher, type BaseFetch } from './http';
+import { createBrowserFetch } from './browser';
 import { CATEGORY_PAGES, parseCategoryLinks } from './parseCategories';
 import { CategoryIndex } from './classify';
 import { addCoordinates, distanceMeters } from './venues';
@@ -27,6 +28,8 @@ const SOURCES: Source[] = [
 ];
 /** Zwei Orts-IDs näher als so viele Meter können derselbe Ort sein. */
 const SAME_PLACE_METERS = 150;
+/** Hosts hinter Cloudflare-Prüfung, die mit RADAR_BROWSER=1 über Chromium geladen werden. */
+const BROWSER_HOSTS = ['kultur-frankfurt.de', 'museumsufer.de'];
 
 async function readJson<T>(file: string, fallback: T): Promise<T> {
   try { return JSON.parse(await readFile(file, 'utf8')) as T; } catch { return fallback; }
@@ -35,6 +38,15 @@ const log = (m: string) => console.log(m);
 const warn = (m: string) => console.log(`::warning::${m}`);
 
 async function main() {
+  const browser = process.env.RADAR_BROWSER ? await createBrowserFetch(BROWSER_HOSTS) : null;
+  try {
+    await run(browser?.fetch ?? fetch);
+  } finally {
+    await browser?.close();
+  }
+}
+
+async function run(baseFetch: BaseFetch) {
   const now = new Date();
   const today = berlinToday(now);
   const previous = await readJson<Feed | null>(FEED_FILE, null);
@@ -47,7 +59,7 @@ async function main() {
   let index: CategoryIndex | null = null;
   try {
     const links: CategoryLink[] = [];
-    const kf = createPoliteFetcher(1000);
+    const kf = createPoliteFetcher(1000, baseFetch);
     for (const c of CATEGORY_PAGES) links.push(...parseCategoryLinks(await (await kf(c.url)).text(), c.type));
     index = new CategoryIndex(links);
     log(`Rubriken: ${links.length} verlinkte Orte`);
@@ -58,7 +70,7 @@ async function main() {
   // 2. Quellen abfragen
   const known = new Set([...Object.keys(overrides.venues ?? {}), ...Object.keys(cache), ...Object.keys(previous?.venues ?? {})]);
   const { candidates, venues, hours: sourceHours } = await collect(SOURCES, previous,
-    () => ({ today, fetch: createPoliteFetcher(1000), overrides, index, known, log, warn }));
+    () => ({ today, fetch: createPoliteFetcher(1000, baseFetch), overrides, index, known, log, warn }));
 
   // 3. Koordinaten
   (await addCoordinates(venues, cache, (q) => geocode(q, osm), today)).forEach(warn);
@@ -71,7 +83,7 @@ async function main() {
 
   // 5. Bilder
   await mkdir(join(SITE, 'images'), { recursive: true });
-  const images = createPoliteFetcher(1000);
+  const images = createPoliteFetcher(1000, baseFetch);
   const keepImages = new Set<string>();
   const exhibitions: Omit<Exhibition, 'firstSeen'>[] = [];
   for (const { source: _source, imageSrc, image: ready, id, title, start, end, venueId, teaser, paragraphs, sourceUrl } of merged.exhibitions) {
@@ -97,7 +109,8 @@ async function main() {
   const errors = validateFeed(feed, previous);
   if (errors.length > 0) {
     errors.forEach((e) => console.log(`::error::${e}`));
-    process.exit(1);
+    process.exitCode = 1;
+    return;
   }
   const sortedCache = Object.fromEntries(Object.entries(cache).sort(([a], [b]) => a.localeCompare(b)));
   await writeFile(CACHE_FILE, JSON.stringify(sortedCache, null, 2) + '\n');
