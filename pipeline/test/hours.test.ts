@@ -74,4 +74,15 @@ describe('addHours', () => {
     expect(venues.d.hours).toBeUndefined();
     expect(w).toHaveLength(1);
   });
+
+  it('falls back to the hours a source provides', () => {
+    const venues: Record<string, Venue> = {
+      a: { id: 'a', name: 'A', type: 'M' }, b: { id: 'b', name: 'B', type: 'M' }, c: { id: 'c', name: 'C', type: 'M' },
+    };
+    const w = addHours(venues, { venues: { a: { hours: 'We 14:00-18:00' }, c: { osm: 'node/9' } } }, {}, { a: 'Tu-Su 10:00-18:00', b: 'Tu-Su 10:00-18:00', c: 'Mo 09:00-17:00' });
+    expect(venues.a.hours?.[1]).toEqual([]);
+    expect(venues.b.hours?.[1]).toEqual([['10:00', '18:00']]);
+    expect(venues.c.hours?.[0]).toEqual([['09:00', '17:00']]);
+    expect(w).toEqual([]);
+  });
 });

@@ -1,18 +1,27 @@
 import sharp from 'sharp';
+import { createHash } from 'node:crypto';
 import { access, mkdir, readdir, unlink } from 'node:fs/promises';
 import { join } from 'node:path';
 import type { Fetch } from './http';
+import type { ImageSource } from './types';
 
-const imageUrl = (id: string) => `https://www.kultur-frankfurt.de/Handler/ImageHandler.ashx?ImageID=${id}&MG=True`;
 const exists = (p: string) => access(p).then(() => true, () => false);
 
-export async function ensureImages(exhibitionId: string, imageId: string, siteDir: string, fetchFn: Fetch) {
-  const thumb = `images/${exhibitionId}-${imageId}-thumb.jpg`;
-  const full = `images/${exhibitionId}-${imageId}-full.jpg`;
+/** Bild aus dem Bildhandler von kultur-frankfurt.de. */
+export const kfImage = (imageId: string, credit?: string): ImageSource =>
+  ({ url: `https://www.kultur-frankfurt.de/Handler/ImageHandler.ashx?ImageID=${imageId}&MG=True`, key: imageId, credit });
+
+/** Bild unter beliebiger Adresse; ändert sich die Adresse, entsteht eine neue Datei. */
+export const urlImage = (url: string, credit?: string): ImageSource =>
+  ({ url, key: createHash('sha1').update(url).digest('hex').slice(0, 10), credit });
+
+export async function ensureImages(exhibitionId: string, src: ImageSource, siteDir: string, fetchFn: Fetch) {
+  const thumb = `images/${exhibitionId}-${src.key}-thumb.jpg`;
+  const full = `images/${exhibitionId}-${src.key}-full.jpg`;
   if ((await exists(join(siteDir, thumb))) && (await exists(join(siteDir, full)))) return { thumb, full };
 
   await mkdir(join(siteDir, 'images'), { recursive: true });
-  const buf = Buffer.from(await (await fetchFn(imageUrl(imageId))).arrayBuffer());
+  const buf = Buffer.from(await (await fetchFn(src.url)).arrayBuffer());
   await sharp(buf).rotate()
     .resize({ width: 1200, height: 1200, fit: 'inside', withoutEnlargement: true })
     .jpeg({ quality: 80, mozjpeg: true }).toFile(join(siteDir, full));

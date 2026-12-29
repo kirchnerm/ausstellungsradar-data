@@ -67,6 +67,26 @@ export interface Exhibition {
   firstSeen: string;
 }
 
+export type SourceId = 'kf' | 'mu' | 'gf';
+
+/** Noch zu ladendes Bild; `key` unterscheidet Bildfassungen im Dateinamen. */
+export interface ImageSource { url: string; key: string; credit?: string }
+
+/** Ausstellung, wie eine Quelle sie liefert – vor dem Abgleich mit den anderen Quellen. */
+export interface Candidate extends Omit<Exhibition, 'firstSeen' | 'image'> {
+  source: SourceId;
+  imageSrc?: ImageSource;
+  /** Fertiges Bild, wenn der Eintrag vom Vortag übernommen wurde. */
+  image?: ExhibitionImage;
+}
+
+export interface SourceResult {
+  candidates: Candidate[];
+  venues: Record<string, Venue>;
+  /** Öffnungszeiten im OSM-Format je Ort, soweit die Quelle sie nennt. */
+  hours: Record<string, string>;
+}
+
 export interface Feed {
   version: 1;
   generatedAt: string;

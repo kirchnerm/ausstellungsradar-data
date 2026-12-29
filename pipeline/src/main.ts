@@ -1,17 +1,16 @@
 import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import { join, resolve } from 'node:path';
 import { createPoliteFetcher } from './http';
-import { listPageUrl, parseList } from './parseList';
-import { parseTitle } from './parseTitle';
-import { parseDetail } from './parseDetail';
 import { CATEGORY_PAGES, parseCategoryLinks } from './parseCategories';
 import { CategoryIndex } from './classify';
-import { addCoordinates, mergeVenue, resolveVenue } from './venues';
+import { addCoordinates, distanceMeters } from './venues';
 import { geocode } from './geocode';
 import { addHours, refreshOsmHours } from './hours';
 import { ensureImages, pruneImages } from './images';
+import { dedupe } from './dedupe';
+import { collect, scrapeGalerien, scrapeKulturFrankfurt, scrapeMuseumsufer, type Source } from './sources';
 import { berlinToday, finalizeFeed, sameContent, validateFeed } from './build';
-import type { CategoryLink, Exhibition, ExhibitionImage, Feed, HoursCache, ListItem, Overrides, Venue, VenueCache } from './types';
+import type { CategoryLink, Exhibition, Feed, HoursCache, Overrides, VenueCache } from './types';
 
 const ROOT = resolve(import.meta.dirname, '../..');
 const SITE = join(ROOT, 'site');
@@ -19,11 +18,20 @@ const FEED_FILE = join(SITE, 'exhibitions.json');
 const CACHE_FILE = join(ROOT, 'data', 'venues-cache.json');
 const OVERRIDES_FILE = join(ROOT, 'data', 'overrides.json');
 const HOURS_FILE = join(ROOT, 'data', 'hours-cache.json');
-const MAX_PAGES = 15;
+
+// Reihenfolge = Rangfolge: Steht eine Ausstellung in mehreren Quellen, kommt der Inhalt aus der ersten.
+const SOURCES: Source[] = [
+  { id: 'kf', name: 'kultur-frankfurt.de', scrape: scrapeKulturFrankfurt },
+  { id: 'mu', name: 'museumsufer.de', scrape: scrapeMuseumsufer },
+  { id: 'gf', name: 'frankfurtexperience.art', scrape: scrapeGalerien },
+];
+/** Zwei Orts-IDs näher als so viele Meter können derselbe Ort sein. */
+const SAME_PLACE_METERS = 150;
 
 async function readJson<T>(file: string, fallback: T): Promise<T> {
   try { return JSON.parse(await readFile(file, 'utf8')) as T; } catch { return fallback; }
 }
+const log = (m: string) => console.log(m);
 const warn = (m: string) => console.log(`::warning::${m}`);
 
 async function main() {
@@ -33,69 +41,58 @@ async function main() {
   const cache = await readJson<VenueCache>(CACHE_FILE, {});
   const overrides = await readJson<Overrides>(OVERRIDES_FILE, {});
   const hoursCache = await readJson<HoursCache>(HOURS_FILE, {});
-  const kf = createPoliteFetcher(1000);
   const osm = createPoliteFetcher(1100);
 
-  // 1. Rubriken → Typ-Index
-  const links: CategoryLink[] = [];
-  for (const c of CATEGORY_PAGES) links.push(...parseCategoryLinks(await (await kf(c.url)).text(), c.type));
-  const index = new CategoryIndex(links);
-  console.log(`Rubriken: ${links.length} verlinkte Orte`);
-
-  // 2. Listenseiten, bis keine neuen IDs mehr kommen
-  const items = new Map<string, ListItem>();
-  for (let n = 1; n <= MAX_PAGES; n++) {
-    const url = listPageUrl(n);
-    const fresh = parseList(await (await kf(url)).text(), url).filter((i) => !items.has(i.sourceId));
-    if (fresh.length === 0) break;
-    for (const i of fresh) items.set(i.sourceId, i);
-  }
-  console.log(`Liste: ${items.size} Einträge`);
-
-  // 3. Detailseiten, Orte, Bilder
-  await mkdir(join(SITE, 'images'), { recursive: true });
-  const venues: Record<string, Venue> = {};
-  const exhibitions: Omit<Exhibition, 'firstSeen'>[] = [];
-  const keepImages = new Set<string>();
-
-  for (const item of items.values()) {
-    const parsed = parseTitle(item.rawTitle);
-    if (!parsed) { console.log(`Übersprungen (kein Zeitraum): ${item.rawTitle}`); continue; }
-    if (parsed.end < today) continue;
-
-    const detail = parseDetail(await (await kf(item.detailUrl)).text());
-    const { venue, warnings } = resolveVenue({ address: detail.address, titleVenueName: parsed.venueName, index, overrides });
-    warnings.forEach(warn);
-    venues[venue.id] = venues[venue.id] ? mergeVenue(venues[venue.id], venue) : venue;
-
-    const id = `kf-${item.sourceId}`;
-    const imageId = detail.imageId ?? item.imageId;
-    let image: ExhibitionImage | undefined;
-    if (imageId) {
-      try {
-        const files = await ensureImages(id, imageId, SITE, kf);
-        keepImages.add(files.thumb); keepImages.add(files.full);
-        image = { ...files, credit: detail.imageCredit };
-      } catch (e) {
-        warn(`Bild ${imageId} für ${id} fehlgeschlagen: ${e}`);
-      }
-    }
-
-    exhibitions.push({
-      id, title: parsed.title, start: parsed.start, end: parsed.end, venueId: venue.id,
-      teaser: item.teaser, paragraphs: detail.paragraphs, image, sourceUrl: item.detailUrl,
-    });
+  // 1. Rubriken von kultur-frankfurt.de → Typ-Index (Museum, Galerie, Kunstraum) für alle Quellen
+  let index: CategoryIndex | null = null;
+  try {
+    const links: CategoryLink[] = [];
+    const kf = createPoliteFetcher(1000);
+    for (const c of CATEGORY_PAGES) links.push(...parseCategoryLinks(await (await kf(c.url)).text(), c.type));
+    index = new CategoryIndex(links);
+    log(`Rubriken: ${links.length} verlinkte Orte`);
+  } catch (e) {
+    warn(`Rubriken von kultur-frankfurt.de nicht abrufbar (${e}).`);
   }
 
-  // 4. Koordinaten
+  // 2. Quellen abfragen
+  const known = new Set([...Object.keys(overrides.venues ?? {}), ...Object.keys(cache), ...Object.keys(previous?.venues ?? {})]);
+  const { candidates, venues, hours: sourceHours } = await collect(SOURCES, previous,
+    () => ({ today, fetch: createPoliteFetcher(1000), overrides, index, known, log, warn }));
+
+  // 3. Koordinaten
   (await addCoordinates(venues, cache, (q) => geocode(q, osm), today)).forEach(warn);
 
-  // 5. Öffnungszeiten (OpenStreetMap, wöchentlich aufgefrischt; manuelle in overrides.json gehen vor)
+  // 4. Dubletten zwischen den Quellen zusammenführen
+  const near = (a: string, b: string) => (distanceMeters(venues[a], venues[b]) ?? Infinity) <= SAME_PLACE_METERS;
+  const merged = dedupe(candidates, { priority: SOURCES.map((s) => s.id), previousIds: new Set(previous?.exhibitions.map((e) => e.id)), near });
+  merged.warnings.forEach(warn);
+  log(`Abgleich: ${candidates.length} Einträge aus ${SOURCES.length} Quellen → ${merged.exhibitions.length} Ausstellungen`);
+
+  // 5. Bilder
+  await mkdir(join(SITE, 'images'), { recursive: true });
+  const images = createPoliteFetcher(1000);
+  const keepImages = new Set<string>();
+  const exhibitions: Omit<Exhibition, 'firstSeen'>[] = [];
+  for (const { source: _source, imageSrc, image: ready, id, title, start, end, venueId, teaser, paragraphs, sourceUrl } of merged.exhibitions) {
+    let image = ready;
+    if (!image && imageSrc) {
+      try {
+        image = { ...(await ensureImages(id, imageSrc, SITE, images)), credit: imageSrc.credit };
+      } catch (e) {
+        warn(`Bild für ${id} fehlgeschlagen (${imageSrc.url}): ${e}`);
+      }
+    }
+    if (image) { keepImages.add(image.thumb); keepImages.add(image.full); }
+    exhibitions.push({ id, title, start, end, venueId, teaser, paragraphs, image, sourceUrl });
+  }
+
+  // 6. Öffnungszeiten: manuelle aus overrides.json, sonst OpenStreetMap (wöchentlich aufgefrischt), sonst die Angabe der Quelle
   const osmIds = [...new Set(Object.values(overrides.venues ?? {}).flatMap((o) => (o.osm && !o.hours ? [o.osm] : [])))];
   (await refreshOsmHours(osmIds, hoursCache, osm, today)).forEach(warn);
-  addHours(venues, overrides, hoursCache).forEach(warn);
+  addHours(venues, overrides, hoursCache, sourceHours).forEach(warn);
 
-  // 6. Feed bauen, prüfen, schreiben
+  // 7. Feed bauen, prüfen, schreiben
   const feed = finalizeFeed({ exhibitions, venues, previous, today, now });
   const errors = validateFeed(feed, previous);
   if (errors.length > 0) {
@@ -107,12 +104,12 @@ async function main() {
   const sortedHours = Object.fromEntries(Object.entries(hoursCache).sort(([a], [b]) => a.localeCompare(b)));
   await writeFile(HOURS_FILE, JSON.stringify(sortedHours, null, 2) + '\n');
   if (previous && sameContent(previous, feed)) {
-    console.log('Keine inhaltlichen Änderungen.');
+    log('Keine inhaltlichen Änderungen.');
   } else {
     await writeFile(FEED_FILE, JSON.stringify(feed, null, 2) + '\n');
   }
   const removed = await pruneImages(SITE, keepImages);
-  console.log(`Fertig: ${feed.exhibitions.length} Ausstellungen, ${Object.keys(feed.venues).length} Orte, ${removed} alte Bilder entfernt.`);
+  log(`Fertig: ${feed.exhibitions.length} Ausstellungen, ${Object.keys(feed.venues).length} Orte, ${removed} alte Bilder entfernt.`);
 }
 
 main().catch((e) => { console.error(e); process.exit(1); });

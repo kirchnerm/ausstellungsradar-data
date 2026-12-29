@@ -1,22 +1,47 @@
 import { classify, type CategoryIndex } from './classify';
 import { slug } from './text';
-import type { Address, LatLng, Overrides, Venue, VenueCache } from './types';
+import type { Address, LatLng, Overrides, Venue, VenueCache, VenueType } from './types';
+import { daysBetween } from './dates';
 
 const defined = <T extends object>(o: T): Partial<T> =>
   Object.fromEntries(Object.entries(o).filter(([, v]) => v !== undefined)) as Partial<T>;
+
+const GENERIC = new Set(['galerie', 'gallery', 'gmbh']);
+
+/** Vergleichsschlüssel einer Orts-ID ohne „Galerie“, „GmbH“, „e. V.“: „jacky-strenz-galerie“ und „jacky-strenz“ sind derselbe Ort. */
+export function venueKey(id: string): string {
+  return id.replace(/-e-v$/, '').split('-').filter((t) => !GENERIC.has(t)).join('-');
+}
+
+/**
+ * ID eines Orts: Alias aus overrides, sonst der Name als Slug. Ist der Slug unbekannt, aber genau eine bekannte ID
+ * hat denselben Vergleichsschlüssel, gilt diese – so finden die Quellen trotz abweichender Schreibweise zusammen.
+ */
+export function venueId(name: string, overrides: Overrides, known?: ReadonlySet<string>): string {
+  const rawId = slug(name);
+  const alias = overrides.aliases?.[rawId];
+  if (alias) return alias;
+  if (!known || known.has(rawId)) return rawId;
+  const key = venueKey(rawId);
+  const same = key ? [...known].filter((id) => venueKey(id) === key) : [];
+  return same.length === 1 ? same[0] : rawId;
+}
 
 export function resolveVenue(input: {
   address?: Address;
   titleVenueName: string;
   index: CategoryIndex;
   overrides: Overrides;
+  /** Bereits bekannte Orts-IDs (overrides, Cache, Vortag, andere Quellen). */
+  known?: ReadonlySet<string>;
+  /** Typ, wenn weder overrides noch Rubriken ihn kennen (ohne Warnung). */
+  defaultType?: VenueType;
 }): { venue: Venue; warnings: string[] } {
   const a = input.address;
   const name = a?.name ?? input.titleVenueName;
-  const rawId = slug(name);
-  const id = input.overrides.aliases?.[rawId] ?? rawId;
+  const id = venueId(name, input.overrides, input.known);
   const { osm: _osm, hours: _hours, ...ov } = input.overrides.venues?.[id] ?? {};
-  const type = ov.type ?? classify(name, a?.website, input.index);
+  const type = ov.type ?? classify(name, a?.website, input.index) ?? input.defaultType;
 
   const warnings: string[] = [];
   if (!type) {
@@ -36,8 +61,6 @@ export function resolveVenue(input: {
 export function mergeVenue(existing: Venue, incoming: Venue): Venue {
   return { ...defined(incoming), ...defined(existing) } as Venue;
 }
-
-const daysBetween = (a: string, b: string) => (Date.parse(b) - Date.parse(a)) / 86_400_000;
 
 export async function addCoordinates(
   venues: Record<string, Venue>,
@@ -68,4 +91,13 @@ export async function addCoordinates(
     }
   }
   return warnings;
+}
+
+/** Luftlinie in Metern; undefined, wenn einem der Orte die Koordinaten fehlen. */
+export function distanceMeters(a: Venue | undefined, b: Venue | undefined): number | undefined {
+  if (a?.lat == null || a.lng == null || b?.lat == null || b.lng == null) return undefined;
+  const rad = Math.PI / 180;
+  const dLat = (b.lat - a.lat) * rad, dLng = (b.lng - a.lng) * rad;
+  const h = Math.sin(dLat / 2) ** 2 + Math.cos(a.lat * rad) * Math.cos(b.lat * rad) * Math.sin(dLng / 2) ** 2;
+  return 2 * 6_371_000 * Math.asin(Math.sqrt(h));
 }

@@ -1,3 +1,4 @@
+import { daysBetween } from './dates';
 import type { Fetch } from './http';
 import type { HoursCache, Overrides, Venue, Week } from './types';
 
@@ -58,8 +59,6 @@ export function parseOpeningHours(raw: string): Week | null {
   return week;
 }
 
-const daysBetween = (a: string, b: string) => (Date.parse(b) - Date.parse(a)) / 86_400_000;
-
 /** Holt opening_hours für die OSM-Objekte (z. B. "node/144346893"), die älter als `maxAgeDays` sind. */
 export async function refreshOsmHours(ids: string[], cache: HoursCache, fetchFn: Fetch, today: string, maxAgeDays = 7): Promise<string[]> {
   const stale = ids.filter((id) => !cache[id] || daysBetween(cache[id].fetched, today) >= maxAgeDays);
@@ -87,12 +86,12 @@ export async function refreshOsmHours(ids: string[], cache: HoursCache, fetchFn:
   }
 }
 
-/** Trägt die Öffnungszeiten aus overrides (`hours` vor `osm`) in die Orte ein. */
-export function addHours(venues: Record<string, Venue>, overrides: Overrides, cache: HoursCache): string[] {
+/** Trägt die Öffnungszeiten in die Orte ein: overrides (`hours` vor `osm`), sonst die Angabe der Quelle. */
+export function addHours(venues: Record<string, Venue>, overrides: Overrides, cache: HoursCache, fromSource: Record<string, string> = {}): string[] {
   const warnings: string[] = [];
   for (const v of Object.values(venues)) {
     const ov = overrides.venues?.[v.id];
-    const raw = ov?.hours ?? (ov?.osm ? cache[ov.osm]?.opening_hours : undefined);
+    const raw = ov?.hours ?? (ov?.osm ? cache[ov.osm]?.opening_hours : undefined) ?? fromSource[v.id];
     if (!raw) continue;
     const week = parseOpeningHours(raw);
     if (week) v.hours = week;

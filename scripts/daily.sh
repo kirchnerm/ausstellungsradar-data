@@ -1,6 +1,7 @@
 #!/bin/bash
 # Täglicher Lauf (lokal, per launchd): scrapen, Daten nach main pushen, site/ nach gh-pages veröffentlichen.
 # kultur-frankfurt.de blockt Rechenzentrums-IPs (GitHub Actions → 403), deshalb läuft das hier lokal.
+# Fällt eine einzelne Quelle aus, läuft der Rest weiter (Einträge vom Vortag bleiben) und es gibt eine Mitteilung.
 set -Eeuo pipefail
 # Alles steckt in main(), damit bash das Skript komplett liest, bevor git pull es eventuell ändert.
 
@@ -27,7 +28,11 @@ main() {
   fi
 
   # 3. Scrapen (bricht bei Validierungsfehlern ab → nichts wird veröffentlicht)
-  npm run --silent scrape
+  SCRAPE_LOG="$(mktemp)"
+  npm run --silent scrape | tee "$SCRAPE_LOG"
+  FAILED="$(sed -n 's/^::warning::Quelle \([^ ]*\) fehlgeschlagen.*/\1/p' "$SCRAPE_LOG" | paste -sd, - | sed 's/,/, /g')"
+  rm -f "$SCRAPE_LOG"
+  if [ -n "$FAILED" ]; then notify "Quelle ausgefallen: $FAILED – Einträge vom Vortag übernommen."; fi
   cd "$REPO"
 
   # 4. Daten-Historie in main
