@@ -61,8 +61,12 @@ main() {
     echo "Seite unverändert, nichts zu veröffentlichen."
     exit 0
   fi
-  git -c user.name="$(git -C "$REPO" config user.name)" -c user.email="$(git -C "$REPO" config user.email)" \
-    commit --quiet -m "site: $(date +%F)"
+  # Identität aus dem Repo übernehmen, sofern gesetzt (sonst nimmt git wie dort den Systemnamen)
+  IDENT=()
+  NAME="$(git -C "$REPO" config user.name || true)"; MAIL="$(git -C "$REPO" config user.email || true)"
+  [ -n "$NAME" ] && IDENT+=(-c "user.name=$NAME")
+  [ -n "$MAIL" ] && IDENT+=(-c "user.email=$MAIL")
+  git ${IDENT[@]+"${IDENT[@]}"} commit --quiet -m "site: $(date +%F)"
   git -c http.postBuffer=524288000 push --quiet --force "$(git -C "$REPO" remote get-url origin)" "$PAGES_BRANCH:$PAGES_BRANCH"
   echo "$TREE" > "$STAMP"
   echo "Seite veröffentlicht."
