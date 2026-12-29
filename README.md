@@ -11,18 +11,22 @@ Feed: `https://ausstellungsradar.de/exhibitions.json`
 - `deploy/` – Caddy-Konfiguration für ausstellungsradar.de auf dem camaleon-Server (`deploy/install-caddy.sh`)
 
 ## Täglicher Lauf
-kultur-frankfurt.de liegt hinter Cloudflare und blockt Rechenzentrums-IPs (GitHub Actions bekommt 403).
-Deshalb läuft der Scraper lokal per launchd, in einem eigenen Clone unter `~/.local/share/ausstellungsradar-data`.
-Der Grund: Hintergrundjobs dürfen ohne Freigabe nicht auf externe Volumes zugreifen. Der Clone holt sich vor jedem Lauf per `git pull` den aktuellen Stand.
+Läuft auf dem Webserver (camaleon, Ubuntu) per systemd-Timer um 07:30 Europe/Berlin, im Clone `~/ausstellungsradar-data`.
+Vor jedem Lauf holt `daily.sh` per `git pull` den aktuellen Stand und kopiert `site/` danach direkt nach `/var/www/ausstellungsradar/`.
+Gepusht wird über einen Deploy-Key mit Schreibrecht (`~/.ssh/ausstellungsradar_deploy`).
+
+kultur-frankfurt.de und museumsufer.de setzen Rechenzentrums-IPs eine Cloudflare-Prüfung vor. Mit `RADAR_BROWSER=1` lädt
+`pipeline/src/browser.ts` diese beiden Hosts deshalb über Chromium (Playwright, sichtbar unter xvfb – headless besteht die Prüfung nicht).
 
 ```sh
-scripts/install-launchd.sh            # täglich 07:30 (oder: scripts/install-launchd.sh 6 0)
-launchctl kickstart gui/$(id -u)/de.kirchner.ausstellungsradar-data   # sofort ausführen
-tail -f ~/Library/Logs/ausstellungsradar-data.log
-scripts/install-launchd.sh --uninstall
+scripts/install-server.sh                       # auf dem Server: Node 24, Chromium, xvfb, Timer (oder: scripts/install-server.sh 06:00)
+sudo systemctl start ausstellungsradar-data     # sofort ausführen
+journalctl -u ausstellungsradar-data -f         # Log
+scripts/install-server.sh --uninstall
 ```
 
-Ist der Mac zur geplanten Zeit im Ruhezustand, holt macOS den Lauf nach dem Aufwachen nach. Bei Fehlern erscheint eine Mitteilung.
+Ausweichweg auf dem Mac (Wohnanschluss, ohne Chromium): `scripts/install-launchd.sh` richtet den Lauf per launchd in
+`~/.local/share/ausstellungsradar-data` ein (`--uninstall` entfernt ihn). Nicht beides gleichzeitig betreiben.
 Die GitHub Action (`ci.yml`) führt nur Tests und Typprüfung aus.
 
 ## Quellen
@@ -34,7 +38,7 @@ Die GitHub Action (`ci.yml`) führt nur Tests und Typprüfung aus.
 
 Die Reihenfolge ist die Rangfolge (`SOURCES` in `pipeline/src/main.ts`). Steht eine Ausstellung in mehreren Quellen, führt `dedupe.ts` die Einträge zusammen: Inhalt aus der ersten Quelle, fehlendes Bild oder fehlender Text aus den anderen. Eine einmal veröffentlichte ID bleibt, auch wenn später eine ranghöhere Quelle dieselbe Ausstellung nennt – sonst gingen Merker und Erinnerungen in den Apps verloren.
 
-Fällt eine Quelle aus (Fehler oder plötzlich keine Einträge), bleiben ihre Einträge vom Vortag stehen, die anderen Quellen laufen weiter und `daily.sh` zeigt eine Mitteilung „Quelle ausgefallen“.
+Fällt eine Quelle aus (Fehler oder plötzlich keine Einträge), bleiben ihre Einträge vom Vortag stehen, die anderen Quellen laufen weiter und `daily.sh` meldet „Quelle ausgefallen“ (auf dem Mac als Mitteilung, auf dem Server im Log).
 
 Ausstellungen ohne Enddatum („ab …“, „bis Anfang 2027“, Dauerausstellungen) werden übersprungen.
 
