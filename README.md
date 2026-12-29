@@ -25,6 +25,9 @@ journalctl -u ausstellungsradar-data -f         # Log
 scripts/install-server.sh --uninstall
 ```
 
+Bei einem Abbruch (systemd `OnFailure`) und bei einer ausgefallenen Quelle geht eine Mail an `hallo@ausstellungsradar.de`
+(`scripts/mail.sh`, msmtp). Der SMTP-Zugang kommt aus `/etc/camaleon/mail.env`, wie bei camaleon.
+
 Ausweichweg auf dem Mac (Wohnanschluss, ohne Chromium): `scripts/install-launchd.sh` richtet den Lauf per launchd in
 `~/.local/share/ausstellungsradar-data` ein (`--uninstall` entfernt ihn). Nicht beides gleichzeitig betreiben.
 Die GitHub Action (`ci.yml`) führt nur Tests und Typprüfung aus.

@@ -4,7 +4,8 @@
 #   - Node 24 unter ~/.local/node (offizielles Tarball, Prüfsumme wird geprüft)
 #   - xvfb + Chromium-Abhängigkeiten (apt, braucht sudo) und Playwright-Chromium
 #   - Push-Zugang zu GitHub (Deploy-Key mit Schreibrecht, ~/.ssh/ausstellungsradar_deploy)
-#   - Mail bei Fehlern: msmtp über SMTP (Standard: Uberspace, Konto RADAR_SMTP_USER), Passwort in /etc/ausstellungsradar/smtp-password
+#   - Mail bei Fehlern: msmtp über den SMTP-Zugang aus RADAR_SMTP_ENV (Standard /etc/camaleon/mail.env, wie camaleon:
+#     SMTP_HOST, SMTP_PORT, SMTP_USER, SMTP_PASSWORD, SMTP_FROM); das Passwort wird nach /etc/ausstellungsradar/smtp-password kopiert
 # Aufruf: RADAR_MAIL_TO=empfaenger@example.org scripts/install-server.sh [HH:MM]   –   Entfernen: scripts/install-server.sh --uninstall
 set -euo pipefail
 
@@ -20,9 +21,9 @@ if [ "${1:-}" = "--uninstall" ]; then
   echo "Entfernt (Clone $REPO bleibt liegen)."; exit 0
 fi
 TIME="${1:-07:30}"
-MAIL_TO="${RADAR_MAIL_TO:-}"
-SMTP_HOST="${RADAR_SMTP_HOST:-regulus.uberspace.de}"
-SMTP_USER="${RADAR_SMTP_USER:-hallo@ausstellungsradar.de}"
+MAIL_TO="${RADAR_MAIL_TO:-hallo@ausstellungsradar.de}"
+SMTP_ENV="${RADAR_SMTP_ENV:-/etc/camaleon/mail.env}"
+smtp() { sudo sed -n "s/^$1=//p" "$SMTP_ENV" | head -1 | sed -e 's/^"\(.*\)"$/\1/' -e "s/^'\(.*\)'\$/\1/"; }
 
 # Node 24
 if ! "$NODE_DIR/bin/node" -v 2>/dev/null | grep -q '^v24\.'; then
@@ -42,10 +43,12 @@ echo "Node $(node -v)"
 (cd "$REPO/pipeline" && npm ci --silent && sudo env PATH="$PATH" npx playwright install-deps chromium >/dev/null && npx playwright install chromium --no-shell >/dev/null)
 command -v xvfb-run >/dev/null || sudo apt-get install -y -qq xvfb >/dev/null
 
-# Mailversand (msmtp, Passwort aus Datei; Port 25 ist beim Hoster gesperrt, deshalb Submission 587)
+# Mailversand (msmtp; Port 25 ist beim Hoster gesperrt, deshalb Submission über SMTP_PORT, meist 587)
 command -v msmtp >/dev/null || sudo DEBIAN_FRONTEND=noninteractive apt-get install -y -qq msmtp >/dev/null
+sudo test -r "$SMTP_ENV" || { echo "SMTP-Zugang $SMTP_ENV fehlt"; exit 1; }
+SMTP_HOST="$(smtp SMTP_HOST)"; SMTP_PORT="$(smtp SMTP_PORT)"; SMTP_USER="$(smtp SMTP_USER)"; SMTP_FROM="$(smtp SMTP_FROM)"
 sudo install -d -m 750 -o root -g "$(id -gn)" /etc/ausstellungsradar
-[ -f /etc/ausstellungsradar/smtp-password ] || sudo install -m 640 -o root -g "$(id -gn)" /dev/null /etc/ausstellungsradar/smtp-password
+smtp SMTP_PASSWORD | sudo install -m 640 -o root -g "$(id -gn)" /dev/stdin /etc/ausstellungsradar/smtp-password
 sudo tee /etc/msmtprc >/dev/null <<MSMTP
 defaults
 auth on
@@ -55,14 +58,13 @@ syslog LOG_MAIL
 
 account default
 host $SMTP_HOST
-port 587
-from $SMTP_USER
+port ${SMTP_PORT:-587}
+from ${SMTP_FROM:-$SMTP_USER}
 user $SMTP_USER
 passwordeval cat /etc/ausstellungsradar/smtp-password
 MSMTP
 sudo chown root:"$(id -gn)" /etc/msmtprc && sudo chmod 640 /etc/msmtprc
-[ -s /etc/ausstellungsradar/smtp-password ] || echo "Hinweis: SMTP-Passwort fehlt noch in /etc/ausstellungsradar/smtp-password"
-[ -n "$MAIL_TO" ] || echo "Hinweis: kein RADAR_MAIL_TO – es werden keine Mails verschickt"
+echo "Mails an $MAIL_TO über $SMTP_HOST ($SMTP_USER)"
 
 # GitHub-Zugang prüfen
 git -C "$REPO" ls-remote --quiet origin HEAD >/dev/null || { echo "Kein Zugriff auf $(git -C "$REPO" remote get-url origin) – Deploy-Key fehlt?"; exit 1; }
