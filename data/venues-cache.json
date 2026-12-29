@@ -1,4 +1,8 @@
 {
+  "archaologisches-museum-frankfurt": {
+    "lat": 50.1091322,
+    "lng": 8.6781075
+  },
   "arte-giani": {
     "lat": 50.1150154,
     "lng": 8.6683448
@@ -19,6 +23,14 @@
     "lat": 50.1083912,
     "lng": 8.6594193
   },
+  "bibelhaus-erlebnismuseum": {
+    "lat": 50.1053266,
+    "lng": 8.6816802
+  },
+  "bode-galerie": {
+    "lat": 50.1075479,
+    "lng": 8.6710642
+  },
   "caricatura-museum": {
     "lat": 50.1101269,
     "lng": 8.6852614
@@ -27,13 +39,37 @@
     "lat": 50.1119717,
     "lng": 8.6863004
   },
+  "deutsche-borse-photography-foundation": {
+    "lat": 50.1359276,
+    "lng": 8.5696832
+  },
   "deutscher-werkbund-hessen-e-v": {
     "lat": 50.1103536,
     "lng": 8.6865651
   },
+  "deutsches-architekturmuseum": {
+    "lat": 50.1048698,
+    "lng": 8.6773785
+  },
+  "deutsches-ledermuseum": {
+    "lat": 50.1033762,
+    "lng": 8.7550054
+  },
+  "deutsches-romantik-museum": {
+    "lat": 50.1111224,
+    "lng": 8.6777476
+  },
+  "dff-deutsches-filminstitut-filmmuseum": {
+    "lat": 50.1050639,
+    "lng": 8.6776864
+  },
   "die-galerie": {
     "lat": 50.1229823,
     "lng": 8.6616445
+  },
+  "dommuseum-frankfurt": {
+    "lat": 50.1106666,
+    "lng": 8.6853436
   },
   "e30-gallery": {
     "lat": 50.1265235,
@@ -59,6 +95,14 @@
     "lat": 50.1147963,
     "lng": 8.6591251
   },
+  "galerie-3ap": {
+    "lat": 50.1022878,
+    "lng": 8.6863168
+  },
+  "galerie-anita-beckers": {
+    "lat": 50.1116161,
+    "lng": 8.6849545
+  },
   "galerie-barbara-von-stechow": {
     "lat": 50.1222355,
     "lng": 8.661815
@@ -70,6 +114,10 @@
   "galerie-drei-konig": {
     "lat": 50.1064191,
     "lng": 8.6850457
+  },
+  "galerie-greulich": {
+    "lat": 50.1119717,
+    "lng": 8.6863004
   },
   "galerie-hanna-bekker-vom-rath": {
     "lat": 50.1116508,
@@ -87,13 +135,29 @@
     "lat": 50.1107231,
     "lng": 8.6867631
   },
+  "galerie-maurer": {
+    "lat": 50.1100716,
+    "lng": 8.6872636
+  },
   "galerie-perpetuel": {
     "lat": 50.1059073,
     "lng": 8.6847499
   },
+  "haus-der-stadtgeschichte-offenbach-am-main": {
+    "lat": 50.1083052,
+    "lng": 8.7615779
+  },
   "heussenstamm-stiftung": {
     "lat": 50.1111891,
     "lng": 8.682342
+  },
+  "historisches-museum-frankfurt": {
+    "lat": 50.1097568,
+    "lng": 8.6826385
+  },
+  "institut-fur-stadtgeschichte": {
+    "lat": 50.1094099,
+    "lng": 8.6781545
   },
   "jacky-strenz-galerie": {
     "lat": 50.1098662,
@@ -103,9 +167,21 @@
     "lat": 50.1116161,
     "lng": 8.6849545
   },
+  "judisches-museum-frankfurt": {
+    "lat": 50.1072204,
+    "lng": 8.6744759
+  },
+  "junges-museum-frankfurt": {
+    "lat": 50.1097568,
+    "lng": 8.6826385
+  },
   "kai-middendorff-galerie": {
     "lat": 50.1083912,
     "lng": 8.6594193
+  },
+  "klingspor-museum": {
+    "lat": 50.107786,
+    "lng": 8.7611609
   },
   "kunstkulturkirche-allerheiligen-forum-fur-moderne-kunst-und-neue-musik": {
     "lat": 50.116769,
@@ -115,13 +191,33 @@
     "lat": 50.1020077,
     "lng": 8.6717853
   },
+  "momem-museum-of-modern-electronic-music": {
+    "lat": 50.1134919,
+    "lng": 8.6787335
+  },
+  "museum-angewandte-kunst": {
+    "lat": 50.1062658,
+    "lng": 8.6809469
+  },
+  "museum-fur-kommunikation-frankfurt": {
+    "lat": 50.1044852,
+    "lng": 8.6761852
+  },
   "museum-giersch-der-goethe-universitat": {
     "lat": 50.1013756,
     "lng": 8.6702302
   },
+  "museum-sinclair-haus-bad-homburg": {
+    "lat": 50.2272258,
+    "lng": 8.6118779
+  },
   "portikus": {
     "lat": 50.1080113,
     "lng": 8.6873149
+  },
+  "schierke-seinecke": {
+    "lat": 50.118511,
+    "lng": 8.685752
   },
   "schirn-kunsthalle-frankfurt": {
     "lat": 50.1102096,
@@ -131,9 +227,21 @@
     "lat": 50.112077,
     "lng": 8.6826414
   },
+  "schugar-rotariu": {
+    "lat": 50.1104038,
+    "lng": 8.6867294
+  },
+  "senckenberg-naturmuseum": {
+    "lat": 50.1175421,
+    "lng": 8.6516651
+  },
   "stadel-museum": {
     "lat": 50.1032187,
     "lng": 8.6738203
+  },
+  "struwwelpeter-museum": {
+    "lat": 50.1110046,
+    "lng": 8.6837406
   },
   "studiengalerie-1-357-goethe-universitat-frankfurt-am-main": {
     "lat": 50.1255948,
@@ -146,6 +254,10 @@
   "villa-102-der-kfw-stiftung": {
     "lat": 50.1196999,
     "lng": 8.6582463
+  },
+  "weltkulturen-museum": {
+    "lat": 50.1057385,
+    "lng": 8.6793625
   },
   "zentralbibliothek": {
     "lat": 50.1131502,

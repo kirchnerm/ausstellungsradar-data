@@ -1,21 +1,33 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-24T06:36:29.484Z",
+  "generatedAt": "2026-12-29T06:48:08.401Z",
   "venues": {
     "42-43-und-44-stock-des-trianon-hochhauses": {
       "name": "42., 43. und 44. Stock des Trianon-Hochhauses",
       "id": "42-43-und-44-stock-des-trianon-hochhauses",
       "type": "A"
     },
+    "archaologisches-museum-frankfurt": {
+      "name": "Archäologisches Museum Frankfurt",
+      "street": "Karmelitergasse 1",
+      "zip": "60311",
+      "city": "Frankfurt am Main",
+      "phone": "+49 (0)69 212 35896",
+      "website": "https://archaeologisches-museum-frankfurt.de",
+      "id": "archaologisches-museum-frankfurt",
+      "type": "M",
+      "lat": 50.1091322,
+      "lng": 8.6781075
+    },
     "arte-giani": {
       "name": "Arte Giani",
       "street": "Taunusanlage 18",
       "zip": "60325",
       "city": "Frankfurt am Main",
-      "phone": "+49 (0) 69 97583788",
-      "website": "http://www.artegiani.com",
       "type": "G",
       "id": "arte-giani",
+      "phone": "+49 (0) 69 97583788",
+      "website": "http://www.artegiani.com",
       "lat": 50.1150154,
       "lng": 8.6683448
     },
@@ -64,6 +76,67 @@
         ],
         []
       ]
+    },
+    "bibelhaus-erlebnismuseum": {
+      "name": "Bibelhaus ErlebnisMuseum",
+      "street": "Metzlerstraße 19",
+      "zip": "60594",
+      "city": "Frankfurt am Main",
+      "phone": "+49 (0)69 66 42 65 25",
+      "website": "http://www.bibelhaus-frankfurt.de",
+      "id": "bibelhaus-erlebnismuseum",
+      "type": "M",
+      "lat": 50.1053266,
+      "lng": 8.6816802,
+      "hours": [
+        [],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "14:00",
+            "18:00"
+          ]
+        ]
+      ]
+    },
+    "bode-galerie": {
+      "name": "Bode Galerie",
+      "street": "Gutleutstraße 16",
+      "zip": "60329",
+      "city": "Frankfurt am Main",
+      "id": "bode-galerie",
+      "type": "G",
+      "lat": 50.1075479,
+      "lng": 8.6710642
     },
     "caricatura-museum": {
       "name": "Caricatura Museum",
@@ -157,17 +230,282 @@
         []
       ]
     },
+    "deutsche-borse-photography-foundation": {
+      "name": "Deutsche Börse Photography Foundation",
+      "street": "Mergenthalerallee 61",
+      "zip": "65760",
+      "city": "Eschborn",
+      "type": "A",
+      "id": "deutsche-borse-photography-foundation",
+      "lat": 50.1359276,
+      "lng": 8.5696832
+    },
+    "deutsches-architekturmuseum": {
+      "name": "Deutsches Architekturmuseum",
+      "street": "Schaumainkai 43",
+      "zip": "60596",
+      "city": "Frankfurt am Main",
+      "phone": "+49 (0)69 212 38844",
+      "website": "https://www.dam-online.de",
+      "id": "deutsches-architekturmuseum",
+      "type": "M",
+      "lat": 50.1048698,
+      "lng": 8.6773785,
+      "hours": [
+        [],
+        [
+          [
+            "11:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "18:00"
+          ]
+        ]
+      ]
+    },
+    "deutsches-ledermuseum": {
+      "name": "Deutsches Ledermuseum",
+      "street": "Frankfurter Straße 86",
+      "zip": "63067",
+      "city": "Offenbach",
+      "phone": "+49 (0)69 82 97 980",
+      "website": "https://www.ledermuseum.de/",
+      "id": "deutsches-ledermuseum",
+      "type": "M",
+      "lat": 50.1033762,
+      "lng": 8.7550054,
+      "hours": [
+        [],
+        [],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "18:00"
+          ]
+        ]
+      ]
+    },
+    "deutsches-romantik-museum": {
+      "name": "Deutsches Romantik-Museum",
+      "street": "Großer Hirschgraben 19-21",
+      "zip": "60311",
+      "city": "Frankfurt am Main",
+      "phone": "+49 (0)69 138 800",
+      "website": "https://deutsches-romantik-museum.de/",
+      "id": "deutsches-romantik-museum",
+      "type": "M",
+      "lat": 50.1111224,
+      "lng": 8.6777476,
+      "hours": [
+        [
+          [
+            "10:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "18:00"
+          ]
+        ]
+      ]
+    },
+    "dff-deutsches-filminstitut-filmmuseum": {
+      "name": "DFF – Deutsches Filminstitut & Filmmuseum",
+      "street": "Schaumainkai 41",
+      "zip": "60596",
+      "city": "Frankfurt am Main",
+      "phone": "+49 (0)69 961 220 0",
+      "website": "https://www.dff.film/",
+      "id": "dff-deutsches-filminstitut-filmmuseum",
+      "type": "M",
+      "lat": 50.1050639,
+      "lng": 8.6776864,
+      "hours": [
+        [],
+        [
+          [
+            "10:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "18:00"
+          ]
+        ]
+      ]
+    },
     "die-galerie": {
       "name": "DIE GALERIE",
       "street": "Grüneburgweg 123",
       "zip": "60323",
       "city": "Frankfurt am Main",
-      "phone": "+49 (0) 69 9714710",
-      "website": "http://www.die-galerie.com",
       "id": "die-galerie",
       "type": "G",
+      "phone": "+49 (0) 69 9714710",
+      "website": "http://www.die-galerie.com",
       "lat": 50.1229823,
       "lng": 8.6616445
+    },
+    "dommuseum-frankfurt": {
+      "name": "Dommuseum Frankfurt",
+      "street": "Domplatz 1",
+      "zip": "60311",
+      "city": "Frankfurt am Main",
+      "phone": "+49 (0)69 8008 7182 90",
+      "website": "https://dommuseum-frankfurt.de/",
+      "id": "dommuseum-frankfurt",
+      "type": "M",
+      "lat": 50.1106666,
+      "lng": 8.6853436,
+      "hours": [
+        [],
+        [
+          [
+            "11:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "17:00"
+          ]
+        ]
+      ]
     },
     "fotografie-forum-frankfurt": {
       "name": "Fotografie Forum Frankfurt",
@@ -276,10 +614,10 @@
       "street": "Arndtstraße 12",
       "zip": "60325",
       "city": "Frankfurt am Main",
-      "phone": "+49 (0) 69 746752",
-      "website": "http://www.div-web.de",
       "id": "frankfurter-westend-galerie",
       "type": "G",
+      "phone": "+49 (0) 69 746752",
+      "website": "http://www.div-web.de",
       "lat": 50.1147963,
       "lng": 8.6591251,
       "hours": [
@@ -321,15 +659,35 @@
         []
       ]
     },
+    "galerie-3ap": {
+      "name": "Galerie 3AP",
+      "street": "Brückenstraße 76",
+      "zip": "60594",
+      "city": "Frankfurt am Main",
+      "id": "galerie-3ap",
+      "type": "G",
+      "lat": 50.1022878,
+      "lng": 8.6863168
+    },
+    "galerie-anita-beckers": {
+      "name": "Galerie Anita Beckers",
+      "street": "Braubachstraße 9",
+      "zip": "60311",
+      "city": "Frankfurt am Main",
+      "id": "galerie-anita-beckers",
+      "type": "G",
+      "lat": 50.1116161,
+      "lng": 8.6849545
+    },
     "galerie-barbara-von-stechow": {
       "name": "Galerie Barbara von Stechow",
       "street": "Feldbergstraße 28",
       "zip": "60323",
       "city": "Frankfurt am Main",
-      "phone": "+49 (0) 69 722244",
-      "website": "http://www.galerie-von-stechow.com",
       "id": "galerie-barbara-von-stechow",
       "type": "G",
+      "phone": "+49 (0) 69 722244",
+      "website": "http://www.galerie-von-stechow.com",
       "lat": 50.1222355,
       "lng": 8.661815,
       "hours": [
@@ -372,10 +730,10 @@
       "street": "Schäfergasse 46B",
       "zip": "60313",
       "city": "Frankfurt am Main",
-      "phone": "+49 (0) 69 29924670",
-      "website": "http://www.galerie-graesslin.de",
       "id": "galerie-barbel-grasslin",
       "type": "G",
+      "phone": "+49 (0) 69 29924670",
+      "website": "http://www.galerie-graesslin.de",
       "lat": 50.1159314,
       "lng": 8.6852415
     },
@@ -413,15 +771,25 @@
         []
       ]
     },
+    "galerie-greulich": {
+      "name": "Galerie Greulich",
+      "street": "Fahrgasse 22",
+      "zip": "60311",
+      "city": "Frankfurt am Main",
+      "id": "galerie-greulich",
+      "type": "G",
+      "lat": 50.1119717,
+      "lng": 8.6863004
+    },
     "galerie-hanna-bekker-vom-rath": {
       "name": "GALERIE HANNA BEKKER VOM RATH",
       "street": "Braubachstraße 12",
       "zip": "60311",
       "city": "Frankfurt am Main",
-      "phone": "+49 (0) 69 281085",
-      "website": "http://www.galeriehannabekkervomrath.de",
       "id": "galerie-hanna-bekker-vom-rath",
       "type": "G",
+      "phone": "+49 (0) 69 281085",
+      "website": "http://www.galeriehannabekkervomrath.de",
       "lat": 50.1116508,
       "lng": 8.6840447
     },
@@ -511,10 +879,10 @@
       "street": "Fahrgasse 15",
       "zip": "60311",
       "city": "Frankfurt am Main",
-      "phone": "+49 (0) 69 92039971",
-      "website": "http://www.galerieleuenroth.de",
       "id": "galerie-leuenroth",
       "type": "G",
+      "phone": "+49 (0) 69 92039971",
+      "website": "http://www.galerieleuenroth.de",
       "lat": 50.1107231,
       "lng": 8.6867631,
       "hours": [
@@ -546,6 +914,16 @@
         ],
         []
       ]
+    },
+    "galerie-maurer": {
+      "name": "Galerie Maurer",
+      "street": "Fahrgasse 5",
+      "zip": "60311",
+      "city": "Frankfurt am Main",
+      "id": "galerie-maurer",
+      "type": "G",
+      "lat": 50.1100716,
+      "lng": 8.6872636
     },
     "galerie-perpetuel": {
       "name": "Galerie Perpétuel",
@@ -584,6 +962,57 @@
           ]
         ],
         []
+      ]
+    },
+    "haus-der-stadtgeschichte-offenbach-am-main": {
+      "name": "Haus der Stadtgeschichte Offenbach am Main",
+      "street": "Herrnstraße 61",
+      "zip": "63065",
+      "city": "Offenbach",
+      "phone": "+49 (0)69 8065 2446",
+      "website": "http://www.haus-der-stadtgeschichte.de",
+      "id": "haus-der-stadtgeschichte-offenbach-am-main",
+      "type": "M",
+      "lat": 50.1083052,
+      "lng": 8.7615779,
+      "hours": [
+        [],
+        [
+          [
+            "13:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "13:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "14:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "13:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "18:00"
+          ]
+        ]
       ]
     },
     "heussenstamm-stiftung": {
@@ -627,15 +1056,39 @@
         []
       ]
     },
+    "historisches-museum-frankfurt": {
+      "name": "Historisches Museum Frankfurt",
+      "street": "Saalhof 1",
+      "zip": "60311",
+      "city": "Frankfurt am Main",
+      "phone": "+49 (0)69 212 35599",
+      "website": "https://www.historisches-museum-frankfurt.de/",
+      "id": "historisches-museum-frankfurt",
+      "type": "M",
+      "lat": 50.1097568,
+      "lng": 8.6826385
+    },
+    "institut-fur-stadtgeschichte": {
+      "name": "Institut für Stadtgeschichte",
+      "street": "Münzgasse 9",
+      "zip": "60311",
+      "city": "Frankfurt am Main",
+      "phone": "+49 (0)69 212 38425",
+      "website": "https://www.stadtgeschichte-ffm.de/",
+      "id": "institut-fur-stadtgeschichte",
+      "type": "M",
+      "lat": 50.1094099,
+      "lng": 8.6781545
+    },
     "jacky-strenz-galerie": {
       "name": "Jacky Strenz Galerie",
       "street": "Kurt-Schumacher-Straße 2",
       "zip": "60311",
       "city": "Frankfurt am Main",
-      "phone": "+49 (0) 69 21999870",
-      "website": "http://jackystrenz.com/",
       "id": "jacky-strenz-galerie",
       "type": "G",
+      "phone": "+49 (0) 69 21999870",
+      "website": "http://jackystrenz.com/",
       "lat": 50.1098662,
       "lng": 8.6881719,
       "hours": [
@@ -730,6 +1183,108 @@
         []
       ]
     },
+    "judisches-museum-frankfurt": {
+      "name": "Jüdisches Museum Frankfurt",
+      "street": "Bertha-Pappenheim-Platz 1",
+      "zip": "60311",
+      "city": "Frankfurt am Main",
+      "phone": "+49 (0)69 212 35000",
+      "website": "https://www.juedischesmuseum.de/",
+      "id": "judisches-museum-frankfurt",
+      "type": "M",
+      "lat": 50.1072204,
+      "lng": 8.6744759,
+      "hours": [
+        [],
+        [
+          [
+            "10:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "18:00"
+          ]
+        ]
+      ]
+    },
+    "junges-museum-frankfurt": {
+      "name": "Junges Museum Frankfurt",
+      "street": "Saalhof 1",
+      "zip": "60311",
+      "city": "Frankfurt am Main",
+      "phone": "+49 (0)69 212 35154",
+      "website": "https://junges-museum-frankfurt.de/",
+      "id": "junges-museum-frankfurt",
+      "type": "M",
+      "lat": 50.1097568,
+      "lng": 8.6826385,
+      "hours": [
+        [],
+        [
+          [
+            "11:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "18:00"
+          ]
+        ]
+      ]
+    },
     "kai-middendorff-galerie": {
       "name": "KAI MIDDENDORFF GALERIE",
       "street": "Niddastraße 84",
@@ -769,6 +1324,57 @@
           ]
         ],
         []
+      ]
+    },
+    "klingspor-museum": {
+      "name": "Klingspor Museum",
+      "street": "Herrnstraße 80",
+      "zip": "63065",
+      "city": "Offenbach",
+      "phone": "+49 (0)69 80 65 21 64",
+      "website": "http://www.klingspormuseum.de",
+      "id": "klingspor-museum",
+      "type": "M",
+      "lat": 50.107786,
+      "lng": 8.7611609,
+      "hours": [
+        [],
+        [
+          [
+            "13:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "13:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "13:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "14:00",
+            "21:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "18:00"
+          ]
+        ]
       ]
     },
     "kunstkulturkirche-allerheiligen-forum-fur-moderne-kunst-und-neue-musik": {
@@ -878,6 +1484,159 @@
         ]
       ]
     },
+    "momem-museum-of-modern-electronic-music": {
+      "name": "MOMEM – Museum of Modern Electronic Music",
+      "street": "An der Hauptwache 15",
+      "zip": "60313",
+      "city": "Frankfurt am Main",
+      "phone": "+49 (0)69 20 975 899 0",
+      "website": "https://momem.org/",
+      "id": "momem-museum-of-modern-electronic-music",
+      "type": "M",
+      "lat": 50.1134919,
+      "lng": 8.6787335,
+      "hours": [
+        [],
+        [
+          [
+            "13:00",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "13:00",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "13:00",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "13:00",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "13:00",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "13:00",
+            "19:00"
+          ]
+        ]
+      ]
+    },
+    "museum-angewandte-kunst": {
+      "name": "Museum Angewandte Kunst",
+      "street": "Schaumainkai 17",
+      "zip": "60594",
+      "city": "Frankfurt am Main",
+      "phone": "+49 (0)69 212 34037",
+      "website": "https://www.museumangewandtekunst.de/",
+      "id": "museum-angewandte-kunst",
+      "type": "M",
+      "lat": 50.1062658,
+      "lng": 8.6809469,
+      "hours": [
+        [],
+        [
+          [
+            "10:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "18:00"
+          ]
+        ]
+      ]
+    },
+    "museum-fur-kommunikation-frankfurt": {
+      "name": "Museum für Kommunikation Frankfurt",
+      "street": "Schaumainkai 53",
+      "zip": "60596",
+      "city": "Frankfurt am Main",
+      "phone": "+49 (0)69 60600",
+      "website": "https://www.mfk-frankfurt.de/",
+      "id": "museum-fur-kommunikation-frankfurt",
+      "type": "M",
+      "lat": 50.1044852,
+      "lng": 8.6761852,
+      "hours": [
+        [],
+        [
+          [
+            "10:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "18:00"
+          ]
+        ]
+      ]
+    },
     "museum-giersch-der-goethe-universitat": {
       "name": "Museum Giersch der Goethe-Universität",
       "street": "Schaumainkai (Museumsufer) 83",
@@ -913,6 +1672,57 @@
           [
             "10:00",
             "18:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "10:00",
+            "18:00"
+          ]
+        ]
+      ]
+    },
+    "museum-sinclair-haus-bad-homburg": {
+      "name": "Museum Sinclair-Haus Bad Homburg",
+      "street": "Löwengasse 15",
+      "zip": "61348",
+      "city": "Bad Homburg",
+      "phone": "+49 (0)6172 5950 500",
+      "website": "https://www.museum-sinclair-haus.de/",
+      "id": "museum-sinclair-haus-bad-homburg",
+      "type": "M",
+      "lat": 50.2272258,
+      "lng": 8.6118779,
+      "hours": [
+        [],
+        [
+          [
+            "14:00",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "14:00",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "14:00",
+            "19:00"
+          ]
+        ],
+        [
+          [
+            "14:00",
+            "19:00"
           ]
         ],
         [
@@ -982,8 +1792,13 @@
     },
     "schierke-seinecke": {
       "name": "Schierke Seinecke",
+      "street": "Petersstraße 2",
+      "zip": "60313",
+      "city": "Frankfurt am Main",
+      "type": "G",
       "id": "schierke-seinecke",
-      "type": "A"
+      "lat": 50.118511,
+      "lng": 8.685752
     },
     "schirn-kunsthalle-frankfurt": {
       "name": "Schirn Kunsthalle Frankfurt",
@@ -1038,10 +1853,10 @@
     },
     "schlieder-contemporary": {
       "name": "Schlieder Contemporary",
-      "type": "G",
       "street": "Berliner Straße 32",
       "zip": "60311",
       "city": "Frankfurt am Main",
+      "type": "G",
       "website": "https://www.schliedercontemporary.com",
       "id": "schlieder-contemporary",
       "lat": 50.112077,
@@ -1074,6 +1889,72 @@
         ],
         [],
         []
+      ]
+    },
+    "schugar-rotariu": {
+      "name": "Schugar Rotariu",
+      "street": "Weckmarkt 3",
+      "zip": "60311",
+      "city": "Frankfurt am Main",
+      "id": "schugar-rotariu",
+      "type": "G",
+      "lat": 50.1104038,
+      "lng": 8.6867294
+    },
+    "senckenberg-naturmuseum": {
+      "name": "Senckenberg Naturmuseum",
+      "street": "Senckenberganlage 25",
+      "zip": "60325",
+      "city": "Frankfurt am Main",
+      "phone": "+49 (0)69 75 42 0",
+      "website": "https://museumfrankfurt.senckenberg.de/de/",
+      "id": "senckenberg-naturmuseum",
+      "type": "M",
+      "lat": 50.1175421,
+      "lng": 8.6516651,
+      "hours": [
+        [
+          [
+            "09:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "17:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "09:00",
+            "18:00"
+          ]
+        ]
       ]
     },
     "stadel-museum": {
@@ -1122,6 +2003,57 @@
         [
           [
             "10:00",
+            "18:00"
+          ]
+        ]
+      ]
+    },
+    "struwwelpeter-museum": {
+      "name": "Struwwelpeter Museum",
+      "street": "Hinter dem Lämmchen 2-4",
+      "zip": "60311",
+      "city": "Frankfurt am Main",
+      "phone": "+49 (0)69 94 94 767 400",
+      "website": "https://www.struwwelpeter-museum.de/",
+      "id": "struwwelpeter-museum",
+      "type": "M",
+      "lat": 50.1110046,
+      "lng": 8.6837406,
+      "hours": [
+        [],
+        [
+          [
+            "11:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
             "18:00"
           ]
         ]
@@ -1213,6 +2145,52 @@
         [
           [
             "12:00",
+            "18:00"
+          ]
+        ]
+      ]
+    },
+    "weltkulturen-museum": {
+      "name": "Weltkulturen Museum",
+      "street": "Schaumainkai 29-37",
+      "zip": "60594",
+      "city": "Frankfurt am Main",
+      "phone": "+49 (0)69 212 31510",
+      "website": "https://www.weltkulturenmuseum.de/",
+      "id": "weltkulturen-museum",
+      "type": "M",
+      "lat": 50.1057385,
+      "lng": 8.6793625,
+      "hours": [
+        [],
+        [],
+        [
+          [
+            "11:00",
+            "20:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
+            "18:00"
+          ]
+        ],
+        [
+          [
+            "11:00",
             "18:00"
           ]
         ]
@@ -1397,6 +2375,25 @@
       "firstSeen": "2026-12-11"
     },
     {
+      "id": "gf-6b114cfac00e7964f4edd5ec",
+      "title": "Philipp Kummer – Something to look at",
+      "start": "2026-12-04",
+      "end": "2027-01-09",
+      "venueId": "galerie-greulich",
+      "teaser": "Philipp Kummer hat ein neues Werkzeug im Atelier: einen Styroporschneider. Was es mit der Ausstellung zu tun hat, verrät nur ein Besuch. „Something to look at“, die sechste Einzelausstellung des Leipziger Malers in der Galerie Greulich, zeigt neue …",
+      "paragraphs": [
+        "Philipp Kummer hat ein neues Werkzeug im Atelier: einen Styroporschneider. Was es mit der Ausstellung zu tun hat, verrät nur ein Besuch. „Something to look at“, die sechste Einzelausstellung des Leipziger Malers in der Galerie Greulich, zeigt neue Gemälde und kleine Plastiken. Der Titel ist wörtlich gemeint: Kummers Bilder wollen lange angeschaut werden. Schon frühere Ausstellungstitel wie „sitting by the lake saving insects“ (2022) lesen sich wie Bildbeschreibungen.",
+        "In seinen Gemälden sitzen Wesen herum, rasten oder tun etwas, das sich nicht ganz erschließt. „simpel“ (2026) zeigt eine maskierte Figur in einem von Wolken durchzogenen Raum, umgeben von Farbflächen, die nichts Bestimmtes abbilden. Dreimal taucht, wie im Comic, das Wort „simpel“ im Bild auf. Geheimnis und Wortwitz liegen bei Kummer nah beieinander. Er malt intuitiv und hält eher ein Gefühl fest als eine Geschichte.",
+        "Seine Malerei dehnt er gern in den Raum aus. Auch diesmal wird sich die Galerie verändern; was genau entsteht, entscheidet sich erst beim Aufbau. Kummer, 1979 in Dresden geboren, war Meisterschüler von Ralph Fleck in Nürnberg. Er ist zur Eröffnung am Freitag, 4. Dezember 2026, ab 19 Uhr anwesend."
+      ],
+      "image": {
+        "thumb": "images/gf-6b114cfac00e7964f4edd5ec-3100c537e5-thumb.jpg",
+        "full": "images/gf-6b114cfac00e7964f4edd5ec-3100c537e5-full.jpg"
+      },
+      "sourceUrl": "https://www.frankfurtexperience.art/kalender/philipp-kummer-something-to-look-at",
+      "firstSeen": "2026-12-29"
+    },
+    {
       "id": "kf-104873",
       "title": "AMEL BASHIER. ESSENCE OF LIFE",
       "start": "2026-09-12",
@@ -1432,6 +2429,24 @@
       },
       "sourceUrl": "https://www.kultur-frankfurt.de/portal/de/startseite/22AnnaHulacovc3a122vom1.Oktober2026bis10.Januar2027inderSCHIRNKUNSTHALLEFRANKFURT/7/1277/104788/mod291-seite2-details1/1159.aspx",
       "firstSeen": "2026-12-05"
+    },
+    {
+      "id": "mu-den-faden-aufnehmen-perspektiven-aus-dem-deutschen-ledermuseum",
+      "title": "DEN FADEN AUFNEHMEN. Perspektiven aus dem Deutschen Ledermuseum",
+      "start": "2026-11-08",
+      "end": "2027-01-10",
+      "venueId": "deutsches-ledermuseum",
+      "teaser": "Mit der Ausstellung präsentiert das Deutsche Ledermuseum die Ergebnisse des Projekts \"STIMMEN DER VIELFALT: Kulturen im Dialog\", das im Rahmen der World Design Capital Frankfurt RheinMain 2026 (WDC 2026) realisiert wurde. In partizipativen Workshops …",
+      "paragraphs": [
+        "Mit der Ausstellung präsentiert das Deutsche Ledermuseum die Ergebnisse des Projekts \"STIMMEN DER VIELFALT: Kulturen im Dialog\", das im Rahmen der World Design Capital Frankfurt RheinMain 2026 (WDC 2026) realisiert wurde. In partizipativen Workshops setzten sich 19 Personen unterschiedlicher Herkunft, Generationen und Erfahrungen kreativ mit Sammlungsobjekten des Museums auseinander. Dabei entstanden Zeichnungen, Malereien, Objekte, eine Performance und Videoarbeiten, die persönliche Geschichten, Erinnerungen und Sichtweisen mit den Exponaten verknüpfen. Die Ausstellung macht die vielfältigen Zugänge sichtbar und eröffnet neue Perspektiven auf die Sammlung. Das mehrsprachige Begleit-Booklet zur Ausstellung dokumentiert diesen Ansatz."
+      ],
+      "image": {
+        "thumb": "images/mu-den-faden-aufnehmen-perspektiven-aus-dem-deutschen-ledermuseum-6bf89a69aa-thumb.jpg",
+        "full": "images/mu-den-faden-aufnehmen-perspektiven-aus-dem-deutschen-ledermuseum-6bf89a69aa-full.jpg",
+        "credit": "Workshop \"Stimmen der Vielfalt\" © Verena Freyschmidt"
+      },
+      "sourceUrl": "https://www.museumsufer.de/de/ausstellungen-und-veranstaltungen/ausstellungen/den-faden-aufnehmen-perspektiven-aus-dem-deutschen-ledermuseum/",
+      "firstSeen": "2026-12-29"
     },
     {
       "id": "kf-93686",
@@ -1471,6 +2486,40 @@
       "firstSeen": "2026-12-05"
     },
     {
+      "id": "gf-6b11433774bf695ace160af3",
+      "title": "Group Exhibition",
+      "start": "2026-11-28",
+      "end": "2027-01-16",
+      "venueId": "galerie-3ap",
+      "teaser": "An oyster cannot read. We can, and we do it constantly: we read images, spaces, faces, and the world around us. The exhibition takes Aram Saroyan’s one-word poem An Oyster Can’t Read This as its starting point, establishing a curatorial framework in …",
+      "paragraphs": [
+        "An oyster cannot read. We can, and we do it constantly: we read images, spaces, faces, and the world around us. The exhibition takes Aram Saroyan’s one-word poem An Oyster Can’t Read This as its starting point, establishing a curatorial framework in which artists from Galerie 3AP’s programme engage, in very different ways, with language, material, memory, and image-making."
+      ],
+      "image": {
+        "thumb": "images/gf-6b11433774bf695ace160af3-5a20be1467-thumb.jpg",
+        "full": "images/gf-6b11433774bf695ace160af3-5a20be1467-full.jpg"
+      },
+      "sourceUrl": "https://www.frankfurtexperience.art/kalender/galerie-baerbel-graesslin-3p4jg",
+      "firstSeen": "2026-12-29"
+    },
+    {
+      "id": "gf-6b000a661d0bd1466586ad9b",
+      "title": "Megan Dominescu – Who Am I To Say What’s Real",
+      "start": "2026-11-20",
+      "end": "2027-01-16",
+      "venueId": "schugar-rotariu",
+      "teaser": "Megan Dominescu (b. 1997) presents her latest solo exhibition at Galerie Schugar Rotariu, Who Am I To Say What’s Real, which approaches the increasingly uncertain relationship between identity, technology, and reality with her characteristic …",
+      "paragraphs": [
+        "Megan Dominescu (b. 1997) presents her latest solo exhibition at Galerie Schugar Rotariu, Who Am I To Say What’s Real, which approaches the increasingly uncertain relationship between identity, technology, and reality with her characteristic irreverence and sharp, humoristic sense of the absurd. Megan’s new works challenge the idea of who gets to decide what is real, and how much we can trust our own judgement in a rapidly changing global environment. Working with textiles, Megan builds parallel worlds of hand-woven narratives that focus on social topics and problems, but always with her unique, humorous approach and signature colorful style. The show opens in Frankfurt on November 20th."
+      ],
+      "image": {
+        "thumb": "images/gf-6b000a661d0bd1466586ad9b-8219078285-thumb.jpg",
+        "full": "images/gf-6b000a661d0bd1466586ad9b-8219078285-full.jpg"
+      },
+      "sourceUrl": "https://www.frankfurtexperience.art/kalender/frankfurter-westend-galerie-39scc-p8d3w-7ce9c",
+      "firstSeen": "2026-12-29"
+    },
+    {
       "id": "kf-85167",
       "title": "Papierarbeiten und Keramik",
       "start": "2026-12-01",
@@ -1488,6 +2537,43 @@
       },
       "sourceUrl": "https://www.kultur-frankfurt.de/portal/de/startseite/22PapierarbeitenundKeramik22vom1.Dezember2026bis16.Januar2027inderGalerieFriedrichMueller-JapanArt/7/1277/85167/mod291-seite2-details1/1159.aspx",
       "firstSeen": "2026-12-05"
+    },
+    {
+      "id": "gf-6af470a111926e36ae36843b",
+      "title": "Rubica von Streng – Gardens of Tomorrow",
+      "start": "2026-11-21",
+      "end": "2027-01-16",
+      "venueId": "bode-galerie",
+      "teaser": "In der Ausstellung „Gardens of Tomorrow“ präsentiert die Bode Galerie in Frankfurt aktuelle Arbeiten von Rubica von Streng aus ihrem Werkzyklus Seasons of PortLand. Gezeigt werden sowohl Gemälde als auch Arbeiten auf Papier, in denen sich die …",
+      "paragraphs": [
+        "In der Ausstellung „Gardens of Tomorrow“ präsentiert die Bode Galerie in Frankfurt aktuelle Arbeiten von Rubica von Streng aus ihrem Werkzyklus Seasons of PortLand. Gezeigt werden sowohl Gemälde als auch Arbeiten auf Papier, in denen sich die Künstlerin mit den grundlegenden Prozessen von Wandel, Wachstum und Vergänglichkeit auseinandersetzt. Der Garten wird dabei zum Sinnbild einer Welt in stetiger Veränderung, in der Werden und Vergehen untrennbar miteinander verbunden sind. Zwischen organischen Formen, vielschichtigen Farbkompositionen und abstrakten Bildräumen entwickelt von Streng eine künstlerische Vorstellung von Natur und Zukunft, die nicht als festgelegter Zustand, sondern als offener Prozess verstanden wird.",
+        "Die Vernissage findet am 21.11.26 ab 19 Uhr in der Gutleutstraße 16 statt."
+      ],
+      "image": {
+        "thumb": "images/gf-6af470a111926e36ae36843b-15d2352fba-thumb.jpg",
+        "full": "images/gf-6af470a111926e36ae36843b-15d2352fba-full.jpg"
+      },
+      "sourceUrl": "https://www.frankfurtexperience.art/kalender/frankfurter-westend-galerie-39scc-p8d3w",
+      "firstSeen": "2026-12-29"
+    },
+    {
+      "id": "mu-beyond-paper-plane-mehr-als-flaches-papier-aussergewoehnliche-bilderbuchkunst-aus-tschechien",
+      "title": "Beyond Paper Plane. Mehr als flaches Papier. Außergewöhnliche Bilderbuchkunst aus Tschechien",
+      "start": "2026-09-17",
+      "end": "2027-01-17",
+      "venueId": "struwwelpeter-museum",
+      "teaser": "Die Ausstellung präsentiert die Vielfalt der tschechischen Kinderbuchszene. Sie versteht das Kinderbuch nicht als flache bedruckte Seite, sondern als Raum, Objekt und Erlebnis. Die Ausstellung versammelt Bücher und Prototypen, die sich zwischen …",
+      "paragraphs": [
+        "Die Ausstellung präsentiert die Vielfalt der tschechischen Kinderbuchszene. Sie versteht das Kinderbuch nicht als flache bedruckte Seite, sondern als Raum, Objekt und Erlebnis. Die Ausstellung versammelt Bücher und Prototypen, die sich zwischen Kunstwerk, Designobjekt, Leseerlebnis und Spiel bewegen. Besucher:innen begegnen filigranen Papierarchitekturen, textilen Illustrationen, optischen Illusionen, Pop-up-Welten und interaktiven Büchern, die zum Zeichnen, Rätseln oder digitalen Erkunden einladen.",
+        "„Beyond Paper Plane“ zeigt, wie radikal, experimentell und überraschend zeitgenössische tschechische Bilderbuchkunst heute ist. Kuratiert von Emma Hanzlíková und gestaltet vom Designstudio OKOLO, präsentiert die Ausstellung außergewöhnliche Werke tschechischer Illustrator:innen und Künstler:innen, die das Medium Buch weit über seine klassischen Grenzen hinausdenken. Entwickelt wurde das Projekt von den Tschechischen Zentren. Tschechien ist im Oktober 2026 das Gastland der Buchmesse."
+      ],
+      "image": {
+        "thumb": "images/mu-beyond-paper-plane-mehr-als-flaches-papier-aussergewoehnliche-bilderbuchkunst-aus-tschechien-99185ad855-thumb.jpg",
+        "full": "images/mu-beyond-paper-plane-mehr-als-flaches-papier-aussergewoehnliche-bilderbuchkunst-aus-tschechien-99185ad855-full.jpg",
+        "credit": "© David Böhm & Jiří Franta: Eine Stadt für alle"
+      },
+      "sourceUrl": "https://www.museumsufer.de/de/ausstellungen-und-veranstaltungen/ausstellungen/beyond-paper-plane-mehr-als-flaches-papier-aussergewoehnliche-bilderbuchkunst-aus-tschechien/",
+      "firstSeen": "2026-12-29"
     },
     {
       "id": "kf-104388",
@@ -1541,8 +2627,53 @@
         "Do-Sa: 15-18 Uhr",
         "Schierke Seinecke Petersstr. 2 60313 Frankfurt am Main [email protected] +49 173 3135212"
       ],
+      "image": {
+        "thumb": "images/kf-80777-059e49053e-thumb.jpg",
+        "full": "images/kf-80777-059e49053e-full.jpg"
+      },
       "sourceUrl": "https://www.kultur-frankfurt.de/portal/de/startseite/22GarySchlingheider3aBLACKMETAL22vom4.Dezember2026bis17.Januar2027beiSchierkeSeinecke/7/1277/80777/mod291-seite2-details1/1159.aspx",
       "firstSeen": "2026-12-16"
+    },
+    {
+      "id": "mu-gendervarianten-digital",
+      "title": "Gendervarianten digital",
+      "start": "2026-05-29",
+      "end": "2027-01-17",
+      "venueId": "bibelhaus-erlebnismuseum",
+      "teaser": "Eine Ausstellung mit Ergebnissen eines interdisziplinären Projektes der Universität Rostock, der University for Applied Science Wismar und der Evangelischen Hochschule Hessen",
+      "paragraphs": [
+        "Eine Ausstellung mit Ergebnissen eines interdisziplinären Projektes der Universität Rostock, der University for Applied Science Wismar und der Evangelischen Hochschule Hessen",
+        "Forschende decken „Gender-Bias“ auf - eine wachsenede Voreingenommenheit im Bezug auf das Verhältnis der Geschlechter, das sich im Laufe der Jahrhunderte in Manuskripten des Neuen Testaments nachweisen lässt. Sie zeigen, wie die Apostelin Junia im Laufe der Zeit zum Apostel Junias wird. In verschiedenen Handschriften wird auch die Gemeindevorsteherin Nympha später zum Mann. Ein „Textvarianten-Explorer“ hilft dabei, Frauen und Männer zu finden, die in bestimmten Abschriften des Neuen Testaments ausgelassen, eingefügt, nachgeordnet oder anderweitig verändert werden."
+      ],
+      "image": {
+        "thumb": "images/mu-gendervarianten-digital-07b26dd00b-thumb.jpg",
+        "full": "images/mu-gendervarianten-digital-07b26dd00b-full.jpg",
+        "credit": "Flyer \"Gendervarianten digital\" Bibelhaus ErlebnisMuseum"
+      },
+      "sourceUrl": "https://www.museumsufer.de/de/ausstellungen-und-veranstaltungen/ausstellungen/gendervarianten-digital/",
+      "firstSeen": "2026-12-29"
+    },
+    {
+      "id": "gf-6a75a90b74f99d106823ce59",
+      "title": "Jamel Shabazz. New York Vibes, Deutsche Börse Photography Foundation Prize 2026",
+      "start": "2026-09-03",
+      "end": "2027-01-17",
+      "venueId": "deutsche-borse-photography-foundation",
+      "teaser": "„Jamel Shabazz. New York Vibes“ Seit den frühen 1980er Jahren hat der amerikanische Fotograf Jamel Shabazz (*1960) alltägliche Szenen in der überwiegend afroamerikanisch geprägten Nachbarschaft seiner Heimatstadt New York festgehalten. Auf seinen …",
+      "paragraphs": [
+        "„Jamel Shabazz. New York Vibes“ Seit den frühen 1980er Jahren hat der amerikanische Fotograf Jamel Shabazz (*1960) alltägliche Szenen in der überwiegend afroamerikanisch geprägten Nachbarschaft seiner Heimatstadt New York festgehalten. Auf seinen Streifzügen durch Manhattan, die Bronx, und Brooklyn schuf er unzählige Porträts, die heute zu Ikonen ihrer Epoche zählen. Shabazz machte den Bürgersteig zu seinem Fotostudio und hielt das lebensfrohe Bild einer jungen Generation fest, die vor kreativer Energie sprühte. Dass er dabei nicht als distanzierter Beobachter wahrgenommen wurde, sondern als jemand, der Teil derselben sozialen Wirklichkeit war, zeigt sich in der intimen Atmosphäre seiner Einzel- und Gruppenporträts: Selbstbewusst blicken die Schwarzen Frauen, Männer und Kinder in Shabazz Kamera und inszenieren ohne Scheu ihre stilvollen Outfits und lässigen „Moves“.",
+        "Schon als Kind kam Shabazz mit der Welt der Fotografie in Berührung, hatte Zugang zu Familienalben, Zeitschriften und Büchern, die ihm die Bedeutung und Vielfalt des Mediums offenbarten. Mit seiner ersten Kamera schuf er als Teenager frühe Porträts seiner Freunde. Nach der Rückkehr von einem dreijährigen Militärdienst in Deutschland begann er ab 1980 systematisch die täglichen Begegnungen auf den Straßen, in Parks oder der Subway festzuhalten. Seine Fotografien dokumentieren die Entstehung der Hip-Hop-Kultur ebenso wie die Bedeutung von Freundschaft, Familie und Nachbarschaft. Entstanden sind sie in einer Zeit, in der das Leben in New York unter anderem von den Folgen des wirtschaftlichen Niedergangs, rassistischer Ungleichheit, der Crack-Epidemie und Masseninhaftierungen geprägt war. Dass hiervon die Schwarze Bevölkerung besonders betroffen war, erlebte Shabazz hautnah. Mehr als 20 Jahre arbeitete er als Vollzugsbeamter in Einrichtungen wie der Haftanstalt Rikers Island, deren Insassen überwiegend mittellos waren und von denen mehr als die Hälfte an psychischen Erkrankungen litt. Während seine Fotografien im öffentlichen Raum von Freiheit, Zugehörigkeit und jugendlicher Energie erzählen, richten seine Aufnahmen aus dem Umfeld des Strafvollzugs den Blick auf Hoffnungslosigkeit, Ausgrenzung und die oft zerstörerischen Folgen sozialer Ungleichheit. Auch hier fotografierte Shabazz mit derselben Zugewandtheit und zeigt Menschen, deren Biografien von Brüchen gezeichnet sind, ohne ihre Würde anzutasten. Mit über 60 Fotografien gewährt diese Ausstellung zum ersten Mal in Deutschland weitreichende Einblicke in Shabazz vielschichtige Perspektiven auf das Leben der afroamerikanische Communities im New York der 1980er und 1990er Jahre. Sie vereint Aufnahmen ausgelassener Momente urbaner Jugendkultur ebenso wie stille Bilder eines repressiven Institutionengefüges und stellt grundlegende Fragen nach Identität, Gemeinschaft und Gerechtigkeit. Die Ausstellung entstand in Kooperation mit der Galerie Bene Taschen und wurde von Anne-Marie Beckmann, Direktorin der Deutsche Börse Photography Foundation, kuratiert.",
+        "„Deutsche Börse Photography Foundation Prize 2026“ Zeitgleich präsentiert die Photography Foundation die Ausstellung des „Deutsche Börse Photography Foundation Prize 2026“. Er wird jährlich von der Deutsche Börse Photography Foundation gemeinsam mit der Photographers’ Gallery in London vergeben und zählt zu den renommiertesten internationalen Auszeichnungen für zeitgenössische Fotografie. Die vier Finalist*innen in diesem Jahr sind Jane Evelyn Atwood, Weronika Gęsicka, Amak Mahmoodian und Gewinner*in Rene Matić. Jane Evelyn Atwood dokumentierte über einen Zeitraum von mehr als zehn Jahren einfühlsam die Lebensrealitäten inhaftierter Frauen in Europa und den USA und setzte sich gleichzeitig für eine Verbesserung der schwierigen Haftbedingungen vor Ort ein. Rene Matić verbindet in einer installativen Präsentation alltägliche Beobachtungen mit intimen Einblicken in die eigene Community und stellt aus einer queeren, nichtweißen Perspektive Fragen nach Gemeinschaft, Zugehörigkeit, Subkultur und Klasse. Die im britischen Exil lebende iranische Künstlerin Amak Mahmoodian setzt sich mit den Träumen anderer, im Exil lebender Menschen auseinander und verbindet Fotografie, Zeichnung und Poesie zu vielschichtigen Erzählungen über Verlust, Hoffnung und Identität. Weronika Gęsicka wiederum nutzt Stockfotografie und KI-generierte Bilder, um historische Falschinformationen sichtbar zu machen und die Verlässlichkeit von Wissens- und Informationssystemen zu hinterfragen.",
+        "Die vier Projekte eröffnen unterschiedliche Perspektiven auf gesellschaftliche Themen wie Migration, Geschlechterungleichheit, Identität und den Anspruch auf Wahrheit. Die Ausstellung zeigt die ganze Vielfalt fotografischer Ausdrucksformen, deren sich die präsentierten Künstler*innen bedienen. Sie reicht von klassischen Schwarz-Weiß-Aufnahmen, kollaborativen Projekten und installativen Collagen bis hin zu KI-basierten Werken. Die Ausstellung wurde von Julia Bunnemann von der Photographers’ Gallery kuratiert. Über den Deutsche Börse Photography Foundation Prize: Der 1996 von der Photographers’ Gallery ins Leben gerufene Preis hat sich im Laufe von 30 Jahren zu einem der renommiertesten internationalen Kunstpreise entwickelt. Der Preis wird seit 2005 zusammen mit der Deutsche Börse Group verliehen. Im Jahr 2016 wurde er in Deutsche Börse Photography Foundation Prize umbenannt, nachdem die Stiftung, als gemeinnützige Organisation gegründet wurde. Die bedeutende Auszeichnung würdigt Künstler*innen für ihre Projekte, die in den vergangenen 12 Monaten einen bedeutenden Beitrag zur zeitgenössischen Fotografie geleistet haben. Jedes Jahr nominiert eine Gruppe von über 100 Fotografie-Expert*innen die aus ihrer Sicht bedeutendsten Ausstellungsprojekte oder Publikationen in Europa aus dem Vorjahr.",
+        "Eine jährlich wechselnde internationale Jury wählt aus diesen Vorschlägen vier Finalist*innen aus. Im Mai 2026 wurde Rene Matić in der Photographers’ Gallery London als Gewinner*in des renommierten und mit 30.000 Pfund dotierten Preises für das Jahr 2026 bekanntgegeben. Die diesjährige Jury setzte sich zusammen aus: Anne-Marie Beckmann (Direktorin der Deutsche Börse Photography Foundation), Shoair Mavlian (Direktorin der Photographers‘ Gallery) als stimmberechtigte Vorsitzende, Elisa Medde (Direktorin der Foto Colectania Foundation in Barcelona, Spanien; vormalige Chefredakteurin des Foam Magazine), Dr. Mark Sealy (Autograph Gallery) und Newsha Tavakolian (Fotografin und Mitglied bei Magnum Photos).",
+        "Im Rahmen des 32. Saisonstarts bietet die Deutsche Börse Photography Foundation am Samstag, den 5. September, um 11.00 Uhr und um 13.00 Uhr kostenlose Führungen an. Eine vorherige Anmeldung ist erforderlich."
+      ],
+      "image": {
+        "thumb": "images/gf-6a75a90b74f99d106823ce59-e395da2f5f-thumb.jpg",
+        "full": "images/gf-6a75a90b74f99d106823ce59-e395da2f5f-full.jpg"
+      },
+      "sourceUrl": "https://www.frankfurtexperience.art/kalender/deutsche-boerse-photography-foundation",
+      "firstSeen": "2026-12-29"
     },
     {
       "id": "kf-104658",
@@ -1584,6 +2715,24 @@
       "firstSeen": "2026-12-05"
     },
     {
+      "id": "mu-more-is-now-neue-tschechische-architektur",
+      "title": "MORE IS NOW. Neue tschechische Architektur",
+      "start": "2026-09-19",
+      "end": "2027-01-17",
+      "venueId": "deutsches-architekturmuseum",
+      "teaser": "Die Ausstellung zeitgenössischer Architektur anlässlich des Ehrengastlandauftritts Tschechiens zur Frankfurter Buchmesse 2026 wird präsentiert vom Deutschen Architekturmuseum in Zusammenarbeit mit der Nationalgalerie Prag. Sie vereint tschechische …",
+      "paragraphs": [
+        "Die Ausstellung zeitgenössischer Architektur anlässlich des Ehrengastlandauftritts Tschechiens zur Frankfurter Buchmesse 2026 wird präsentiert vom Deutschen Architekturmuseum in Zusammenarbeit mit der Nationalgalerie Prag. Sie vereint tschechische Projekte von Architektinnen und Architekten um die 40 Jahre alt. Wie interpretiert die zeitgenössische Generation aufstrebender Architekten das sprichwörtliche Paradigma „Weniger ist mehr“ angesichts neuer Technologien, Materialien, Ressourcenknappheit sowie ökologischer und gesellschaftlicher Herausforderungen neu?"
+      ],
+      "image": {
+        "thumb": "images/mu-more-is-now-neue-tschechische-architektur-50696eea57-thumb.jpg",
+        "full": "images/mu-more-is-now-neue-tschechische-architektur-50696eea57-full.jpg",
+        "credit": "Ludwig Mies van der Rohe, Villa Tugendhat, Brno, 1929–1930 Foto: David Židlický"
+      },
+      "sourceUrl": "https://www.museumsufer.de/de/ausstellungen-und-veranstaltungen/ausstellungen/more-is-now-neue-tschechische-architektur/",
+      "firstSeen": "2026-12-29"
+    },
+    {
       "id": "kf-104785",
       "title": "TONY RIZZI: WORK HARD, DON'T LIE AND TRY NOT TO HURT ANYBODY",
       "start": "2026-09-19",
@@ -1622,6 +2771,31 @@
       "firstSeen": "2026-12-05"
     },
     {
+      "id": "gf-6aeb3ea899dd432c7aaebe12",
+      "title": "Christiane Feser – Wendungen",
+      "start": "2026-11-04",
+      "end": "2027-01-23",
+      "venueId": "galerie-anita-beckers",
+      "teaser": "Photographs, which cannot themselves explain anything, are inexhaustible invitations to deduction, speculation, and fantasy. Susan Sontag, On Photography (1977)",
+      "paragraphs": [
+        "Photographs, which cannot themselves explain anything, are inexhaustible invitations to deduction, speculation, and fantasy. Susan Sontag, On Photography (1977)",
+        "Mit Wendungen präsentiert die Galerie Anita Beckers die vierte Einzelausstellung der in Frankfurt am Main lebenden Künstlerin Christiane Feser (1977 in Würzburg, DE). Nach den Ausstellungen Bedingungen (2018), Dazwischen, ein Echo (2021) und Über Flächen (2023/24) markiert Wendungen eine neue Phase in Fesers Schaffen. Im Zentrum steht mit Synonyme eine jüngst entstandene fotografische Werkserie, in der Feser ihre künstlerische Auseinandersetzung mit Wahrnehmung, Fotografie und Bildwirklichkeit um eine neue Dimension erweitert: Erstmals rückt die Farbe in den Fokus ihrer Arbeit. In Synonyme setzt sich die Künstlerin erstmals eingehend mit Farbräumen auseinander und erforscht deren Wahrnehmungspsychologie und (Raum-)Theorie.",
+        "Die Motive eröffnen Bildräume, die sich einer eindeutigen Zuordnung entziehen und zu immer neuen Schlussfolgerungen, Spekulationen und Fantasien einladen. Was zunächst an Gebirgslandschaften, samtene Draperien oder digital erzeugte Computerwelten erinnert, erweist sich bei genauerem Hinsehen als eine von der Künstlerin händisch konstruierte Bildwirklichkeit.",
+        "Feser arbeitet bewusst mit der Spannung zwischen Erkennen und Täuschen. Damit führt sie eine zentrale Frage ihres bisherigen Schaffens fort und knüpft gleichzeitig an eine grundlegende Debatte der Fototheorie an, welche die US-amerikanische Kulturtheoretikerin Susan Sontag maßgeblich geprägt hat: Was macht ein fotografisches Bild glaubwürdig? Und worauf beruht unser Vertrauen in das, was wir sehen?",
+        "Mit Blick auf die zunehmende Verbreitung digital manipulierter und künstlich generierter Bilder gewinnt diese Auseinandersetzung heute eine besondere Aktualität.",
+        "Eröffnung | Opening : Mittwoch, 04. November 2026, 18.30 Uhr",
+        "Ausstellung | Exhibition: bis 23. Januar 2027",
+        "Artist Talk: Sonntag, 22. November 2026, 15 Uhr",
+        "Midissage: Freitag, 04. Dezember 2026, 18 Uhr"
+      ],
+      "image": {
+        "thumb": "images/gf-6aeb3ea899dd432c7aaebe12-50e2f52ce6-thumb.jpg",
+        "full": "images/gf-6aeb3ea899dd432c7aaebe12-50e2f52ce6-full.jpg"
+      },
+      "sourceUrl": "https://www.frankfurtexperience.art/kalender/galerieanitabeckers-christianefeser",
+      "firstSeen": "2026-12-29"
+    },
+    {
       "id": "kf-102104",
       "title": "Eberhard Ross: a t a r a x i a",
       "start": "2026-10-23",
@@ -1638,6 +2812,24 @@
       },
       "sourceUrl": "https://www.kultur-frankfurt.de/portal/de/startseite/22EberhardRoss3aataraxia22vom23.Oktober2026bis23.Januar2027inderGalerieHeikeStrelow/7/1277/102104/mod291-seite3-details1/1159.aspx",
       "firstSeen": "2026-12-05"
+    },
+    {
+      "id": "gf-6b114b625549646be240d7a5",
+      "title": "Johannes Gervé, Joseph Stephan Wurmer – Dem Licht Raum geben",
+      "start": "2026-10-23",
+      "end": "2027-01-23",
+      "venueId": "galerie-maurer",
+      "teaser": "Das gemeinsame Thema und der Ausgangspunkt der künstlerischen Arbeit von Stephan Wurmer und Johannes Gervé ist die Natur. Stephan Wurmer formt mit der Kettensäge massive Stammstücke zu geometrischen Körpern, die er mit der Säge durch Einschnitte …",
+      "paragraphs": [
+        "Das gemeinsame Thema und der Ausgangspunkt der künstlerischen Arbeit von Stephan Wurmer und Johannes Gervé ist die Natur. Stephan Wurmer formt mit der Kettensäge massive Stammstücke zu geometrischen Körpern, die er mit der Säge durch Einschnitte öffnet. So entstehen seine Skulpturen zugleich als Körper und als lichtdurchlässige Räume. Unter dem Titel „Ordnung und Chaos“ setzt er der Klarheit der geometrischen Form eine scheinbar zufällig entstandene bewegte Formensprache entgegen, die doch eine bewusste künstlerische Entscheidung ist.",
+        "Johannes Gervé verarbeitet seine Impressionen von Natur, Landschaft, Meer und Himmel zu abstrakten Gemälden, die seine inneren Gedanken und Emotionen abbilden. In vielen lasierenden Farbschichten entstehen atmosphärische Bildräume, die gänzlich auf Horizonte oder Bildobjekte verzichten. Licht wird zum Mittelpunkt seiner Malerei und lässt Veränderungen, wie Verdichtung, Aufhellung und Verschmelzung innerhalb der Farben sichtbar werden."
+      ],
+      "image": {
+        "thumb": "images/gf-6b114b625549646be240d7a5-2a96257e22-thumb.jpg",
+        "full": "images/gf-6b114b625549646be240d7a5-2a96257e22-full.jpg"
+      },
+      "sourceUrl": "https://www.frankfurtexperience.art/kalender/johannes-gerve-joseph-stephan-wurmer-dem-licht-raum-geben",
+      "firstSeen": "2026-12-29"
     },
     {
       "id": "kf-69276",
@@ -1698,6 +2890,26 @@
       },
       "sourceUrl": "https://www.kultur-frankfurt.de/portal/de/startseite/22HOUSEOFGALLERIES22vom21.bis24.Januar2027im42.2c43.und44.StockdesTrianon-Hochhauses/7/1277/102644/mod291-seite3-details1/1159.aspx",
       "firstSeen": "2026-12-08"
+    },
+    {
+      "id": "mu-samizdat-worte-der-freiheit-in-der-tschechoslowakei-1939-1989",
+      "title": "Samizdat: Worte der Freiheit in der Tschechoslowakei 1939-1989",
+      "start": "2026-08-20",
+      "end": "2027-01-24",
+      "venueId": "museum-fur-kommunikation-frankfurt",
+      "teaser": "Die Ausstellung im Rahmen des Kulturprogramms zum Ehrengast Tschechien bei der Frankfurter Buchmesse 2026 zeigt eine Auseinandersetzung mit der Unterdrückung des freien Lebens durch Diktaturen.",
+      "paragraphs": [
+        "Die Ausstellung im Rahmen des Kulturprogramms zum Ehrengast Tschechien bei der Frankfurter Buchmesse 2026 zeigt eine Auseinandersetzung mit der Unterdrückung des freien Lebens durch Diktaturen.",
+        "Samizdat ist russisch самиздат, von сам – „selbst“ und издат – Kurzform von издательство, „Verlag“. Als Reaktion auf die strenge Zensur und die staatliche Kontrolle über alle offiziellen Publikationen in der Sowjetunion und anderen osteuropäischen Ländern während der Zeit des Kommunismus entstand Samizdat mit dem Ziel, von der Regierung nicht als systemkonform eingestufte Literatur und andere Texte heimlich zu reproduzieren und zu verbreiten.",
+        "Nachdem staatliche Zensur bereits in der Kaiserzeit und der nationalsozialistischen Besatzung in den Jahren 1939-1945 unterlaufen wurde, entwickelte sich gerade in der Tschechoslowakei in den folgenden Jahrzehnten eine gut organisierte Samizdat-Bewegung: Widerstands-Gruppen gaben ihre geheimen Zeitschriften heraus, Künstler:innen veröffentlichten unerlaubte Bücher. Auch bekannte Autor:innen wie der spätere tschechische Präsident Václav Havel waren Teil der Bewegung."
+      ],
+      "image": {
+        "thumb": "images/mu-samizdat-worte-der-freiheit-in-der-tschechoslowakei-1939-1989-0588df5d2a-thumb.jpg",
+        "full": "images/mu-samizdat-worte-der-freiheit-in-der-tschechoslowakei-1939-1989-0588df5d2a-full.jpg",
+        "credit": "Banner \"Samizdat: Worte der Freiheit in der Tschechoslowakei 1939-1989\" Museum für Kommunkation Frankfurt"
+      },
+      "sourceUrl": "https://www.museumsufer.de/de/ausstellungen-und-veranstaltungen/ausstellungen/samizdat-worte-der-freiheit-in-der-tschechoslowakei-1939-1989/",
+      "firstSeen": "2026-12-29"
     },
     {
       "id": "kf-105123",
@@ -1793,6 +3005,42 @@
       "firstSeen": "2026-12-05"
     },
     {
+      "id": "mu-die-bronzeschoenheit-aus-kladina-das-aelteste-bieropfer-in-mitteleuropa",
+      "title": "Die Bronzeschönheit aus Kladina – Das älteste Bieropfer in Mitteleuropa",
+      "start": "2026-10-05",
+      "end": "2027-01-31",
+      "venueId": "archaologisches-museum-frankfurt",
+      "teaser": "Der Fund eines großen Eimers aus Bronzeblech, der sog. Situla aus Kladina in Ostböhmen, zählt zu den bedeutendsten archäologischen Entdeckungen der vergangenen Jahre in Mitteleuropa. Das rund 60 Zentimeter hohe Gefäß wurde 2017 entdeckt und stammt …",
+      "paragraphs": [
+        "Der Fund eines großen Eimers aus Bronzeblech, der sog. Situla aus Kladina in Ostböhmen, zählt zu den bedeutendsten archäologischen Entdeckungen der vergangenen Jahre in Mitteleuropa. Das rund 60 Zentimeter hohe Gefäß wurde 2017 entdeckt und stammt aus dem 11.–10. Jahrhundert v. Christus.Besondere Aufmerksamkeit gilt den erhaltenen Rückständen im Inneren des Gefäßes. Naturwissenschaftliche Analysen haben ergeben, dass der Kessel einst ein bierähnliches Getränk oder einen Getreidebrei aus Hirse und Kräutern enthielt. Damit liefert der Fund seltene Einblicke in die Ernährungs- und Festkultur der Menschen vor mehr als 3000 Jahren. Solche gemeinschaftlichen Feiern waren häufig mit Bestattungsritualen und religiös-kultischen Handlungen verbunden. Nach Abschluss der Zeremonien wurden wertvolle Gefäße bewusst deponiert und der Erde übergeben. Die Situla von Kladina eröffnet faszinierende Perspektiven auf die sozialen, religiösen und kulturellen Praktiken an der Schwelle von später Bronzezeit zur frühen Eisenzeit. Zugleich bezeugt sie die außergewöhnliche handwerkliche Kunstfertigkeit ihrer Hersteller."
+      ],
+      "image": {
+        "thumb": "images/mu-die-bronzeschoenheit-aus-kladina-das-aelteste-bieropfer-in-mitteleuropa-653b45be03-thumb.jpg",
+        "full": "images/mu-die-bronzeschoenheit-aus-kladina-das-aelteste-bieropfer-in-mitteleuropa-653b45be03-full.jpg",
+        "credit": "Kopie der Situla aus Kladina, angefertigt von Pavel Rajnoch (Foto: Barbora Wellens, Ostböhmisches Museum in Pardubice)"
+      },
+      "sourceUrl": "https://www.museumsufer.de/de/ausstellungen-und-veranstaltungen/ausstellungen/die-bronzeschoenheit-aus-kladina-das-aelteste-bieropfer-in-mitteleuropa/",
+      "firstSeen": "2026-12-29"
+    },
+    {
+      "id": "mu-die-welt-im-geld",
+      "title": "Die Welt im Geld",
+      "start": "2026-04-30",
+      "end": "2027-01-31",
+      "venueId": "historisches-museum-frankfurt",
+      "teaser": "Lässt sich aus einer Münze die Welt erklären? Aber sicher! In der Ausstellung „Die Welt im Geld“ im Historischen Museum Frankfurt lässt sich Frankfurt ganz neu entdecken als Knotenpunkt weltweiter Verflechtungen von der Antike bis in die Gegenwart. …",
+      "paragraphs": [
+        "Lässt sich aus einer Münze die Welt erklären? Aber sicher! In der Ausstellung „Die Welt im Geld“ im Historischen Museum Frankfurt lässt sich Frankfurt ganz neu entdecken als Knotenpunkt weltweiter Verflechtungen von der Antike bis in die Gegenwart. So wird Globalgeschichte durch das Schlüsselloch finanzgeschichtlicher Objekte innovativ, materiell greifbar und gleichzeitig überraschend neu erfahrbar. Geschichte wird nicht als menschliche Fortschrittserzählung, sondern als vielschichtige weltweite Verflechtungsgeschichte begreifbar.Der Zusammenhang lokaler Ereignisse mit globalen Phänomenen zeigt sich durch Frankfurter Sammlungsobjekte: So erzählt eine Kreditkarte etwas über die Ökobewegung der 1970er Jahre, eine Aktie zeigt uns die Zusammenhänge kolonialer Märkte des 19. Jahrhunderts oder eine Medaille die weltweiten Folgen eines indonesischen Vulkanausbruchs. Koloniale Expansion, Krieg, Migration oder Klimakatastrophen fließen in die Betrachtungen ebenso ein wie technologische Innovationen und kultureller Wandel."
+      ],
+      "image": {
+        "thumb": "images/mu-die-welt-im-geld-32b30355b7-thumb.jpg",
+        "full": "images/mu-die-welt-im-geld-32b30355b7-full.jpg",
+        "credit": "Ausstellung \"Frankfurt Einst\" © Historisches Museum Frankfurt, Foto: Moritz Bernoully"
+      },
+      "sourceUrl": "https://www.museumsufer.de/de/ausstellungen-und-veranstaltungen/ausstellungen/die-welt-im-geld/",
+      "firstSeen": "2026-12-29"
+    },
+    {
       "id": "kf-69414",
       "title": "CHRISTINE GIRONCOLI. EMPATHIE",
       "start": "2026-10-16",
@@ -1829,6 +3077,44 @@
       },
       "sourceUrl": "https://www.kultur-frankfurt.de/portal/de/startseite/22PAPER22vom4.Dezember2026bis6.Februar2027inderGalerieJACKYSTRENZ/7/1277/92835/mod291-seite4-details1/1159.aspx",
       "firstSeen": "2026-12-05"
+    },
+    {
+      "id": "mu-aufmachen-rethinking-high-rises",
+      "title": "Aufmachen! Rethinking High-Rises",
+      "start": "2026-10-17",
+      "end": "2027-02-07",
+      "venueId": "deutsches-architekturmuseum",
+      "teaser": "Die Frankfurter Skyline steht für Fortschritt und Wandel. Doch was passiert, wenn Hochhäuser ihre ursprüngliche Funktion verlieren? Die Ausstellung „Aufmachen! Rethinking High-Rises” zeigt, welches Potenzial in bestehenden Türmen als nachhaltige …",
+      "paragraphs": [
+        "Die Frankfurter Skyline steht für Fortschritt und Wandel. Doch was passiert, wenn Hochhäuser ihre ursprüngliche Funktion verlieren? Die Ausstellung „Aufmachen! Rethinking High-Rises” zeigt, welches Potenzial in bestehenden Türmen als nachhaltige Ressourcen, lebendige Orte und offene Bausteine der Stadt von morgen steckt.",
+        "Repositionierung bedeutet mehr als Sanierung. Sie erhält vorhandene Strukturen, ermöglicht neue, multifunktionale Nutzungen, stärkt die Begrünung sowie die klimatische Resilienz und schafft öffentliche Funktionen, die Hochhäuser stärker mit dem Stadtraum verbinden. Anhand von Frankfurter und Offenbacher Gebäudetypologien regt die Ausstellung zu Gedankenspielen für ein aktiveres, vielfältigeres und zukunftsfähiges Stadtbild an."
+      ],
+      "image": {
+        "thumb": "images/mu-aufmachen-rethinking-high-rises-72e6910a84-thumb.jpg",
+        "full": "images/mu-aufmachen-rethinking-high-rises-72e6910a84-full.jpg",
+        "credit": "Führung © Deutsches Architekturmuseum, Foto: Norbert Miguletz"
+      },
+      "sourceUrl": "https://www.museumsufer.de/de/ausstellungen-und-veranstaltungen/ausstellungen/aufmachen-rethinking-high-rises/",
+      "firstSeen": "2026-12-29"
+    },
+    {
+      "id": "mu-too-hot-heisse-staedte-neue-wege",
+      "title": "TOO HOT! Heiße Städte, Neue Wege",
+      "start": "2026-06-20",
+      "end": "2027-02-07",
+      "venueId": "deutsches-architekturmuseum",
+      "teaser": "Städte stehen im Zentrum der Klimakrise: Sie bedecken nur einen kleinen Teil der Erdoberfläche, verbrauchen jedoch 75 Prozent der weltweiten Energie und verursachen 80 Prozent der globalen Treibhausgasemissionen. Gleichzeitig sind sie entscheidende …",
+      "paragraphs": [
+        "Städte stehen im Zentrum der Klimakrise: Sie bedecken nur einen kleinen Teil der Erdoberfläche, verbrauchen jedoch 75 Prozent der weltweiten Energie und verursachen 80 Prozent der globalen Treibhausgasemissionen. Gleichzeitig sind sie entscheidende Akteure, um den Auswirkungen des Klimawandels entgegenzuwirken und neue Lösungen zu entwickeln. Mit der Ausstellung zeigt das Deutsche Architekturmuseum, warum die urbane Transformation zur zentralen Zukunftsaufgabe geworden ist.",
+        "Anhand von 14 europäischen Städten in fünf Klimazonen verdeutlicht die Ausstellung unterschiedliche Strategien im Umgang mit den Herausforderungen des Klimawandels. Dazu gehören Maßnahmen gegen zunehmende Hitze und Trockenheit, neue Konzepte für nachhaltige Mobilität sowie Strategien für Energieversorgung, Wasserhaushalt, Gesundheitsschutz und soziale Teilhabe. Beispiele reichen von nordischen Städten wie Lappeenranta und Stockholm, über Metropolen wie Paris, Frankfurt am Main und Wien bis hin zu kleineren Orten wie Houten und Totnes. Auch Städte in alpennaher Lage wie Bern sowie mediterrane Beispiele wie Kalamata und Águeda stehen für die Vielfalt klimatischer Bedingungen in Europa."
+      ],
+      "image": {
+        "thumb": "images/mu-too-hot-heisse-staedte-neue-wege-fcab2e5fab-thumb.jpg",
+        "full": "images/mu-too-hot-heisse-staedte-neue-wege-fcab2e5fab-full.jpg",
+        "credit": "Der neue Schwimmkanal 2019; Bern; Caspar Martig"
+      },
+      "sourceUrl": "https://www.museumsufer.de/de/ausstellungen-und-veranstaltungen/ausstellungen/too-hot-heisse-staedte-neue-wege/",
+      "firstSeen": "2026-12-29"
     },
     {
       "id": "kf-104476",
@@ -1883,6 +3169,84 @@
       "firstSeen": "2026-12-05"
     },
     {
+      "id": "mu-civic-city-design-poetik-und-widerstand-in-relation-planetarische-demokratie-angesichts-des-globalen-imperialismus",
+      "title": "Civic City: Design, Poetik und Widerstand in Relation Planetarische Demokratie angesichts des globalen Imperialismus",
+      "start": "2026-11-08",
+      "end": "2027-02-14",
+      "venueId": "museum-angewandte-kunst",
+      "teaser": "Nach dem Zweiten Weltkrieg drängte sich ein Versprechen auf: den Wiederaufbau unserer Demokratien und die Entwicklung von Lebensformen, die diese stützen können. Wo stehen wir achtzig Jahre später? Hat das Design tatsächlich dazu beigetragen, das …",
+      "paragraphs": [
+        "Nach dem Zweiten Weltkrieg drängte sich ein Versprechen auf: den Wiederaufbau unserer Demokratien und die Entwicklung von Lebensformen, die diese stützen können. Wo stehen wir achtzig Jahre später? Hat das Design tatsächlich dazu beigetragen, das Leben aller Menschen zu verbessern? Welche Rolle kann es noch spielen, um Solidarität, Frieden und unsere Fähigkeit zu stärken, gemeinsam zu handeln und uns andere, gerechtere Wege vorzustellen, wie wir in der Welt leben können? Im Rahmen der World Design Capital Frankfurt RheinMain 2026 präsentiert das 2011 von Ruedi und Vera Baur gegründete Aktionsforschungsnetzwerk Civic City die Ausstellung Civic City: Design, Poetik und Widerstand in Relation. Planetarische Demokratie angesichts des globalen Imperialismus, die auf mehr als zwanzig Jahre Projekte zurückblickt, um zu hinterfragen, was Design konkret zu zeitgenössischen Demokratien beitragen kann."
+      ],
+      "image": {
+        "thumb": "images/mu-civic-city-design-poetik-und-widerstand-in-relation-planetarische-demokratie-angesichts-des-globalen-imperialismus-dd16785cc2-thumb.jpg",
+        "full": "images/mu-civic-city-design-poetik-und-widerstand-in-relation-planetarische-demokratie-angesichts-des-globalen-imperialismus-dd16785cc2-full.jpg",
+        "credit": "Flyer-Gestaltung: Ruedi und Vera Baur"
+      },
+      "sourceUrl": "https://www.museumsufer.de/de/ausstellungen-und-veranstaltungen/ausstellungen/civic-city-design-poetik-und-widerstand-in-relation-planetarische-demokratie-angesichts-des-globalen-imperialismus/",
+      "firstSeen": "2026-12-29"
+    },
+    {
+      "id": "mu-the-seruya-archive-studies-of-the-wafuranki",
+      "title": "The Seruya Archive. Studies of the Wafuranki",
+      "start": "2026-11-13",
+      "end": "2027-02-14",
+      "venueId": "weltkulturen-museum",
+      "teaser": "Das Seruya-Archiv vereint Materialien, die die Ethnografin Seruya im Rahmen ihrer Langzeitstudie über die Ethnie der Wafuranki gesammelt hat. Das Archiv umfasst Feldnotizen, Objekte, Fotografien, Tonaufnahmen und institutionelle Dokumente und wird …",
+      "paragraphs": [
+        "Das Seruya-Archiv vereint Materialien, die die Ethnografin Seruya im Rahmen ihrer Langzeitstudie über die Ethnie der Wafuranki gesammelt hat. Das Archiv umfasst Feldnotizen, Objekte, Fotografien, Tonaufnahmen und institutionelle Dokumente und wird eher als aktiver Forschungsort denn als fertige Ausstellung präsentiert.",
+        "Die Besucher:innen sind eingeladen, die Bestände zu erkunden, eigene Verbindungen herzustellen und eine Welt zu entdecken, in der die Grenzen zwischen Dokumentation, Interpretation und Imagination bewusst offen bleiben.",
+        "Eintritt frei!"
+      ],
+      "image": {
+        "thumb": "images/mu-the-seruya-archive-studies-of-the-wafuranki-2962254af9-thumb.jpg",
+        "full": "images/mu-the-seruya-archive-studies-of-the-wafuranki-2962254af9-full.jpg",
+        "credit": "The Seruya Archive. © Jordan Rita Seruya Awori"
+      },
+      "sourceUrl": "https://www.museumsufer.de/de/ausstellungen-und-veranstaltungen/ausstellungen/the-seruya-archive-studies-of-the-wafuranki/",
+      "firstSeen": "2026-12-29"
+    },
+    {
+      "id": "mu-tierstimmen",
+      "title": "Tierstimmen",
+      "start": "2026-09-13",
+      "end": "2027-02-14",
+      "venueId": "museum-sinclair-haus-bad-homburg",
+      "teaser": "Ein Wal singt durch die Weite des Ozeans. Eine Fledermaus erkundet die Nacht mit Schall und Echo. Raben rufen einander zu. Überall auf der Erde wird gesungen, gepfiffen, gezwitschert, gebrummt und geklickt. Wir leben auf einem Planeten, den …",
+      "paragraphs": [
+        "Ein Wal singt durch die Weite des Ozeans. Eine Fledermaus erkundet die Nacht mit Schall und Echo. Raben rufen einander zu. Überall auf der Erde wird gesungen, gepfiffen, gezwitschert, gebrummt und geklickt. Wir leben auf einem Planeten, den unzählige Tierstimmen zum Klingen bringen.",
+        "Schon immer lauschen Menschen den Stimmen anderer Tiere. Ihre Rufe, Gesänge und Klänge faszinieren, berühren und geben Rätsel auf. Sie erzählen von Orientierung und Nahrungssuche, von Liebe und Gefahr, von Spiel und Gemeinschaft. Manche Stimmen sind uns vertraut, andere bleiben uns fremd. Doch alle sind Ausdruck eines lebendigen Planeten. Wahrscheinlich haben Menschen sogar ihre Musik ursprünglich von anderen Tieren gelernt, indem sie ihren Gesängen zuhörten und sie imitierten.",
+        "Die Ausstellung lädt dazu ein, Tierstimmen genauer zuzuhören. Sie versammelt Künstlerinnen und Künstler, die genau das tun. Sie lauschen, antworten, ahmen nach und lassen sich von den Klängen anderer Tiere leiten. Ihre Arbeiten eröffnen neue Zugänge zu einer Welt, die uns umgibt, aber von uns oft ungehört bleibt. Wir laden Sie dazu ein, sich mit einem (künstlichen) Raben zu unterhalten, die Welt mithilfe von VR aus der klanglichen Perspektive einer Fledermaus zu erleben, vielfältigen Stimmen zu Land und unter Wasser zu lauschen – und schließlich Kommunikation jenseits des Klangs zu erkunden."
+      ],
+      "image": {
+        "thumb": "images/mu-tierstimmen-ae1102e7f5-thumb.jpg",
+        "full": "images/mu-tierstimmen-ae1102e7f5-full.jpg",
+        "credit": "Ylla, Kamel, 1936, Fotografie © Pryor Dogde, Foto: Ylla"
+      },
+      "sourceUrl": "https://www.museumsufer.de/de/ausstellungen-und-veranstaltungen/ausstellungen/tierstimmen/",
+      "firstSeen": "2026-12-29"
+    },
+    {
+      "id": "mu-adler-orden-wahlurne-redesigning-democratic-representation",
+      "title": "Adler, Orden, Wahlurne. Redesigning Democratic Representation",
+      "start": "2026-08-28",
+      "end": "2027-02-21",
+      "venueId": "museum-angewandte-kunst",
+      "teaser": "Eine Wahlurne, ein Wappentier, ein Verdienstorden: Drei Objekte, die im Alltag unserer Demokratie eine erstaunlich große Rolle spielen – und über die dennoch selten nachgedacht wird. Genau hier setzt die Ausstellung Adler, Orden, Wahlurne an. Sie …",
+      "paragraphs": [
+        "Eine Wahlurne, ein Wappentier, ein Verdienstorden: Drei Objekte, die im Alltag unserer Demokratie eine erstaunlich große Rolle spielen – und über die dennoch selten nachgedacht wird. Genau hier setzt die Ausstellung Adler, Orden, Wahlurne an. Sie lädt dazu ein, vertraute Zeichen des demokratischen Gemeinwesens neu zu betrachten und zu fragen, ob sie noch zu dem passen, was wir heute unter Demokratie verstehen.",
+        "Design und Architektur haben schon immer dabei geholfen, gesellschaftliche Vorstellungen sichtbar und diskutierbar zu machen. Statt jedoch – wie es historisch oft geschah – auf große, monumentale Gesten zu setzen oder sich umgekehrt in kleinen Nischenprojekten zu erschöpfen, verfolgt das Forschungs- und Gestaltungsprojekt Re-De-Re einen dritten, unaufgeregteren Ansatz: die gestalterische Auseinandersetzung mit einzelnen, sehr konkreten Objekten unserer demokratischen Repräsentation.",
+        "Drei davon stehen im Zentrum der Ausstellung. Die Wahlurne, in vielen Kommunen bis heute eine schlichte, zweckentfremdete Mülltonne – praktisch, aber der Feierlichkeit des Wahlakts kaum angemessen. Der Bundesadler, dessen symbolische Bedeutung als Raubvogel auf eine Zeit weit vor der Demokratie zurückgeht. Und das Bundesverdienstkreuz, mit dem der Staat bürgerschaftliches Engagement ehrt, dessen Form aber stark von christlicher Symbolik und vor allem von militärischer Tradition geprägt ist. Ausgehend von diesen drei Beispielen haben Gestalter:innen neue Entwürfe entwickelt, die zeitgemäßer und offener gedacht sind."
+      ],
+      "image": {
+        "thumb": "images/mu-adler-orden-wahlurne-redesigning-democratic-representation-84b447896e-thumb.jpg",
+        "full": "images/mu-adler-orden-wahlurne-redesigning-democratic-representation-84b447896e-full.jpg",
+        "credit": "Ausstellungsplakat \"Adler, Orden, Wahlurne Redesigning Democratic Representation\",Grafik: Gihong \"Kiki\" Park"
+      },
+      "sourceUrl": "https://www.museumsufer.de/de/ausstellungen-und-veranstaltungen/ausstellungen/adler-orden-wahlurne-redesigning-democratic-representation/",
+      "firstSeen": "2026-12-29"
+    },
+    {
       "id": "kf-104900",
       "title": "Leonor Fini",
       "start": "2026-10-23",
@@ -1925,6 +3289,62 @@
       "firstSeen": "2026-12-05"
     },
     {
+      "id": "mu-unheimliches-in-werken-der-heidelberger-sammlung-prinzhorn",
+      "title": "UNHEIMLICHES IN WERKEN DER HEIDELBERGER SAMMLUNG PRINZHORN",
+      "start": "2026-11-06",
+      "end": "2027-02-21",
+      "venueId": "deutsches-romantik-museum",
+      "teaser": "Bildkünstlerische Werke von Patientinnen und Patienten psychiatrischer Anstalten um 1900 sind immer wieder „unheimlich“ genannt worden. Auch der eigentliche Entdecker ihrer ästhetischen Qualitäten, der Kunsthistoriker und Arzt Hans Prinzhorn (1886 …",
+      "paragraphs": [
+        "Bildkünstlerische Werke von Patientinnen und Patienten psychiatrischer Anstalten um 1900 sind immer wieder „unheimlich“ genannt worden. Auch der eigentliche Entdecker ihrer ästhetischen Qualitäten, der Kunsthistoriker und Arzt Hans Prinzhorn (1886 – 1933), stellte eine entsprechende Verunsicherung in seinem grundlegenden Buch ‚Bildnerei der Geisteskranken‘ (1922) heraus. Diese Zuschreibung greift ein Teilprojekt des Sonderforschungsbereichs ‚Heimat( en): Phänomene, Praktiken, Darstellungen‘ an der Universität Heidelberg auf, in dem es um ‚Heimat draußen und drinnen – Künstlerische Selbstverortungen von Psychiatrieinsassen um 1900‘ geht. Die Studioausstellung konzentriert sich auf das Phänomen der Entfremdung, des „Unheimlich-Werdens“ der Umwelt, das Menschen am Anfang einer Psychose oftmals erleben. An fünf Werken der Sammlung Prinzhorn (Universitätsklinikum Heidelberg) wird erläutert, wie sich dieses Erleben bildkünstlerisch niederschlägt. Im Museum ist die kleine Sonderschau in der Nähe von Exponaten platziert, welche die Bedeutung des Unheimlichen bei den Romantikern deutlich machen."
+      ],
+      "image": {
+        "thumb": "images/mu-unheimliches-in-werken-der-heidelberger-sammlung-prinzhorn-11e4fcf7a9-thumb.jpg",
+        "full": "images/mu-unheimliches-in-werken-der-heidelberger-sammlung-prinzhorn-11e4fcf7a9-full.jpg",
+        "credit": "Deutsches Romantik-Museum, Grimm-Station © Freies Deutsches Hochstift, Foto: Alexander Paul Englert"
+      },
+      "sourceUrl": "https://www.museumsufer.de/de/ausstellungen-und-veranstaltungen/ausstellungen/unheimliches-in-werken-der-heidelberger-sammlung-prinzhorn/",
+      "firstSeen": "2026-12-29"
+    },
+    {
+      "id": "mu-ohne-gedoens",
+      "title": "Ohne Gedöns",
+      "start": "2026-11-16",
+      "end": "2027-02-26",
+      "venueId": "senckenberg-naturmuseum",
+      "teaser": "Plastik steckt überall – in unserem Alltag, in unseren Meeren und längst auch in vielen Lebensräumen. Allein 2025 fielen in Deutschland 5,52 Millionen Tonnen Kunststoffabfälle nach dem Gebrauch an. Wie sich Plastik im Alltag vermeiden lässt und …",
+      "paragraphs": [
+        "Plastik steckt überall – in unserem Alltag, in unseren Meeren und längst auch in vielen Lebensräumen. Allein 2025 fielen in Deutschland 5,52 Millionen Tonnen Kunststoffabfälle nach dem Gebrauch an. Wie sich Plastik im Alltag vermeiden lässt und welche Alternativen es gibt, zeigt die zweisprachige Ausstellung „Ohne Gedöns“. Die interaktive Wanderausstellung ist im zweiten Obergeschoss des Museums zu Gast (zwischen Korallenriff und Dioramen-Gang). Sie lädt dazu ein, selbst Alternativen für Plastik im Alltag zu entdecken und auf spielerische Weise zum Thema zu forschen.",
+        "Denn Plastik ist mehr als ein Abfallproblem: für die Herstellung von Kunststoffen wertvolle Rohstoffe benötigt. Einmal in die Umwelt gelangt, bleiben viele Kunststoffe lange erhalten und können Ökosysteme und ihre Bewohner beeinträchtigen. Ihr Eintrag in natürliche Lebensräume zeigt, wie eng unser Konsum mit dem Zustand der Natur verbunden ist."
+      ],
+      "image": {
+        "thumb": "images/mu-ohne-gedoens-3a29cbe3df-thumb.jpg",
+        "full": "images/mu-ohne-gedoens-3a29cbe3df-full.jpg",
+        "credit": "Aha Forschungswerkstatt © Senckenberg Naturmuseum"
+      },
+      "sourceUrl": "https://www.museumsufer.de/de/ausstellungen-und-veranstaltungen/ausstellungen/ohne-gedoens/",
+      "firstSeen": "2026-12-29"
+    },
+    {
+      "id": "mu-hoechst-erzaehlt-ueber-das-museum-im-bolongaropalast",
+      "title": "Höchst erzählt! Über das Museum im Bolongaropalast",
+      "start": "2026-06-10",
+      "end": "2027-02-28",
+      "venueId": "historisches-museum-frankfurt",
+      "teaser": "Im Sommer 2027 öffnet das Museum im Bolongaropalast seine Türen. Der Westen Frankfurts erhält damit ein eigenes Museum, und das Frankfurter Museumsufer wird in Richtung Höchst erweitert. Gleichzeitig entsteht ein vielfältiges und partizipatives …",
+      "paragraphs": [
+        "Im Sommer 2027 öffnet das Museum im Bolongaropalast seine Türen. Der Westen Frankfurts erhält damit ein eigenes Museum, und das Frankfurter Museumsufer wird in Richtung Höchst erweitert. Gleichzeitig entsteht ein vielfältiges und partizipatives kulturelles Zentrum. Bereits im Juni 2026 gibt die Sonderausstellung im Stadtlabor einen Vorgeschmack auf die Eröffnung im Jahr darauf.",
+        "Die Stadtlabor-Ausstellung im Historischen Museum Frankfurt thematisiert den Entstehungsprozess des neuen Museums und lädt alle Interessierten zu einem ersten Blick in das entstehende Museum ein: Die Bedeutung des Höchster Porzellans, die Geschichte der Familie Bolongaro und die vielfältigen Perspektiven der Bewohner*innen des Frankfurter Westens werden interaktiv und partizipativ erlebbar gemacht."
+      ],
+      "image": {
+        "thumb": "images/mu-hoechst-erzaehlt-ueber-das-museum-im-bolongaropalast-dbcf453ba4-thumb.jpg",
+        "full": "images/mu-hoechst-erzaehlt-ueber-das-museum-im-bolongaropalast-dbcf453ba4-full.jpg",
+        "credit": "Baugerüst um den Bolongaropalast, Foto: Historisches Museum Frankfurt, Konstantin Lannert"
+      },
+      "sourceUrl": "https://www.museumsufer.de/de/ausstellungen-und-veranstaltungen/ausstellungen/hoechst-erzaehlt-ueber-das-museum-im-bolongaropalast/",
+      "firstSeen": "2026-12-29"
+    },
+    {
       "id": "kf-105124",
       "title": "SurFace. Über Haut",
       "start": "2026-12-02",
@@ -1942,6 +3362,44 @@
       },
       "sourceUrl": "https://www.kultur-frankfurt.de/portal/de/startseite/22SurFace.c39cberHaut22vom2.Dezember2026bis28.Februar2027imStaedelMuseum/7/1277/105124/mod291-seite4-details1/1159.aspx",
       "firstSeen": "2026-12-05"
+    },
+    {
+      "id": "mu-to-see-the-beat-to-hear-a-moment",
+      "title": "To See the Beat. To Hear a Moment.",
+      "start": "2026-10-23",
+      "end": "2027-02-28",
+      "venueId": "momem-museum-of-modern-electronic-music",
+      "teaser": "Mit der Ausstellung präsentiert das MOMEM erstmals einen umfangreichen Ausschnitt aus Katja Ruges fotografischem Werk rund um elektronische Musik und internationale Clubkultur.",
+      "paragraphs": [
+        "Mit der Ausstellung präsentiert das MOMEM erstmals einen umfangreichen Ausschnitt aus Katja Ruges fotografischem Werk rund um elektronische Musik und internationale Clubkultur.",
+        "Die Ausstellung verbindet frühe analoge Fotografien und dokumentarische Arbeiten mit aktuellen Porträts und ist vom 23. Oktober 2026 bis zum 7. Februar 2027 zu sehen. Seit über drei Jahrzehnten prägt die Hamburger Fotografin, DJ und Kuratorin die Ikonografie der Techno und Clubkultur. Mit ihren Porträts von Musiker:innen und DJs sowie ihren dokumentarischen Arbeiten gehört sie zu den prägenden Fotografinnen ihrer Generation, wenn es um die visuelle Geschichte internationaler Pop und Subkultur geht. Fotografien aus Clubs und Szenen sind dabei ebenso Teil ihres umfangreichen Archivs wie die zahlreichen Porträts, für die sie bekannt ist. Prägend für ihre fotografische Arbeit waren ihre Zeit in England und die langjährige Zusammenarbeit mit Musikmagazinen wie Groove, Intro und Missy."
+      ],
+      "image": {
+        "thumb": "images/mu-to-see-the-beat-to-hear-a-moment-e73e4e04d3-thumb.jpg",
+        "full": "images/mu-to-see-the-beat-to-hear-a-moment-e73e4e04d3-full.jpg",
+        "credit": "MOMEM Creator's Stage © Kristof Lemp"
+      },
+      "sourceUrl": "https://www.museumsufer.de/de/ausstellungen-und-veranstaltungen/ausstellungen/to-see-the-beat-to-hear-a-moment/",
+      "firstSeen": "2026-12-29"
+    },
+    {
+      "id": "mu-how-to-design-a-revolution-the-chilean-road-to-design",
+      "title": "How to Design a Revolution. The Chilean Road to Design",
+      "start": "2026-11-28",
+      "end": "2027-03-07",
+      "venueId": "museum-angewandte-kunst",
+      "teaser": "Die Ausstellung ist die bisher umfänglichste, die sich mit Grafik-, Textil- und Industriedesign während der Regierungszeit von Salvador Allende in Chile von 1970 bis 1973 befasst. Sie präsentiert ein außergewöhnliches Kapitel der Designgeschichte …",
+      "paragraphs": [
+        "Die Ausstellung ist die bisher umfänglichste, die sich mit Grafik-, Textil- und Industriedesign während der Regierungszeit von Salvador Allende in Chile von 1970 bis 1973 befasst. Sie präsentiert ein außergewöhnliches Kapitel der Designgeschichte, in dem die Entscheidung, eine friedliche Revolution über die Wahlurne anzustreben, zu einem einzigartigen nationalen Projekt führte, das Sozialismus und Demokratie miteinander vereinen wollte. Bei diesem politischen und gesellschaftlichen Wandel spielte das Design – der Wille mit neuen Formen nahezu alle Lebensbereiche zu erfassen – eine wesentliche Rolle.",
+        "Die von Wissenschaftler:innen des MIT und der UC Chile konzipierte Ausstellung, vereint rund 500 Exponate, die entstanden, um den Zugang zu Büchern, zu Musik, Kleidung und Bildung in Chile zu demokratisieren, die technologische Abhängigkeit zu verringern und die Unterernährung von Kindern sowie weitere soziale Herausforderungen anzugehen."
+      ],
+      "image": {
+        "thumb": "images/mu-how-to-design-a-revolution-the-chilean-road-to-design-95385dd950-thumb.jpg",
+        "full": "images/mu-how-to-design-a-revolution-the-chilean-road-to-design-95385dd950-full.jpg",
+        "credit": "Illustration für ein Poster des öffentlichen Gesundheitssystems in Chile, 1973. Designer: Waldo González und Mario Quiroz"
+      },
+      "sourceUrl": "https://www.museumsufer.de/de/ausstellungen-und-veranstaltungen/ausstellungen/how-to-design-a-revolution-the-chilean-road-to-design/",
+      "firstSeen": "2026-12-29"
     },
     {
       "id": "kf-105118",
@@ -1966,6 +3424,138 @@
       "firstSeen": "2026-12-05"
     },
     {
+      "id": "mu-71-internationale-kinderbuchausstellung-die-nacht",
+      "title": "71. Internationale Kinderbuchausstellung. Die Nacht",
+      "start": "2026-12-12",
+      "end": "2027-03-28",
+      "venueId": "klingspor-museum",
+      "teaser": "Seit 71 Jahren zeigt die Kinderbuchausstellung im Klingspor Museum internationale Bilderbücher und Kindercomics des vergangenen Jahres, die besonders gut gestaltet und illustriert sind. Auch die erzählten Geschichten bringen nah, was eine …",
+      "paragraphs": [
+        "Seit 71 Jahren zeigt die Kinderbuchausstellung im Klingspor Museum internationale Bilderbücher und Kindercomics des vergangenen Jahres, die besonders gut gestaltet und illustriert sind. Auch die erzählten Geschichten bringen nah, was eine Gesellschaft gerade bewegt, welche Werte sie wichtig findet und wie sie auf Kindheit und Erziehung schaut. Das Bilderbuch ist ein Medium für alle Menschen!",
+        "In diesem Jahr gibt es neben den etwa 150 Neuerscheinungen aus aller Welt auch das Sonderthema ‚Nacht‘ zu entdecken. Die Nacht birgt viele Geheimnisse und auch unsere Gefühle zur Nacht sind manchmal kompliziert. Die Nacht bietet Schutz, aber sie kann auch beängstigend sein. Viele Tiere haben sich hervorragend an die Nacht angepasst und sind nur in der Dunkelheit aktiv, während wir Menschen schlafen und träumen. Und auch der Nachthimmel fasziniert die Menschen bereits seit Jahrtausenden."
+      ],
+      "image": {
+        "thumb": "images/mu-71-internationale-kinderbuchausstellung-die-nacht-217c967ace-thumb.jpg",
+        "full": "images/mu-71-internationale-kinderbuchausstellung-die-nacht-217c967ace-full.jpg",
+        "credit": "Kinderbuch-Ausstellung 2024 © Klingspor Museum – Offenbach am Main, Foto: Simon Malz"
+      },
+      "sourceUrl": "https://www.museumsufer.de/de/ausstellungen-und-veranstaltungen/ausstellungen/71-internationale-kinderbuchausstellung-die-nacht/",
+      "firstSeen": "2026-12-29"
+    },
+    {
+      "id": "mu-60-jahre-star-trek-caricatura-salon-7",
+      "title": "60 Jahre Star Trek. Caricatura Salon #7",
+      "start": "2026-10-30",
+      "end": "2027-03-29",
+      "venueId": "caricatura-museum",
+      "teaser": "„Der Weltraum, unendliche Weiten…“ – Kaum ein Satz ist so eng mit der Science-Fiction-Geschichte verbunden wie der berühmte Vorspann von Star Trek. Seit dem Start der Originalserie im Jahr 1966 hat sich das Franchise zu einem der prägendsten und …",
+      "paragraphs": [
+        "„Der Weltraum, unendliche Weiten…“ – Kaum ein Satz ist so eng mit der Science-Fiction-Geschichte verbunden wie der berühmte Vorspann von Star Trek. Seit dem Start der Originalserie im Jahr 1966 hat sich das Franchise zu einem der prägendsten und einflussreichsten Science-Fiction-Universen der Welt entwickelt. Sie schuf ikonische Figuren wie James T. Kirk, Spock, Jean-Luc Picard und Data, prägte mit Technologie-Ideen wie Warp-Antrieb, Holodeck, Phaser und Tricorder ganze Generationen von Fans und brachte mit Klingonisch eine der bekanntesten Kunstsprachen der Popkultur hervor. Längst haben diese Figuren, Ideen und Begriffe die Grenzen der Fangemeinde überschritten und ihren festen Platz im popkulturellen Gedächtnis gefunden.",
+        "Nun feiert die Kultserie ihren 60. Geburtstag. Das Caricatura Museum Frankfurt gratuliert und präsentiert – begleitend zum neuen Cartoonband Lebe lang und lache! – die Ausstellung 60 JAHRE STAR TREK. Trekkie-Cartoons für alle Lebensformen. Der Cartoonband, erschienen im Lappan Verlag, geht auf die Idee der beiden befreundeten Cartoonistinnen und bekennenden Trekkies Annika Frank und Ruth Hebler zurück. In Lichtgeschwindigkeit überzeugten sie den Verlag von ihrer Vision und verpflichteten gleich 29 weitere Cartoonistinnen und Cartoonisten für die kreative Außenmission."
+      ],
+      "image": {
+        "thumb": "images/mu-60-jahre-star-trek-caricatura-salon-7-1c3b176a97-thumb.jpg",
+        "full": "images/mu-60-jahre-star-trek-caricatura-salon-7-1c3b176a97-full.jpg",
+        "credit": "Detail Plakat „60 Jahre Star Trek“ © Caricatura Museum Frankfurt, Motiv: Ruth Hebler"
+      },
+      "sourceUrl": "https://www.museumsufer.de/de/ausstellungen-und-veranstaltungen/ausstellungen/60-jahre-star-trek-caricatura-salon-7/",
+      "firstSeen": "2026-12-29"
+    },
+    {
+      "id": "mu-best-high-rises-2026-27-internationaler-hochhaus-preis",
+      "title": "Best High-Rises 2026/27 – Internationaler Hochhaus Preis",
+      "start": "2026-11-05",
+      "end": "2027-04-04",
+      "venueId": "deutsches-architekturmuseum",
+      "teaser": "Die Ausstellung präsentiert 34 der spannendsten kürzlich fertiggestellten Hochhausprojekte, die Nachhaltigkeit, äußere Form und innere Raumqualitäten sowie soziale Aspekte zu einem vorbildlichen Entwurf verbinden und so beispielhaft in die Zukunft …",
+      "paragraphs": [
+        "Die Ausstellung präsentiert 34 der spannendsten kürzlich fertiggestellten Hochhausprojekte, die Nachhaltigkeit, äußere Form und innere Raumqualitäten sowie soziale Aspekte zu einem vorbildlichen Entwurf verbinden und so beispielhaft in die Zukunft weisen. Die Ausstellung stellt alle nominierten Bauten vor. Der Preisträger und die Finalisten werden anhand von Modellen, großformatigen Fotos, Zeichnungen, Texten und Filmen in der Ausstellung dokumentiert. Der Internationale Hochhaus Preis wird alle zwei Jahre vergeben und gilt als einer der weltweit wichtigsten Architekturpreise für Hochhäuser. Seit 2004 wird er gemeinsam von der Stadt Frankfurt am Main, dem Deutschen Architekturmuseum (DAM) und der DekaBank ausgelobt und in diesem Jahr bereits zum zwölften Mal verliehen."
+      ],
+      "image": {
+        "thumb": "images/mu-best-high-rises-2026-27-internationaler-hochhaus-preis-0a825e44c6-thumb.jpg",
+        "full": "images/mu-best-high-rises-2026-27-internationaler-hochhaus-preis-0a825e44c6-full.jpg",
+        "credit": "Internationaler Hochhauspreis, Statuette von Thomas Demand plus Logo, Foto: Moritz Bernoully"
+      },
+      "sourceUrl": "https://www.museumsufer.de/de/ausstellungen-und-veranstaltungen/ausstellungen/best-high-rises-2026-27-internationaler-hochhaus-preis/",
+      "firstSeen": "2026-12-29"
+    },
+    {
+      "id": "mu-heiliger-mormont-raetselhafte-fundstaette-der-kelten",
+      "title": "Heiliger Mormont – Rätselhafte Fundstätte der Kelten",
+      "start": "2026-12-01",
+      "end": "2027-04-04",
+      "venueId": "archaologisches-museum-frankfurt",
+      "teaser": "Vor 20 Jahren entdeckten Schweizer Archäologen auf dem Mormont, einem markanten Kalksteinhügel an der Wasserscheide von Rhein und Rhône in der Westschweiz, eine in ihrer Art europaweit bislang einzigartige Fundstätte aus der Zeit der Kelten bzw. …",
+      "paragraphs": [
+        "Vor 20 Jahren entdeckten Schweizer Archäologen auf dem Mormont, einem markanten Kalksteinhügel an der Wasserscheide von Rhein und Rhône in der Westschweiz, eine in ihrer Art europaweit bislang einzigartige Fundstätte aus der Zeit der Kelten bzw. Gallier.",
+        "Seit dem Jahr 2006 kamen bei großflächigen Ausgrabungen hunderte Gruben mit außergewöhnlichen Deponierungen zutage. Keramikgefäße, Werkzeuge, Geräte sowie Skelettteile von Menschen wurden in der Zeit zwischen etwa 110 und 80 vor Christus dort niedergelegt, zerstört oder in besonderer Weise arrangiert.",
+        "Die Sonderausstellung entstand im Rahmen des Museumsnetzwerks „Iron Age Europe“ in Kooperation mit dem Kantonalen Museum für Archäologie und Geschichte in Lausanne und dem Bibracte Museum in Saint-Léger-sous-Beuvray. Die Ergebnisse von mehr als 10 Jahren Ausgrabungen und fast 20 Jahren multidisziplinärer Analysen werden erstmals der Öffentlichkeit außerhalb des französischen Sprachraums präsentiert. Was geschah zwischen 110 und 80 v. Chr. auf dem weißen Fels des Mormont? Handelte es sich um einen heiligen Ort, einen Versammlungsplatz oder etwas völlig anderes? Wer waren die Menschen, die hier ihre Spuren hinterließen?"
+      ],
+      "image": {
+        "thumb": "images/mu-heiliger-mormont-raetselhafte-fundstaette-der-kelten-17dcf58e6f-thumb.jpg",
+        "full": "images/mu-heiliger-mormont-raetselhafte-fundstaette-der-kelten-17dcf58e6f-full.jpg",
+        "credit": "Grube 292 auf dem Mormont mit Menschen- und Kuhschädel © Foto: C. Cantin, Archeodunum SA."
+      },
+      "sourceUrl": "https://www.museumsufer.de/de/ausstellungen-und-veranstaltungen/ausstellungen/heiliger-mormont-raetselhafte-fundstaette-der-kelten/",
+      "firstSeen": "2026-12-29"
+    },
+    {
+      "id": "mu-verschlusssache-mittelalterliche-schraenke-und-ihre-heiligen-kontexte",
+      "title": "Verschlusssache. Mittelalterliche Schränke und ihre heiligen Kontexte",
+      "start": "2026-11-19",
+      "end": "2027-04-04",
+      "venueId": "dommuseum-frankfurt",
+      "teaser": "Im Zentrum der Ausstellung im Dommuseum Frankfurt steht der „Fritzlarer Schrank“, ein großes um 1410 entstandenes bemaltes Möbel aus dem ehemaligen Chorherrenstift St. Peter zu Fritzlar in Nordhessen. Die Initiative zu dieser Ausstellung verdankt …",
+      "paragraphs": [
+        "Im Zentrum der Ausstellung im Dommuseum Frankfurt steht der „Fritzlarer Schrank“, ein großes um 1410 entstandenes bemaltes Möbel aus dem ehemaligen Chorherrenstift St. Peter zu Fritzlar in Nordhessen. Die Initiative zu dieser Ausstellung verdankt sich seiner Wiederentdeckung und Restaurierung. Die Ausstellung rund um den jüngst restaurierten bemalten Schrank aus dem Chorherrenstift St. Peter zu Fritzlar zeigt nicht nur Möbel seit dem 13. Jahrhundert. Zu entdecken sind auch bezaubernde Kästchen, Truhen und Schränke seit dem 13. Jahrhundert, mittelalterliche Schatzkunst und seltene Textilien wie der fantasievolle Fabeltier-Teppich aus dem Bischöflichen Dom- und Diözesanmuseum Mainz (um 1450)."
+      ],
+      "image": {
+        "thumb": "images/mu-verschlusssache-mittelalterliche-schraenke-und-ihre-heiligen-kontexte-bd40be5824-thumb.jpg",
+        "full": "images/mu-verschlusssache-mittelalterliche-schraenke-und-ihre-heiligen-kontexte-bd40be5824-full.jpg",
+        "credit": "Fritzlarer Schrank (um 1410), Detail © Alexander Paul Englert"
+      },
+      "sourceUrl": "https://www.museumsufer.de/de/ausstellungen-und-veranstaltungen/ausstellungen/verschlusssache-mittelalterliche-schraenke-und-ihre-heiligen-kontexte/",
+      "firstSeen": "2026-12-29"
+    },
+    {
+      "id": "mu-out-of-the-box-gisele-freund",
+      "title": "Out of the Box. Gisèle Freund",
+      "start": "2026-11-20",
+      "end": "2027-04-25",
+      "venueId": "judisches-museum-frankfurt",
+      "teaser": "Die Ausstellung eröffnet neue Perspektiven auf Gisèle Freund anhand der museumseigenen Sammlung aus dem Nachlass von Hans Puttnies, die erstmals öffentlich zu sehen ist.",
+      "paragraphs": [
+        "Die Ausstellung eröffnet neue Perspektiven auf Gisèle Freund anhand der museumseigenen Sammlung aus dem Nachlass von Hans Puttnies, die erstmals öffentlich zu sehen ist.",
+        "„OUT OF THE BOX“ stellt nicht nur die Pionierin der Kleinbildkamera, sondern auch die Wissenschaftlerin und Journalistin vor. Gisèle Freund machte sich insbesondere mit ihren farbigen Porträtaufnahmen einen Namen. Ihre frühen Fotografien weisen eine ästhetische Vielseitigkeit und Experimentierfreude auf, die bislang wenig gewürdigt wurde. Als Autorin reflektiert sie fortwährend, was sie sieht. Ein besonderes Augenmerk legt die Schau daher auf die politische Beobachterin, die das Zeitgeschehen in Text- und Bildform kommentiert. Zudem thematisiert sie das internationale Netzwerk von Frauen, darunter Adrienne Monnier, Victoria Ocampo und Frida Kahlo, die das Überleben Freunds in der Emigration möglich machten."
+      ],
+      "image": {
+        "thumb": "images/mu-out-of-the-box-gisele-freund-58b989d5c1-thumb.jpg",
+        "full": "images/mu-out-of-the-box-gisele-freund-58b989d5c1-full.jpg",
+        "credit": "Kommunistische Fotografinnen und Fotografen bei einer Demonstration auf dem Römerberg, Frankfurt 1931 © Photo Gisèle Freund / Imec / Fonds MCC"
+      },
+      "sourceUrl": "https://www.museumsufer.de/de/ausstellungen-und-veranstaltungen/ausstellungen/out-of-the-box-gisele-freund/",
+      "firstSeen": "2026-12-29"
+    },
+    {
+      "id": "mu-dam-preis-2027-die-24-besten-bauten-in-aus-deutschland",
+      "title": "DAM Preis 2027. Die 24 besten Bauten in /aus Deutschland",
+      "start": "2027-01-30",
+      "end": "2027-05-02",
+      "venueId": "deutsches-architekturmuseum",
+      "teaser": "Die Ausstellung zeigt aktuelle Architektur aus Deutschland und bemerkenswerte Projekte deutscher Architekturbüros im Ausland. Eine Jury hat aus einer Longlist von über 100 zwischen Herbst 2024 und Frühjahr 2026 realisierten Gebäuden die 23 …",
+      "paragraphs": [
+        "Die Ausstellung zeigt aktuelle Architektur aus Deutschland und bemerkenswerte Projekte deutscher Architekturbüros im Ausland. Eine Jury hat aus einer Longlist von über 100 zwischen Herbst 2024 und Frühjahr 2026 realisierten Gebäuden die 23 vorgestellten Bauensembles in Deutschland und ein Beispiel im Ausland ausgewählt. Präsentiert wird die ganze Bandbreite an Gegenwartsarchitektur, in der sich zwei Tendenzen herauskristallisieren: Zum einen das Thema Wohnen, auf das Architekt:innen mit Nachverdichtungen, Um- und Anbauten, Sanierungen und anpassungsfähigen Grundrissen vielfältige Antworten finden. Zum anderen ein großer Anteil vom (Weiter-) Bauen im Bestand. Von scheunenklein bis fabrikgroß sind alle Maßstabssprünge vertreten.",
+        "Die Jury hat sechs der Bauten zu Finalisten für den DAM Preis 2027 nominiert, auf einer Juryfahrt begutachtet und schließlich das Gewinnerprojekt benannt, welches im Zentrum der Ausstellung steht."
+      ],
+      "image": {
+        "thumb": "images/mu-dam-preis-2027-die-24-besten-bauten-in-aus-deutschland-a05871e6c2-thumb.jpg",
+        "full": "images/mu-dam-preis-2027-die-24-besten-bauten-in-aus-deutschland-a05871e6c2-full.jpg",
+        "credit": "DAM Preis Statuette von Harald Pompl, Foto: Fritz Philipp"
+      },
+      "sourceUrl": "https://www.museumsufer.de/de/ausstellungen-und-veranstaltungen/ausstellungen/dam-preis-2027-die-24-besten-bauten-in-aus-deutschland/",
+      "firstSeen": "2026-12-29"
+    },
+    {
       "id": "kf-105351",
       "title": "Wu Tsang",
       "start": "2027-02-05",
@@ -1983,6 +3573,43 @@
       },
       "sourceUrl": "https://www.kultur-frankfurt.de/portal/de/startseite/22WuTsang22vom5.Februarbis9.Mai2027inderSCHIRNinBockenheim/7/1277/105351/mod291-seite4-details1/1159.aspx",
       "firstSeen": "2026-12-05"
+    },
+    {
+      "id": "mu-stadtgeschichten-stuecke-aus-dem-depot-unsere-geschichte-unsere-schaetze-unser-offenbach",
+      "title": "Stadtgeschichten – Stücke aus dem Depot. Unsere Geschichte. Unsere Schätze. Unser Offenbach.",
+      "start": "2026-11-20",
+      "end": "2027-05-16",
+      "venueId": "haus-der-stadtgeschichte-offenbach-am-main",
+      "teaser": "Das Haus der Stadtgeschichte erfindet sich neu und öffnet seine verborgenen Archive. Das Museum begibt sich auf eine Tiefenbohrung in die eigenen Bestände. Für das Projekt wählen wir bewusst eine historisch nicht chronologische Erzählweise von …",
+      "paragraphs": [
+        "Das Haus der Stadtgeschichte erfindet sich neu und öffnet seine verborgenen Archive. Das Museum begibt sich auf eine Tiefenbohrung in die eigenen Bestände. Für das Projekt wählen wir bewusst eine historisch nicht chronologische Erzählweise von Geschichte. Wir untersuchen die Dynamik des städtischen Sammelns, die wechselvollen Begebenheiten der Exponate. Gezeigt wird eine kuratierte Auswahl vergessener Überlieferungen, kurioser Objekte und bedeutsamer Erinnerungsstücke, die erst durch ihre dokumentierten Biografien Identität stiften."
+      ],
+      "image": {
+        "thumb": "images/mu-stadtgeschichten-stuecke-aus-dem-depot-unsere-geschichte-unsere-schaetze-unser-offenbach-ad5ad4401f-thumb.jpg",
+        "full": "images/mu-stadtgeschichten-stuecke-aus-dem-depot-unsere-geschichte-unsere-schaetze-unser-offenbach-ad5ad4401f-full.jpg",
+        "credit": "Lithosteine (Ausschnitt) © Haus der Stadtgeschichte Offenbach, Foto: Jörg Baumann"
+      },
+      "sourceUrl": "https://www.museumsufer.de/de/ausstellungen-und-veranstaltungen/ausstellungen/stadtgeschichten-stuecke-aus-dem-depot-unsere-geschichte-unsere-schaetze-unser-offenbach/",
+      "firstSeen": "2026-12-29"
+    },
+    {
+      "id": "mu-damals-1410-ausstellung-zu-medienkompetenz-ab-8-jahren",
+      "title": "Damals 1410. Ausstellung zu Medienkompetenz ab 8 Jahren",
+      "start": "2026-03-28",
+      "end": "2027-05-30",
+      "venueId": "junges-museum-frankfurt",
+      "teaser": "„Damals 1410“ führt spielerisch durch die digitale Welt. Die Ausstellung ist ein Spiel im Raum und beginnt mit einer Zeitreise in eine mittelalterlich anmutende Stadt. Doch ein Zeitsprung von über 600 Jahren ist zu viel für die Zeitmaschine, ihre …",
+      "paragraphs": [
+        "„Damals 1410“ führt spielerisch durch die digitale Welt. Die Ausstellung ist ein Spiel im Raum und beginnt mit einer Zeitreise in eine mittelalterlich anmutende Stadt. Doch ein Zeitsprung von über 600 Jahren ist zu viel für die Zeitmaschine, ihre gesamte Energie ist aufgebraucht. Um zurückkehren zu können, muss die Batterie wieder aufgeladen werden! Die Spielbegleiterin, eine freundliche Ratte, gibt den Besucher:innen den Auftrag, die Stadt zu erkunden, Aufgaben zu lösen und damit wertvolle Abzeichen sowie Energie für die Zeitmaschine zu sammeln.",
+        "So helfen die Zeitreisenden zum Beispiel dem Baumeister beim Bauen einer Burg mit KI, sie arbeiten als Influencer:innen beim Schmied, versorgen ein Pferd und löschen gemeinsam ein Feuer. Für jede gespielte Station erhalten sie ein Abzeichen. Dieses entspricht einem von neun Medienkompetenz-Feldern: Datenschutz, Werbung und Spam, Selbstwirksamkeit und Kooperation, Influencen, Soziale Kommunikation, Infoquellen und Fake News, Selbstdarstellung sowie Programmierung und In-App-Käufe."
+      ],
+      "image": {
+        "thumb": "images/mu-damals-1410-ausstellung-zu-medienkompetenz-ab-8-jahren-22d5bdfc42-thumb.jpg",
+        "full": "images/mu-damals-1410-ausstellung-zu-medienkompetenz-ab-8-jahren-22d5bdfc42-full.jpg",
+        "credit": "Junges Museum Frankfurt, Druckwerkstatt © Stadt Frankfurt, Stefanie Kösling"
+      },
+      "sourceUrl": "https://www.museumsufer.de/de/ausstellungen-und-veranstaltungen/ausstellungen/damals-1410-ausstellung-zu-medienkompetenz-ab-8-jahren/",
+      "firstSeen": "2026-12-29"
     },
     {
       "id": "kf-105132",
@@ -2042,6 +3669,44 @@
       "firstSeen": "2026-12-09"
     },
     {
+      "id": "mu-mariam-magdala",
+      "title": "Mariam! Magdala!",
+      "start": "2026-10-04",
+      "end": "2027-06-30",
+      "venueId": "bibelhaus-erlebnismuseum",
+      "teaser": "MARIAM! MAGDALA! - eine Spur durch das BIMU im Blick auf Funde zu den Texten der Bibel zu Maria Magdalena aus Anlass der Ausstellung im Städel-Museum „MARIA MAGDALENA - Sin.Pray.Love“",
+      "paragraphs": [
+        "MARIAM! MAGDALA! - eine Spur durch das BIMU im Blick auf Funde zu den Texten der Bibel zu Maria Magdalena aus Anlass der Ausstellung im Städel-Museum „MARIA MAGDALENA - Sin.Pray.Love“",
+        "Die BIMU-Spur konzentriert sich auf die ältesten Zeugnisse zur Lebenswelt vor 2000 Jahren und zu den frühesten Texten.",
+        "Die Person, die uns in Europa als „Maria Magdalena“ bekannt ist, wurde von Jesus bei ihrem aramäischen Namen Mariam gerufen (Johannes 20,16: NT griechisch). Magdala könnte ihr Herkunftsort sein. Eventuell ist Mariams Beiname ein Ehrentitel mit der Bedeutung “Turm, Festung, Stärke“ (aramäisch „Magdala“), ähnlich dem Beinamen „Petrus“, der Fels, für den Apostel Simon aus Bethsaida."
+      ],
+      "image": {
+        "thumb": "images/mu-mariam-magdala-07d09df4a1-thumb.jpg",
+        "full": "images/mu-mariam-magdala-07d09df4a1-full.jpg",
+        "credit": "© BIMU Frankfurt – Salbfläschchen aus Glas und Keramik aus der Zeit Maria Magdalenas, 1. Jh. n.Chr., Leihgabe Israel Antiquities Authority"
+      },
+      "sourceUrl": "https://www.museumsufer.de/de/ausstellungen-und-veranstaltungen/ausstellungen/mariam-magdala/",
+      "firstSeen": "2026-12-29"
+    },
+    {
+      "id": "mu-gesichter-einer-neuen-aera-erste-bauern-in-nordmazedonien-vor-8000-jahren",
+      "title": "Gesichter einer neuen Ära – Erste Bauern in Nordmazedonien vor 8000 Jahren",
+      "start": "2026-11-04",
+      "end": "2027-07-04",
+      "venueId": "archaologisches-museum-frankfurt",
+      "teaser": "Die Ausstellung präsentiert Funde aus den jungsteinzeitlichen Siedlungen Cerje-Govrlevo und Slatina-Zelenikovo in der Region Skopje in Nordmazedonien, die zwischen etwa 6000 und 5500 v. Chr. bestanden. Beide Fundplätze gehören zu den frühesten …",
+      "paragraphs": [
+        "Die Ausstellung präsentiert Funde aus den jungsteinzeitlichen Siedlungen Cerje-Govrlevo und Slatina-Zelenikovo in der Region Skopje in Nordmazedonien, die zwischen etwa 6000 und 5500 v. Chr. bestanden. Beide Fundplätze gehören zu den frühesten Bauerngemeinschaften auf dem Balkan und stehen am Beginn einer Epoche, in der Ackerbau, Viehzucht und dauerhaftes Siedeln das Leben der Menschen grundlegend veränderten."
+      ],
+      "image": {
+        "thumb": "images/mu-gesichter-einer-neuen-aera-erste-bauern-in-nordmazedonien-vor-8000-jahren-0b3a7d35f9-thumb.jpg",
+        "full": "images/mu-gesichter-einer-neuen-aera-erste-bauern-in-nordmazedonien-vor-8000-jahren-0b3a7d35f9-full.jpg",
+        "credit": "Anthropomorphes Hausmodell aus Cerje-Govrlevo, 6000–5500 v. Chr. (Foto Stanimir Nelekovski)"
+      },
+      "sourceUrl": "https://www.museumsufer.de/de/ausstellungen-und-veranstaltungen/ausstellungen/gesichter-einer-neuen-aera-erste-bauern-in-nordmazedonien-vor-8000-jahren/",
+      "firstSeen": "2026-12-29"
+    },
+    {
       "id": "kf-105349",
       "title": "And This Is Us 2027 – Junge Kunst aus Frankfurt",
       "start": "2027-04-23",
@@ -2077,6 +3742,198 @@
       },
       "sourceUrl": "https://www.kultur-frankfurt.de/portal/de/startseite/22BuehnefreifuerAthena.DasParthenonPuzzle22vom18.November2026bis25.Juli2027imLiebieghaus/7/1277/104565/mod291-seite5-details1/1159.aspx",
       "firstSeen": "2026-12-05"
+    },
+    {
+      "id": "mu-schatten",
+      "title": "SCHATTEN",
+      "start": "2026-12-09",
+      "end": "2027-08-08",
+      "venueId": "dff-deutsches-filminstitut-filmmuseum",
+      "teaser": "Der Schatten, der eigene oder der eines Gegenstandes, hat uns Menschen schon immer fasziniert. Ob wir mit ihm spielen oder ihn für künstlerische oder wissenschaftliche Zwecke einsetzen: er ist immer da, wo Licht ist. Das Kino selbst, als Licht- und …",
+      "paragraphs": [
+        "Der Schatten, der eigene oder der eines Gegenstandes, hat uns Menschen schon immer fasziniert. Ob wir mit ihm spielen oder ihn für künstlerische oder wissenschaftliche Zwecke einsetzen: er ist immer da, wo Licht ist. Das Kino selbst, als Licht- und Projektionskunst, wurde von Anfang an als „Schatten an der Wand“ bezeichnet. Die Ausstellung betrachtet filmische Vorläufer wie Schattentheater und Silhouetten, und stellt Faszination und Bedeutung von Schatten für die relativ junge filmische Kunst vor. Spielerische, künstlerische und historische Zugänge zum Thema ermöglichen Spaß und Wissensvermittlung für ein breites Publikum. Eine mediengeschichtliche Ausstellung für alt und jung!"
+      ],
+      "image": {
+        "thumb": "images/mu-schatten-e216ce6cf2-thumb.jpg",
+        "full": "images/mu-schatten-e216ce6cf2-full.jpg",
+        "credit": "NOSFERATU. EINE SYMPHONIE DES GRAUENS (F. W. Murnau, DE 1922), Standbild © DFF – Deutsches Filminstitut & Filmmuseum, Bildarchiv, ein Film aus dem Rechtebestand der Friedrich Wilhelm Murnau Stiftung"
+      },
+      "sourceUrl": "https://www.museumsufer.de/de/ausstellungen-und-veranstaltungen/ausstellungen/schatten/",
+      "firstSeen": "2026-12-29"
+    },
+    {
+      "id": "mu-fluesse-das-recht-zu-fliessen",
+      "title": "Flüsse. Das Recht zu fließen",
+      "start": "2027-03-21",
+      "end": "2027-08-15",
+      "venueId": "museum-sinclair-haus-bad-homburg",
+      "teaser": "Die Ausstellung lädt dazu ein, Flüssen wie der Nidda, dem Rhein oder dem Atrato (Kolumbien) zuzuhören – und sie mit neuen Augen zu sehen.",
+      "paragraphs": [
+        "Die Ausstellung lädt dazu ein, Flüssen wie der Nidda, dem Rhein oder dem Atrato (Kolumbien) zuzuhören – und sie mit neuen Augen zu sehen.",
+        "Flüsse sind Lebewesen. Sie bringen Lebendigkeit, sie formen Landschaften, Städte und Lebensweisen. Die Kunstwerke dieser Ausstellung rücken Beziehungen zu Flüssen in den Mittelpunkt: wie Menschen Flüssen begegnen, was sie ihnen bedeuten, wie sie sie nutzen und schützen.",
+        "Einige Flüsse wurden seit 2017 zu Rechtssubjekten erklärt – das bedeutet unter anderem, dass diese Flüsse das Recht haben, zu fließen, sauber zu sein und sich natürlich zu regenerieren. Was ändert sich dadurch in der Beziehung zwischen Menschen und Flüssen und was bedeutet es für den Fluss selbst? Wie verändert sich unser Denken, Fühlen und Handeln, wenn wir Flüsse als ökologische, politische und kulturelle Akteure anerkennen?",
+        "Bad Homburg hat zwar keinen Fluss, aber mehr als ein Dutzend Bäche, die zum Teil im Stadtgebiet entspringen – ein Ausstellungsteil widmet sich diesen Wesen, ohne die Bad Homburg nicht das wäre, was es ist."
+      ],
+      "image": {
+        "thumb": "images/mu-fluesse-das-recht-zu-fliessen-9f9283acb7-thumb.jpg",
+        "full": "images/mu-fluesse-das-recht-zu-fliessen-9f9283acb7-full.jpg",
+        "credit": "Edward Burtynsky, Colorado River Delta ‚# 2, 2011, ed.1/9 Near San Felipe, Baja, Mexico © Edward Burtynsky, courtesy Nicholas Metivier Gallery, Toronto"
+      },
+      "sourceUrl": "https://www.museumsufer.de/de/ausstellungen-und-veranstaltungen/ausstellungen/fluesse-das-recht-zu-fliessen/",
+      "firstSeen": "2026-12-29"
+    },
+    {
+      "id": "mu-meet-asian-art-shibui-eine-aesthetik-jenseits-kultureller-grenzen",
+      "title": "meet asian art: Shibui. Eine Ästhetik jenseits kultureller Grenzen",
+      "start": "2026-11-12",
+      "end": "2027-08-15",
+      "venueId": "museum-angewandte-kunst",
+      "teaser": "Der Begriff shibui hat in der Geschichte Japans über Jahrhunderte hinweg eine Veränderung von einer rein geschmacklichen Beschreibung zu einem der höchsten Ideale der Ästhetik erfahren. Er steht für eine Schönheit, die sich nicht aufdrängt, sondern …",
+      "paragraphs": [
+        "Der Begriff shibui hat in der Geschichte Japans über Jahrhunderte hinweg eine Veränderung von einer rein geschmacklichen Beschreibung zu einem der höchsten Ideale der Ästhetik erfahren. Er steht für eine Schönheit, die sich nicht aufdrängt, sondern langsam entfaltet. Eine Schönheit, die sich durch Tiefe, Schlichtheit und reife Zurückhaltung auszeichnet. Obwohl tief in der traditionellen japanischen Ästhetik verwurzelt, beschreibt shibui Eigenschaften, die sich auch auf nicht-japanische Alltags- und Kunstgegenstände übertragen lassen.",
+        "Die Kabinett-Ausstellung verdeutlicht das japanische Prinzip einer zeitlosen Schönheit anhand eines Dialogs zwischen ostasiatischen und europäischen Exponaten. Durch das Nebeneinander historischer sowie zeitgenössischer Objekte aus Japan, China, Korea und Europa wird spürbar, wie diese Ästhetik geografische und kulturelle Grenzen überwindet."
+      ],
+      "image": {
+        "thumb": "images/mu-meet-asian-art-shibui-eine-aesthetik-jenseits-kultureller-grenzen-1aa4587f36-thumb.jpg",
+        "full": "images/mu-meet-asian-art-shibui-eine-aesthetik-jenseits-kultureller-grenzen-1aa4587f36-full.jpg",
+        "credit": "Tokkuri Sakeflasche, Japan, Edo (1603–1868) 17270, Vermächtnis Gabriele Günther, 2012, Foto: Ute Kunze © Museum Angewandte Kunst"
+      },
+      "sourceUrl": "https://www.museumsufer.de/de/ausstellungen-und-veranstaltungen/ausstellungen/meet-asian-art-shibui-eine-aesthetik-jenseits-kultureller-grenzen/",
+      "firstSeen": "2026-12-29"
+    },
+    {
+      "id": "mu-niemals-radlos-das-fahrrad-bei-der-post",
+      "title": "niemals radlos. Das Fahrrad bei der Post",
+      "start": "2027-02-18",
+      "end": "2027-08-18",
+      "venueId": "museum-fur-kommunikation-frankfurt",
+      "teaser": "Das Fahrrad steht für Mobilität für alle und für Fortschritt – und seit über 125 Jahren auch für die Post. Diese Ausstellung geht dieser Entwicklung nach.",
+      "paragraphs": [
+        "Das Fahrrad steht für Mobilität für alle und für Fortschritt – und seit über 125 Jahren auch für die Post. Diese Ausstellung geht dieser Entwicklung nach.",
+        "Bereits 1896 schwingen sich Postboten auf die ersten Postfahrräder und revolutionierten damit die Zustellung. Seither ist das Fahrrad aus dem Postalltag nicht mehr wegzudenken. Die Ausstellung nimmt Sie mit auf eine Reise durch die Geschichte des Postfahrrads und zeigt, wie es den Postbetrieb effizienter machte, Generationen begeisterte und bis heute ein Schlüssel zu nachhaltiger Mobilität ist.",
+        "Entdecken Sie historische Fahrräder, originale Dienstkleidung, robuste Zustelltaschen sowie Dokumente und Fotografien aus dem Postalltag. Erfahren Sie, wie der Postverkehr auf zwei Rädern immer weiter perfektioniert wurde, welche Bedeutung das Damenradfahren für die Emanzipation hatte und wie das ikonische Bild der Postbotin auf dem Fahrrad entstand. Ein Blick in die Gegenwart zeigt, wie moderne Transporträder heute aktiv zu einer umweltfreundlichen Mobilitätstrategie beitragen."
+      ],
+      "image": {
+        "thumb": "images/mu-niemals-radlos-das-fahrrad-bei-der-post-770d320ebf-thumb.jpg",
+        "full": "images/mu-niemals-radlos-das-fahrrad-bei-der-post-770d320ebf-full.jpg",
+        "credit": "Banner \"niemals radlos. Das Fahrrad bei der Post\" Museum für Kommunikation"
+      },
+      "sourceUrl": "https://www.museumsufer.de/de/ausstellungen-und-veranstaltungen/ausstellungen/niemals-radlos-das-fahrrad-bei-der-post/",
+      "firstSeen": "2026-12-29"
+    },
+    {
+      "id": "mu-frankfurt-went-west-mickey-bohnacker-fotografien-1945-1965",
+      "title": "Frankfurt went West - Mickey Bohnacker: Fotografien 1945-1965",
+      "start": "2025-06-17",
+      "end": "2027-08-31",
+      "venueId": "institut-fur-stadtgeschichte",
+      "teaser": "80 Jahre nach Kriegsende präsentiert die Ausstellung den Nachlass des Presse- und Sensationsfotografen Mickey Bohnacker, dessen Bilder aus nächster Nähe zahlreiche Facetten der Amerikanisierung Frankfurts zeigen.",
+      "paragraphs": [
+        "80 Jahre nach Kriegsende präsentiert die Ausstellung den Nachlass des Presse- und Sensationsfotografen Mickey Bohnacker, dessen Bilder aus nächster Nähe zahlreiche Facetten der Amerikanisierung Frankfurts zeigen.",
+        "Bohnacker bebilderte den Weg, der von politischer Ungewissheit zum demokratischen Parlamentarismus führte, von der Isolation Westdeutschlands in Europa zur Einbindung in ein westliches Bündnis, von einer Ruinenlandschaft zur modernen Metropole, von Not und Armut zum Wohlstand für Viele. Die Fotograﬁen geben – alltägliche und auch humoristische – Einblicke in Politik, (Re-)Demokratisierung, Aufbau der Stadt, Wirtschaft, Kultur und Verkehr in den beiden ersten Jahrzehnten nach dem Zweiten Weltkrieg und lassen die Faszination des American Way of Life lebendig werden.",
+        "Die Aufnahmen stammen aus dem fotografischen Nachlass Bohnackers, der dem Institut 2016/17 übergeben und von Tobias Picard erschlossen wurde. Bohnacker war bereits als junger Mann für amerikanische Armeezeitungen tätig und begleitete unter anderem General Dwight D. Eisenhower."
+      ],
+      "image": {
+        "thumb": "images/mu-frankfurt-went-west-mickey-bohnacker-fotografien-1945-1965-b5f54ef545-thumb.jpg",
+        "full": "images/mu-frankfurt-went-west-mickey-bohnacker-fotografien-1945-1965-b5f54ef545-full.jpg",
+        "credit": "© Institut für Stadtgeschichte Frankfurt am Main, Bestand S7Bo Nr. 2395, Foto: Mickey Bohnacker, ca. 1952"
+      },
+      "sourceUrl": "https://www.museumsufer.de/de/ausstellungen-und-veranstaltungen/ausstellungen/frankfurt-went-west-mickey-bohnacker-fotografien-1945-1965/",
+      "firstSeen": "2026-12-29"
+    },
+    {
+      "id": "mu-secret-service-frauen-in-der-naturforschung",
+      "title": "Secret Service: Frauen in der Naturforschung",
+      "start": "2026-09-25",
+      "end": "2027-10-31",
+      "venueId": "senckenberg-naturmuseum",
+      "teaser": "Wer hat die Paläoneurologie als neue Forschungsdisziplin begründet? Wer hat die erste Frankfurter Polarexpedition fotodokumentarisch begleitet? Wer sicherte die Unabhängigkeit der Senckenbergischen Naturforschenden Gesellschaft? …",
+      "paragraphs": [
+        "Wer hat die Paläoneurologie als neue Forschungsdisziplin begründet? Wer hat die erste Frankfurter Polarexpedition fotodokumentarisch begleitet? Wer sicherte die Unabhängigkeit der Senckenbergischen Naturforschenden Gesellschaft? Frauen.Wissenschaftlerinnen, Laborantinnen, Stifterinnen und Zeichnerinnen haben entscheidend dazu beigetragen, dass die Senckenberg Gesellschaft für Naturforschung heute ist, was sie ist. Das Senckenberg Forschungsinstitut und Naturmuseum Frankfurt möchte ihre Geschichten nun erzählen. Im Rahmen dieser Sonderausstellung stellt das Institut ausgewählte Frauen und ihre Arbeit vor. Sie stehen beispielhaft für zahlreiche Frauen, die in der Geschichtsschreibung übergangen worden sind. Zentrales Element sind die „Versäumten Bilder“ der Fotografin und Wissenschaftskommunikatorin Gesine Born. Mit ihren KI-generierten Portraits setzt Born die Frauen in ihrem möglichen Arbeitsumfeld in Szene. Authentische Exponate aus unseren Sammlungen bringen die Forschung und Arbeiten der Frauen näher. Die Inhalte der Sonderausstellung basieren auf den Ergebnissen des Forschungsprojekts „Secret Service: Frauen. Forschung. Senckenberg“, in dem zahlreiche Biographien von Frauen in der Naturforschung wissenschaftlich aufgearbeitet werden."
+      ],
+      "image": {
+        "thumb": "images/mu-secret-service-frauen-in-der-naturforschung-d01fbd70ef-thumb.jpg",
+        "full": "images/mu-secret-service-frauen-in-der-naturforschung-d01fbd70ef-full.jpg",
+        "credit": "Banner \"Secret Service\" Senckenberg Naturmuseum"
+      },
+      "sourceUrl": "https://www.museumsufer.de/de/ausstellungen-und-veranstaltungen/ausstellungen/secret-service-frauen-in-der-naturforschung/",
+      "firstSeen": "2026-12-29"
+    },
+    {
+      "id": "mu-chawruta-kunst-im-dialog-ueber-juedische-existenz",
+      "title": "Chawruta – Kunst im Dialog über jüdische Existenz",
+      "start": "2026-12-18",
+      "end": "2028-01-02",
+      "venueId": "judisches-museum-frankfurt",
+      "teaser": "Die Kabinettpräsentation im Raum „Kunst und Tradition“ in der zweiten Etage der Dauerausstellung im Rothschild-Palais zeigt die Ausstellung „Chawruta – Kunst im Dialog über jüdische Existenz“. Die in Kooperation mit der Jüdischen Kunstschule des …",
+      "paragraphs": [
+        "Die Kabinettpräsentation im Raum „Kunst und Tradition“ in der zweiten Etage der Dauerausstellung im Rothschild-Palais zeigt die Ausstellung „Chawruta – Kunst im Dialog über jüdische Existenz“. Die in Kooperation mit der Jüdischen Kunstschule des Instituts für Neue Soziale Plastik entstandene Reihe überträgt die traditionelle Praxis des dialogischen Studiums in die Kunst. Innerhalb eines Jahres sind hier verschiedene Dialoge zwischen Mentor:innen und ihren Schüler:innen zu sehen.",
+        "„Chawruta“ heißt die traditionelle Praxis des dialogischen Textstudiums, die bis heute in religiösen Schulen praktiziert wird. Die neue Ausstellungsreihe in Kooperation mit der Jüdischen Kunstschule des Instituts für Neue Soziale Plastik lehnt sich an diese Praxis an. Sie präsentiert jeweils zwei Positionen von zeitgenössischen Künstler*innen zu Fragen von jüdischer Existenz in der Diaspora. Die Präsentation überträgt das Prinzip der „Chawruta“ in die künstlerische Praxis: Lehrende und Lernende treten in einen kreativen Dialog."
+      ],
+      "image": {
+        "thumb": "images/mu-chawruta-kunst-im-dialog-ueber-juedische-existenz-9e62096877-thumb.jpg",
+        "full": "images/mu-chawruta-kunst-im-dialog-ueber-juedische-existenz-9e62096877-full.jpg",
+        "credit": "Dauerausstellung © Jüdisches Museum Frankfurt, Foto: Norbert Miguletz"
+      },
+      "sourceUrl": "https://www.museumsufer.de/de/ausstellungen-und-veranstaltungen/ausstellungen/chawruta-kunst-im-dialog-ueber-juedische-existenz/",
+      "firstSeen": "2026-12-29"
+    },
+    {
+      "id": "mu-musik-ffm-menschen-orte-instrumente-von-794-bis-heute",
+      "title": "Musik FFM. Menschen, Orte, Instrumente von 794 bis heute",
+      "start": "2027-04-22",
+      "end": "2028-02-06",
+      "venueId": "historisches-museum-frankfurt",
+      "teaser": "Im Fokus der Ausstellung stehen Frankfurter Musikorte und die Menschen, die sie geprägt haben. Erstmalig seit 100 Jahren wird die vielfältige Musikinstrumentensammlung des HMF in einer Ausstellung gezeigt. Glasharmonika, Blasinstrumente aus dem 16. …",
+      "paragraphs": [
+        "Im Fokus der Ausstellung stehen Frankfurter Musikorte und die Menschen, die sie geprägt haben. Erstmalig seit 100 Jahren wird die vielfältige Musikinstrumentensammlung des HMF in einer Ausstellung gezeigt. Glasharmonika, Blasinstrumente aus dem 16. und 17. Jahrhundert oder Posaune und Saxophon der Mangelsdorff Brüder machen erfahrbar, wie sich Klänge und Instrumente durch neue Einflüsse entwickelt haben.",
+        "Epochen- und stilübergreifend zeigt die Ausstellung die facettenreiche Frankfurter Musiklandschaft: von Reimen und Beats über Konzerte bis hin zu Opern und Chorälen. Bei Musik FFM gehen kulturhistorische und partizipative Elemente Hand in Hand. Die „Ausstellung in Progress“ wächst auch nach der Ausstellungseröffnung weiter und lebt von den Geschichten der Teilnehmenden."
+      ],
+      "image": {
+        "thumb": "images/mu-musik-ffm-menschen-orte-instrumente-von-794-bis-heute-dfe0aec78a-thumb.jpg",
+        "full": "images/mu-musik-ffm-menschen-orte-instrumente-von-794-bis-heute-dfe0aec78a-full.jpg",
+        "credit": "Open Air Konzert, Stadion, 1973 © Barbara Klemm"
+      },
+      "sourceUrl": "https://www.museumsufer.de/de/ausstellungen-und-veranstaltungen/ausstellungen/musik-ffm-menschen-orte-instrumente-von-794-bis-heute/",
+      "firstSeen": "2026-12-29"
+    },
+    {
+      "id": "mu-familienbande-how-to-family",
+      "title": "Familienbande. How to Family",
+      "start": "2026-10-22",
+      "end": "2028-02-27",
+      "venueId": "museum-fur-kommunikation-frankfurt",
+      "teaser": "Familien sind der Kern unserer Gesellschaft, aber sie wandeln sich stark. Durch moderne Arbeit, Globalisierung, Digitalisierung, Medien und veränderte Rollenbilder ist das Familienleben heute oft ein Spannungsfeld.",
+      "paragraphs": [
+        "Familien sind der Kern unserer Gesellschaft, aber sie wandeln sich stark. Durch moderne Arbeit, Globalisierung, Digitalisierung, Medien und veränderte Rollenbilder ist das Familienleben heute oft ein Spannungsfeld.",
+        "Das Museum für Kommunikation Frankfurt zeigt eine neue Ausstellung, die genau diesen Wandel erlebbar macht. Sie soll zum Nachdenken anregen und emotionale Einblicke bieten. Im Mittelpunkt steht die Frage: Wie bleiben Familien in einer vernetzten Welt über Generationen hinweg verbunden – und wie prägen sie sich gegenseitig?",
+        "Unser Bild von Familie entsteht maßgeblich dadurch, wie wir über und innerhalb der Familie kommunizieren. Die Ausstellung ermutigt Besucher:innen, ihre eigene Familiengeschichte zu entdecken und zu erzählen."
+      ],
+      "image": {
+        "thumb": "images/mu-familienbande-how-to-family-1bc60ad5f4-thumb.jpg",
+        "full": "images/mu-familienbande-how-to-family-1bc60ad5f4-full.jpg",
+        "credit": "Titel-lllustration: Amelie Persson"
+      },
+      "sourceUrl": "https://www.museumsufer.de/de/ausstellungen-und-veranstaltungen/ausstellungen/familienbande-how-to-family/",
+      "firstSeen": "2026-12-29"
+    },
+    {
+      "id": "mu-music-matters-zwischen-macht-und-widerstand",
+      "title": "Music Matters. Zwischen Macht und Widerstand",
+      "start": "2027-09-25",
+      "end": "2028-08-27",
+      "venueId": "weltkulturen-museum",
+      "teaser": "Musik bewegt Menschen und ist dabei weit mehr als nur Unterhaltung. Sie kann politische Macht stärken oder ihr widersprechen. Die Ausstellung „Music Matters“ zeigt, wie Musik politische Botschaften trägt, Protest ausdrückt und gesellschaftliche …",
+      "paragraphs": [
+        "Musik bewegt Menschen und ist dabei weit mehr als nur Unterhaltung. Sie kann politische Macht stärken oder ihr widersprechen. Die Ausstellung „Music Matters“ zeigt, wie Musik politische Botschaften trägt, Protest ausdrückt und gesellschaftliche Veränderungen begleitet. Anhand unterschiedlicher Beispiele aus verschiedenen Regionen der Welt geht die Ausstellung der politischen Dimension von Musik nach: von der Kongolesischen Rumba über Hofmusik aus Borno in Nordostnigeria bis hin zum Werk des Ulmer Komponisten jüdischer Herkunft Peter Ury. Gleichzeitig wirft sie Fragen auf: Wie klingt überhaupt politische Musik in Chile? Welche Rolle spielte die Liedermacher-Bewegung in Deutschland? Wie wurde Musik in analogen Zeiten zensiert und wie verhält sich Zensur im digitalen Zeitalter? Neben ausgewählten Objekten aus der Sammlung stehen Hören und Sehen im Mittelpunkt der Ausstellung. Während der rund fünfmonatigen Laufzeit begleitet ein Konzertprogramm die Ausstellung als essentielle Ergänzung der zahlreichen Hörbeispiele. Konzerte und Konzert-Lectures machen „Music Matters“ über viele Sinne erfahrbar."
+      ],
+      "image": {
+        "thumb": "images/mu-music-matters-zwischen-macht-und-widerstand-898f37928a-thumb.jpg",
+        "full": "images/mu-music-matters-zwischen-macht-und-widerstand-898f37928a-full.jpg",
+        "credit": "Die Rapper Wera MC und Bro MCs © Weltkulturen Museum, Foto: Wolfgang Günzel"
+      },
+      "sourceUrl": "https://www.museumsufer.de/de/ausstellungen-und-veranstaltungen/ausstellungen/music-matters-zwischen-macht-und-widerstand/",
+      "firstSeen": "2026-12-29"
     }
   ]
 }
