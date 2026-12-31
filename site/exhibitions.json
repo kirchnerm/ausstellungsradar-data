@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-29T07:00:53.219Z",
+  "generatedAt": "2026-12-31T06:30:44.145Z",
   "venues": {
     "42-43-und-44-stock-des-trianon-hochhauses": {
       "name": "Trianon, 42.–44. Etage",
@@ -760,10 +760,10 @@
       "street": "Arndtstraße 12",
       "zip": "60325",
       "city": "Frankfurt am Main",
-      "id": "frankfurter-westend-galerie",
-      "type": "G",
       "phone": "+49 (0) 69 746752",
       "website": "http://www.div-web.de",
+      "id": "frankfurter-westend-galerie",
+      "type": "G",
       "lat": 50.1147963,
       "lng": 8.6591251,
       "hours": [
