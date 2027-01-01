@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-31T06:30:44.145Z",
+  "generatedAt": "2027-01-01T06:31:15.077Z",
   "venues": {
     "42-43-und-44-stock-des-trianon-hochhauses": {
       "name": "Trianon, 42.–44. Etage",
@@ -2278,46 +2278,6 @@
         ]
       ]
     },
-    "schlieder-contemporary": {
-      "name": "Schlieder Contemporary",
-      "street": "Berliner Straße 32",
-      "zip": "60311",
-      "city": "Frankfurt am Main",
-      "type": "G",
-      "website": "https://www.schliedercontemporary.com",
-      "id": "schlieder-contemporary",
-      "lat": 50.112077,
-      "lng": 8.6826414,
-      "hours": [
-        [],
-        [
-          [
-            "14:00",
-            "18:00"
-          ]
-        ],
-        [
-          [
-            "14:00",
-            "18:00"
-          ]
-        ],
-        [
-          [
-            "14:00",
-            "18:00"
-          ]
-        ],
-        [
-          [
-            "14:00",
-            "18:00"
-          ]
-        ],
-        [],
-        []
-      ]
-    },
     "schugar-rotariu": {
       "name": "Schugar Rotariu",
       "street": "Weckmarkt 3",
@@ -2751,29 +2711,6 @@
   },
   "exhibitions": [
     {
-      "id": "kf-96082",
-      "title": "Gregor Kalus - Haltlos verbunden",
-      "start": "2026-11-19",
-      "end": "2026-12-31",
-      "venueId": "schlieder-contemporary",
-      "teaser": "Einzelausstellung",
-      "paragraphs": [
-        "Gregor Kalus’ Tuschemalerei bewegt sich zwischen Figuration und Abstraktion, Erinnerung und Wahrnehmung. Seine schwarz-weißen Bilder erinnern an Fotografien oder Filmszenen. Doch Konturen lösen sich auf, Gesichter bleiben schemenhaft, Vertrautes wird rätselhaft. Ausgangspunkt sind oftmals Fotografien und Medienbilder, die der Künstler verfremdet und neu interpretiert.",
-        "In seiner „People in Motion“-Serie fängt er mit dynamischen Pinselzügen flüchtige Bewegungen ein: Figuren scheinen zu tanzen, zu rennen, zu fallen, zu springen oder Karussell zu fahren. Welche Handlung wir erkennen, bleibt offen und hängt von unserer eigenen Deutung und Erinnerung ab. Die unberechenbar fließende Tusche wird Teil der Komposition. Neben Arbeiten auf Papier sind erstmals großformatige, mit Tusche bemalte Leinwände zu sehen. Seine Werke hinterfragen unsere Wahrnehmung und eröffnen Raum für Assoziationen.",
-        "Öffnungszeiten: Di-Fr 14-18 Uhr u.n.V.",
-        "Über das Buchungsportal auf der Galeriewebsite können auch außerhalb der regulären Öffnungszeiten Wunschtermine zum Ausstellungsbesuch gebucht werden.",
-        "SCHLIEDER CONTEMPORARY Berliner Straße 32 60311 Frankfurt",
-        "T +49 174 182 8887 www.schliedercontemporary.com"
-      ],
-      "image": {
-        "thumb": "images/kf-96082-55992-thumb.jpg",
-        "full": "images/kf-96082-55992-full.jpg",
-        "credit": "Gregor Kalus, o.T., 2026"
-      },
-      "sourceUrl": "https://www.kultur-frankfurt.de/portal/de/startseite/22GregorKalus-Haltlosverbunden22vom19.Novemberbis31.Dezember2026beiSchliederContemporary/7/1277/96082/mod291-details1/1159.aspx",
-      "firstSeen": "2026-12-05"
-    },
-    {
       "id": "kf-105035",
       "title": "Kobby Adi: My Skeleton",
       "start": "2026-10-03",
@@ -2878,7 +2815,7 @@
         "full": "images/kf-104788-55888-full.jpg",
         "credit": "Anna Hulačová, Bugonia, 2025 © Anna Hulačová, courtesy of the artist and National Gallery Prague, Foto: Jakub Přecechtěl"
       },
-      "sourceUrl": "https://www.kultur-frankfurt.de/portal/de/startseite/22AnnaHulacovc3a122vom1.Oktober2026bis10.Januar2027inderSCHIRNKUNSTHALLEFRANKFURT/7/1277/104788/mod291-seite2-details1/1159.aspx",
+      "sourceUrl": "https://www.kultur-frankfurt.de/portal/de/startseite/22AnnaHulacovc3a122vom1.Oktober2026bis10.Januar2027inderSCHIRNKUNSTHALLEFRANKFURT/7/1277/104788/mod291-details1/1159.aspx",
       "firstSeen": "2026-12-05"
     },
     {
@@ -3218,7 +3155,7 @@
         "full": "images/kf-93774-1707-full.jpg",
         "credit": "Galerie Barbara von Stechow"
       },
-      "sourceUrl": "https://www.kultur-frankfurt.de/portal/de/startseite/22THEARTOFBEING22vom27.November2026bis20.Januar2027inderGalerieBarbaravonStechow/7/1277/93774/mod291-seite3-details1/1159.aspx",
+      "sourceUrl": "https://www.kultur-frankfurt.de/portal/de/startseite/22THEARTOFBEING22vom27.November2026bis20.Januar2027inderGalerieBarbaravonStechow/7/1277/93774/mod291-seite2-details1/1159.aspx",
       "firstSeen": "2026-12-05"
     },
     {
@@ -3507,7 +3444,7 @@
         "full": "images/kf-69414-52780-full.jpg",
         "credit": "CHRISTINE GIRONCOLI, Ohne Titel, 2006"
       },
-      "sourceUrl": "https://www.kultur-frankfurt.de/portal/de/startseite/22CHRISTINEGIRONCOLI.EMPATHIE22vom16.Oktober2026bis6.Februar2027inderKaiMiddendorffGalerie/7/1277/69414/mod291-seite4-details1/1159.aspx",
+      "sourceUrl": "https://www.kultur-frankfurt.de/portal/de/startseite/22CHRISTINEGIRONCOLI.EMPATHIE22vom16.Oktober2026bis6.Februar2027inderKaiMiddendorffGalerie/7/1277/69414/mod291-seite3-details1/1159.aspx",
       "firstSeen": "2026-12-05"
     },
     {
@@ -4078,7 +4015,7 @@
         "full": "images/kf-105132-55956-full.jpg",
         "credit": "Nina Caviezel: From Dust to Data, 2026, Videostill © Nina Caviezel, 2026. Video collage incorporating public-domain material from the Harvard Plate St"
       },
-      "sourceUrl": "https://www.kultur-frankfurt.de/portal/de/startseite/22DEEPFIELD.DieVermessungdesUnvorstellbaren22vom6.November2026bis30.Mai2027imMuseumGierschderGoethe-Universitaet/7/1277/105132/mod291-seite5-details1/1159.aspx",
+      "sourceUrl": "https://www.kultur-frankfurt.de/portal/de/startseite/22DEEPFIELD.DieVermessungdesUnvorstellbaren22vom6.November2026bis30.Mai2027imMuseumGierschderGoethe-Universitaet/7/1277/105132/mod291-seite4-details1/1159.aspx",
       "firstSeen": "2026-12-05"
     },
     {
