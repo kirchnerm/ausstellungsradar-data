@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2027-01-01T06:31:15.077Z",
+  "generatedAt": "2027-01-02T06:30:18.362Z",
   "venues": {
     "42-43-und-44-stock-des-trianon-hochhauses": {
       "name": "Trianon, 42.–44. Etage",
@@ -1043,10 +1043,10 @@
       "street": "Braubachstraße 12",
       "zip": "60311",
       "city": "Frankfurt am Main",
-      "id": "galerie-hanna-bekker-vom-rath",
-      "type": "G",
       "phone": "+49 (0) 69 281085",
       "website": "http://www.galeriehannabekkervomrath.de",
+      "id": "galerie-hanna-bekker-vom-rath",
+      "type": "G",
       "lat": 50.1116508,
       "lng": 8.6840447,
       "hours": [
